@@ -1,6 +1,6 @@
 "use server";
 
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { hasCourseAccess } from "@/lib/course-access";
 import type { Feedback } from "@/lib/ai/feedback";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -16,16 +16,17 @@ import { gradeAndStore, resolveTask } from "@/lib/writing/grade";
 
 const MAX_TEXT = 6000;
 
-async function canWrite(studentId: string): Promise<boolean> {
+async function canWrite(studentId: string, role: string): Promise<boolean> {
+  if (role !== "student") return false; // o'qituvchi - ko'rish rejimi
   const supabase = await createClient();
   const { data } = await supabase.from("courses").select("id").eq("name", WRITING_COURSE).maybeSingle();
   return Boolean(data?.id) && (await hasCourseAccess(studentId, data!.id as string));
 }
 
 export async function saveWritingDraft(cardId: string, text: string): Promise<{ ok: boolean }> {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   if (!resolveTask(cardId) || typeof text !== "string" || text.length > MAX_TEXT) return { ok: false };
-  if (!(await canWrite(me.id))) return { ok: false };
+  if (!(await canWrite(me.id, me.role))) return { ok: false };
   const admin = createAdminClient();
   const { data: prev } = await admin.from("writing_attempts").select("status").eq("student_id", me.id).eq("card_id", cardId).maybeSingle();
   const { error } = await admin.from("writing_attempts").upsert(
@@ -45,10 +46,10 @@ export async function saveWritingDraft(cardId: string, text: string): Promise<{ 
 
 /** Multilevel phrase mashqi natijasi (20 savoldan nechta to'g'ri) — eng yaxshisi saqlanadi. */
 export async function saveMlQuiz(mockId: string, correct: number): Promise<{ ok: boolean; best: number }> {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const mock = findMock(mockId);
   if (!mock || !Number.isInteger(correct) || correct < 0 || correct > mock.practice.length) return { ok: false, best: 0 };
-  if (!(await canWrite(me.id))) return { ok: false, best: 0 };
+  if (!(await canWrite(me.id, me.role))) return { ok: false, best: 0 };
   const admin = createAdminClient();
   const cardId = `${mockId}-quiz`;
   const { data: prev } = await admin.from("writing_attempts").select("score, history, checked_count").eq("student_id", me.id).eq("card_id", cardId).maybeSingle();
@@ -67,10 +68,10 @@ export type WritingCheckResult =
   | { ok: false; error: string };
 
 export async function checkWriting(cardId: string, text: string): Promise<WritingCheckResult> {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const task = resolveTask(cardId);
   if (!task || typeof text !== "string" || text.length > MAX_TEXT) return { ok: false, error: "Topshiriq topilmadi." };
-  if (!(await canWrite(me.id))) return { ok: false, error: "Bu bo‘lim Pre-Intermediate kursi uchun." };
+  if (!(await canWrite(me.id, me.role))) return { ok: false, error: me.role === "teacher" ? "O‘qituvchi ko‘rish rejimida — xatni faqat o‘quvchi topshiradi." : "Bu bo‘lim Pre-Intermediate kursi uchun." };
   const words = countWords(text);
   if (words < task.minWords) return { ok: false, error: `Juda qisqa: ${words} so‘z. Avval xatni to‘liqroq yozing.` };
 

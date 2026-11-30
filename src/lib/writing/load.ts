@@ -26,10 +26,11 @@ export async function loadMyWriting(studentId: string): Promise<Map<string, Writ
 }
 
 /** Writing ochiqmi (Pre-Intermediate kursiga kirish bormi) va kurs id'si. */
-export async function writingAccess(studentId: string): Promise<{ open: boolean; courseId: string | null }> {
+export async function writingAccess(studentId: string, isTeacher = false): Promise<{ open: boolean; courseId: string | null }> {
   const supabase = await createClient();
   const { data } = await supabase.from("courses").select("id").eq("name", WRITING_COURSE).maybeSingle();
   const courseId = (data?.id as string | undefined) ?? null;
+  if (isTeacher) return { open: true, courseId };
   return { open: courseId ? await hasCourseAccess(studentId, courseId) : false, courseId };
 }
 

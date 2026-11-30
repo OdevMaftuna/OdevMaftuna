@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { findMock, mlLevel, mlTotal } from "@/lib/writing/multilevel";
 import { loadMyWriting, writingAccess } from "@/lib/writing/load";
 import { TaskTabs } from "../ml-parts";
@@ -10,11 +10,11 @@ export const metadata: Metadata = { title: "Multilevel mock" };
 
 /** Bitta mock: vaziyat va kelgan xat, Task 1.1/1.2 o'rganish materiallari, yozish va 20 savollik mashq. */
 export default async function MockPage({ params }: { params: Promise<{ mock: string }> }) {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const { mock: id } = await params;
   const m = findMock(id);
   if (!m) notFound();
-  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id)]);
+  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id, me.role === "teacher")]);
   const sc = (k: string) => {
     const a = mine.get(`${m.id}-${k}`);
     return a?.status === "checked" ? a.score : null;

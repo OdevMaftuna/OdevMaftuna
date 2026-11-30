@@ -48,6 +48,16 @@ export default async function TeacherWritingPage({ searchParams }: { searchParam
 
   return (
     <section className="space-y-5">
+      <div className="grid grid-cols-2 gap-2">
+        <Link href="/oquvchi/writing" className="rounded-2xl border border-neutral-200 bg-white px-4 py-3 text-sm font-semibold transition hover:-translate-y-0.5">
+          ✉️ Letter &amp; Email
+          <span className="block text-xs font-normal text-neutral-500">12 xat turi · 36 cue card · formula va usullar</span>
+        </Link>
+        <Link href="/oquvchi/writing/multilevel" className="rounded-2xl border border-neutral-200 bg-white px-4 py-3 text-sm font-semibold transition hover:-translate-y-0.5">
+          🎓 SEFR Multilevel
+          <span className="block text-xs font-normal text-neutral-500">Task 1.1 / 1.2 · savollar va iboralar</span>
+        </Link>
+      </div>
       <div className="wr-hero relative overflow-clip rounded-[28px] p-5">
         <span aria-hidden className="wr-env absolute -right-2 top-2 text-[90px] opacity-20">
           ✉️

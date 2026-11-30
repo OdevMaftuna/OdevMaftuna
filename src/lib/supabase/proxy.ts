@@ -87,7 +87,7 @@ export async function updateSession(request: NextRequest) {
   if (isUnder(path, ROUTES.teacher) && role !== "teacher") {
     return redirectTo(home);
   }
-  if (isUnder(path, ROUTES.student) && role !== "student") {
+  if (isUnder(path, ROUTES.student) && role !== "student" && !(role === "teacher" && isUnder(path, `${ROUTES.student}/writing`))) {
     return redirectTo(home);
   }
 

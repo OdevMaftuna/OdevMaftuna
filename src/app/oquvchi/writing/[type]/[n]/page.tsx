@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { parseFeedback } from "@/components/feedback-view";
 import { TONE_LABEL, WORDS, findCard } from "@/lib/writing/data";
 import { loadMyWriting, writingAccess } from "@/lib/writing/load";
@@ -12,11 +12,11 @@ export const metadata: Metadata = { title: "Writing" };
 export const maxDuration = 60;
 
 export default async function WritePage({ params }: { params: Promise<{ type: string; n: string }> }) {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const { type, n } = await params;
   const found = findCard(`${type}-${n}`);
   if (!found) notFound();
-  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id)]);
+  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id, me.role === "teacher")]);
   if (!access.open) redirect(`/oquvchi/writing/${type}`);
   const a = mine.get(`${type}-${n}`);
   const { type: t, card } = found;

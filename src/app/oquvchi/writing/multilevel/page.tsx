@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { after } from "next/server";
 import { retryFailedWriting } from "@/lib/writing/grade";
 import { ML_CRITERIA, ML_MOCKS, mlLevel, mlTotal } from "@/lib/writing/multilevel";
@@ -12,7 +12,7 @@ export const metadata: Metadata = { title: "SEFR Multilevel Writing" };
 
 /** SEFR MULTILEVEL WRITING: format, baholash va mocklar ro'yxati (hozircha Task 1.1 + 1.2). */
 export default async function MultilevelHub() {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   after(() => retryFailedWriting({ studentId: me.id, limit: 2 }));
   const mine = await loadMyWriting(me.id);
 

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { after } from "next/server";
 import { retryFailedWriting } from "@/lib/writing/grade";
 import { TONE_LABEL, WRITING_TYPES } from "@/lib/writing/data";
@@ -14,12 +14,12 @@ export const metadata: Metadata = { title: "Writing" };
 
 /** Bitta xat turi: qachon yoziladi, tuzilma, kalit iboralar, namuna va 3 ta cue card. */
 export default async function WritingTypePage({ params }: { params: Promise<{ type: string }> }) {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const { type: id } = await params;
   const t = WRITING_TYPES.find((x) => x.id === id);
   if (!t) notFound();
   after(() => retryFailedWriting({ studentId: me.id, limit: 2 }));
-  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id)]);
+  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id, me.role === "teacher")]);
   const idx = WRITING_TYPES.indexOf(t);
   const next = WRITING_TYPES[idx + 1];
 

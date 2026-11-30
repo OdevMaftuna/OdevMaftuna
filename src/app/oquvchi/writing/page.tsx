@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { CSSProperties } from "react";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { after } from "next/server";
 import { retryFailedWriting } from "@/lib/writing/grade";
 import { ALL_CARD_IDS, CHECKLIST, DIFFERENCES, FORMULA, TONE_LABEL, WRITING_TYPES, WORDS } from "@/lib/writing/data";
@@ -14,9 +14,9 @@ export const metadata: Metadata = { title: "Writing" };
 
 /** WRITING MARKAZI: 12 ta xat turi × 3 ta cue card, universal formula, farqlar va checklist. */
 export default async function WritingHub() {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   after(() => retryFailedWriting({ studentId: me.id, limit: 2 }));
-  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id)]);
+  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id, me.role === "teacher")]);
   // Faqat letter cue card'lar (Multilevel ishlari o'z sahifasida hisoblanadi).
   const letterIds = new Set(ALL_CARD_IDS);
   const checked = [...mine.values()].filter((a) => letterIds.has(a.card_id) && a.status === "checked" && a.score !== null);

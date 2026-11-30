@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { parseFeedback } from "@/components/feedback-view";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { findMlTask, plainModel } from "@/lib/writing/multilevel";
 import { loadMyWriting, writingAccess } from "@/lib/writing/load";
 import { WritingDesk } from "../../../[type]/[n]/writing-desk";
@@ -23,11 +23,11 @@ const ML_CHECKLIST = [
 ];
 
 export default async function MlWritePage({ params }: { params: Promise<{ mock: string; task: string }> }) {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const { mock, task: key } = await params;
   const found = findMlTask(`${mock}-${key}`);
   if (!found) notFound();
-  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id)]);
+  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id, me.role === "teacher")]);
   if (!access.open) redirect(`/oquvchi/writing/multilevel/${mock}`);
   const { mock: m, task } = found;
   const cardId = `${m.id}-${task.key}`;

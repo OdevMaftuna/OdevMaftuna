@@ -66,6 +66,13 @@ async function requireRole(role: Role): Promise<CurrentProfile> {
 export const requireTeacher = () => requireRole("teacher");
 export const requireStudent = () => requireRole("student");
 
+/** Writing bo'limi: o'quvchi yozadi, o'qituvchi esa savollar va qo'llanmalarni ko'rish rejimida ochadi. */
+export async function requireWritingViewer(): Promise<CurrentProfile> {
+  const profile = await getCurrentProfile();
+  if (profile.mustChangePassword) redirect(ROUTES.changePassword);
+  return profile;
+}
+
 /** Faqat asosiy o‘qituvchi (admin). Boshqa o‘qituvchi bosh sahifaga qaytariladi. */
 export async function requireAdmin(): Promise<CurrentProfile> {
   const profile = await requireTeacher();

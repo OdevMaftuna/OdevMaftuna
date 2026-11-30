@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
-import { requireStudent } from "@/lib/auth";
+import { requireWritingViewer } from "@/lib/auth";
 import { findMock } from "@/lib/writing/multilevel";
 import { loadMyWriting, writingAccess } from "@/lib/writing/load";
 import { MlQuiz } from "../../ml-parts";
@@ -10,11 +10,11 @@ export const metadata: Metadata = { title: "Phrase practice" };
 
 /** 20 savollik mashq: shu mockdagi iboralar, grammatika va uslubni amalda sinash. */
 export default async function MlPracticePage({ params }: { params: Promise<{ mock: string }> }) {
-  const me = await requireStudent();
+  const me = await requireWritingViewer();
   const { mock: id } = await params;
   const m = findMock(id);
   if (!m) notFound();
-  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id)]);
+  const [mine, access] = await Promise.all([loadMyWriting(me.id), writingAccess(me.id, me.role === "teacher")]);
   if (!access.open) redirect(`/oquvchi/writing/multilevel/${m.id}`);
   const best = mine.get(`${m.id}-quiz`)?.score ?? null;
 
