@@ -58,7 +58,7 @@ export function resolveTask(cardId: string): Resolved | null {
     instructions: `${card.task}\nYou should include:\n${card.points.map((p) => `• ${p}`).join("\n")}\nWrite a ${TONE_LABEL[type.tone].toLowerCase()} letter/email of about ${WORDS.min}–${WORDS.max} words.`,
     rubric: rubric(TONE_LABEL[type.tone], card.points),
     maxScore: 10,
-    minWords: 20,
+    minWords: WORDS.min,
   };
 }
 

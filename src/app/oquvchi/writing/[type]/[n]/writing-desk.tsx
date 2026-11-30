@@ -32,6 +32,8 @@ export type DeskTask = {
   pointsTitle: string;
   points: string[];
   words: { min: number; ideal: number; max: number };
+  /** true bo'lsa: min–max oralig'idan tashqarida tekshiruv tugmasi o'chadi. */
+  strict?: boolean;
   maxScore: number;
   /** Multilevel: 20 ballik bahoga taxminiy daraja ko'rsatiladi. */
   multilevel?: boolean;
@@ -202,7 +204,7 @@ export function WritingDesk({
           <button
             type="button"
             onClick={submit}
-            disabled={pending || words < Math.min(20, Math.round(W.min * 0.4))}
+            disabled={pending || (task.strict ? words < W.min || words > W.max : words < Math.min(20, Math.round(W.min * 0.4)))}
             className="st-cta mt-3 flex h-14 w-full items-center justify-center gap-2 rounded-2xl text-base font-black text-[#1d1608] transition disabled:opacity-50"
             style={{ background: `linear-gradient(135deg, #fff3c4, ${t.color} 50%, #f1a93b)` }}
           >

@@ -5,7 +5,7 @@ import { hasCourseAccess } from "@/lib/course-access";
 import type { Feedback } from "@/lib/ai/feedback";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { createClient } from "@/lib/supabase/server";
-import { WRITING_COURSE, countWords } from "@/lib/writing/data";
+import { WORDS, WRITING_COURSE, countWords, findCard } from "@/lib/writing/data";
 import { findMock } from "@/lib/writing/multilevel";
 import { gradeAndStore, resolveTask } from "@/lib/writing/grade";
 
@@ -73,7 +73,8 @@ export async function checkWriting(cardId: string, text: string): Promise<Writin
   if (!task || typeof text !== "string" || text.length > MAX_TEXT) return { ok: false, error: "Topshiriq topilmadi." };
   if (!(await canWrite(me.id, me.role))) return { ok: false, error: me.role === "teacher" ? "O‘qituvchi ko‘rish rejimida — xatni faqat o‘quvchi topshiradi." : "Bu bo‘lim Pre-Intermediate kursi uchun." };
   const words = countWords(text);
-  if (words < task.minWords) return { ok: false, error: `Juda qisqa: ${words} so‘z. Avval xatni to‘liqroq yozing.` };
+  if (words < task.minWords) return { ok: false, error: `Juda qisqa: ${words} so‘z. Kamida ${task.minWords} so‘z yozing.` };
+  if (findCard(cardId) && words > WORDS.max) return { ok: false, error: `Juda uzun: ${words} so‘z. ${WORDS.max} so‘zdan oshmasin — qisqartiring.` };
 
   const r = await gradeAndStore(me.id, cardId, text, Date.now() + 50_000);
   if (r.ok) return r;

@@ -7,6 +7,8 @@ import { retryFailedWriting } from "@/lib/writing/grade";
 import { TONE_LABEL, WRITING_TYPES } from "@/lib/writing/data";
 import { loadMyWriting, scoreColor, writingAccess } from "@/lib/writing/load";
 import { PhraseChip, SampleLetter } from "../writing-parts";
+import { MlQuiz } from "../multilevel/ml-parts";
+import { WORDS } from "@/lib/writing/data";
 
 /** Fondagi AI navbati uchun vaqt. */
 export const maxDuration = 60;
@@ -80,6 +82,22 @@ export default async function WritingTypePage({ params }: { params: Promise<{ ty
         </div>
       </div>
 
+      {/* FOYDALI SO'ZLAR */}
+      <div>
+        <h2 className="text-[17px] font-black text-white">📖 Foydali so'zlar va collocation'lar</h2>
+        <p className="mb-3 text-xs text-[#808a85]">Shu mavzuda eng ko'p ishlatiladigan so'zlar — xatingizda kamida 3 tasini ishlating.</p>
+        <div className="grid gap-1.5 sm:grid-cols-2">
+          {t.vocab.map((v) => (
+            <div key={v.en} className="flex items-baseline justify-between gap-3 rounded-xl border border-white/[0.06] bg-[#121a17] px-3 py-2">
+              <b lang="en" className="text-[14px]" style={{ color: t.color }}>
+                {v.en}
+              </b>
+              <span className="text-right text-[12px] text-[#a3ada8]">{v.uz}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
       {/* NAMUNA */}
       <div>
         <h2 className="mb-3 text-[17px] font-black text-white">✍️ Namuna</h2>
@@ -94,9 +112,17 @@ export default async function WritingTypePage({ params }: { params: Promise<{ ty
         </div>
       </div>
 
+      {/* AMALDA SINANG */}
+      <div>
+        <h2 className="text-[17px] font-black text-white">🎯 Amalda sinang — {t.practice.length} ta savol</h2>
+        <p className="mb-3 text-xs text-[#808a85]">Iboralar, grammatika va uslubni tekshiring. Har javobdan keyin izoh chiqadi.</p>
+        <MlQuiz mockId={t.id} questions={t.practice} color={t.color} backHref={`/oquvchi/writing/${t.id}#cue-cards`} backLabel="Cue card'larga o'tish" initialBest={null} persist={false} />
+      </div>
+
       {/* CUE CARDS */}
       <div>
-        <h2 className="mb-3 text-[17px] font-black text-white">🎯 Endi o‘zingiz yozing — 3 ta cue card</h2>
+        <h2 id="cue-cards" className="mb-1 scroll-mt-20 text-[17px] font-black text-white">🎯 Endi o‘zingiz yozing — 3 ta cue card</h2>
+        <p className="mb-3 text-xs text-[#808a85]">📏 Hajm: <b className="text-white">{WORDS.min}–{WORDS.max} so'z</b>. Kam yoki ko'p bo'lsa, AI tekshiruvi ochilmaydi.</p>
         <div className="grid gap-3 lg:grid-cols-3">
           {t.cards.map((c) => {
             const a = mine.get(`${t.id}-${c.n}`);
@@ -128,6 +154,16 @@ export default async function WritingTypePage({ params }: { params: Promise<{ ty
                     </li>
                   ))}
                 </ul>
+                {c.sample ? (
+                  <details className="group mt-3 rounded-2xl border border-white/10 bg-black/20 px-3 py-2">
+                    <summary className="cursor-pointer list-none text-[13px] font-bold" style={{ color: t.color }}>
+                      📝 Namuna javobni ko'rish
+                    </summary>
+                    <p lang="en" className="mt-2 whitespace-pre-line font-serif text-[14px] leading-relaxed text-[#e6e0d2]">
+                      {c.sample}
+                    </p>
+                  </details>
+                ) : null}
                 {access.open ? (
                   <Link
                     href={`/oquvchi/writing/${t.id}/${c.n}`}

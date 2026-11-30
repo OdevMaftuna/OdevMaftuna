@@ -229,7 +229,7 @@ function OrderQ({ q, idx, onDone, done }: { q: Extract<MlQuestion, { type: "orde
   );
 }
 
-export function MlQuiz({ mockId, questions, color, backHref, initialBest }: { mockId: string; questions: MlQuestion[]; color: string; backHref: string; initialBest: number | null }) {
+export function MlQuiz({ mockId, questions, color, backHref, initialBest, persist = true, backLabel = "Mockga qaytish" }: { mockId: string; questions: MlQuestion[]; color: string; backHref: string; initialBest: number | null; persist?: boolean; backLabel?: string }) {
   const [i, setI] = useState(0);
   const [answers, setAnswers] = useState<(boolean | null)[]>(() => questions.map(() => null));
   const [choice, setChoice] = useState<number | null>(null);
@@ -247,7 +247,7 @@ export function MlQuiz({ mockId, questions, color, backHref, initialBest }: { mo
     if (i < questions.length - 1) setI(i + 1);
     else {
       setFinished(true);
-      start(async () => {
+      if (persist) start(async () => {
         const r = await saveMlQuiz(mockId, answers.filter(Boolean).length);
         if (r.ok) setBest(r.best);
       });
@@ -277,7 +277,7 @@ export function MlQuiz({ mockId, questions, color, backHref, initialBest }: { mo
             ↻ Qayta ishlash
           </button>
           <Link href={backHref} className="rounded-2xl border border-white/15 px-5 py-3 text-sm font-bold text-white">
-            ← Mockga qaytish
+            ← {backLabel}
           </Link>
         </div>
       </div>

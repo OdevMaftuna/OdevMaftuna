@@ -29,13 +29,14 @@ export default async function WritePage({ params }: { params: Promise<{ type: st
       </Link>
       <WritingDesk
         cardId={`${t.id}-${card.n}`}
-        type={{ id: t.id, title: t.title, icon: t.icon, color: t.color, tone: t.tone, structure: t.structure, phrases: t.phrases, sample: t.sample.answer }}
+        type={{ id: t.id, title: t.title, icon: t.icon, color: t.color, tone: t.tone, structure: t.structure, phrases: t.phrases, sample: card.sample ?? t.sample.answer }}
         task={{
           kicker: `${t.title.toUpperCase()} · CUE CARD ${card.n} · ${TONE_LABEL[t.tone].toUpperCase()}`,
           text: card.task,
           pointsTitle: "You should include: (bajarganingizni belgilang)",
           points: card.points,
           words: WORDS,
+          strict: true,
           maxScore: 10,
         }}
         initial={{
