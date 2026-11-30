@@ -1,5 +1,32 @@
 [
  {
+  "unit": 0,
+  "code": "I",
+  "title": "Present simple vs continuous; articles",
+  "uz": "Hozirgi oddiy va davomiy zamon; artikllar (a / an / the)",
+  "topics": [
+   "Present simple vs present continuous",
+   "Articles: a / an / the / no article"
+  ],
+  "parts": [
+   [
+    "verb",
+    30,
+    "Present simple or present continuous"
+   ],
+   [
+    "choose",
+    30,
+    "Articles a / an / the / – ; likes + -ing"
+   ],
+   [
+    "correct",
+    20,
+    "Mistakes with tenses and articles"
+   ]
+  ]
+ },
+ {
   "unit": 1,
   "code": "1",
   "title": "Past simple; should",

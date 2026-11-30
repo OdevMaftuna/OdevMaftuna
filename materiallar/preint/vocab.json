@@ -1,5 +1,275 @@
 [
  {
+  "unit": 0,
+  "words": [
+   {
+    "en": "beard",
+    "pos": "n",
+    "uz": "soqol"
+   },
+   {
+    "en": "black",
+    "pos": "adj",
+    "uz": "qora"
+   },
+   {
+    "en": "board games",
+    "pos": "n",
+    "uz": "stol o'yinlari"
+   },
+   {
+    "en": "bowling",
+    "pos": "n",
+    "uz": "bouling"
+   },
+   {
+    "en": "brown",
+    "pos": "adj",
+    "uz": "jigarrang"
+   },
+   {
+    "en": "canteen",
+    "pos": "n",
+    "uz": "oshxona (maktab/ishxonada)"
+   },
+   {
+    "en": "chemistry",
+    "pos": "n",
+    "uz": "kimyo"
+   },
+   {
+    "en": "chess",
+    "pos": "n",
+    "uz": "shaxmat"
+   },
+   {
+    "en": "classroom",
+    "pos": "n",
+    "uz": "sinfxona"
+   },
+   {
+    "en": "coat",
+    "pos": "n",
+    "uz": "palto / kurtka"
+   },
+   {
+    "en": "corridor",
+    "pos": "n",
+    "uz": "koridor"
+   },
+   {
+    "en": "curly",
+    "pos": "adj",
+    "uz": "jingalak"
+   },
+   {
+    "en": "dance",
+    "pos": "n",
+    "uz": "raqs"
+   },
+   {
+    "en": "dark",
+    "pos": "adj",
+    "uz": "qora / to'q rangli"
+   },
+   {
+    "en": "desk",
+    "pos": "n",
+    "uz": "parta / yozuv stoli"
+   },
+   {
+    "en": "drama",
+    "pos": "n",
+    "uz": "drama / teatr san'ati"
+   },
+   {
+    "en": "drawing",
+    "pos": "n",
+    "uz": "rasm chizish"
+   },
+   {
+    "en": "fair",
+    "pos": "adj",
+    "uz": "malla / ochiq rangli (soch)"
+   },
+   {
+    "en": "geography",
+    "pos": "n",
+    "uz": "geografiya"
+   },
+   {
+    "en": "gym",
+    "pos": "n",
+    "uz": "sport zal"
+   },
+   {
+    "en": "hair",
+    "pos": "n",
+    "uz": "soch"
+   },
+   {
+    "en": "hall",
+    "pos": "n",
+    "uz": "zal / dahliz"
+   },
+   {
+    "en": "hat",
+    "pos": "n",
+    "uz": "shapka / shlyapa"
+   },
+   {
+    "en": "homework",
+    "pos": "n",
+    "uz": "uy vazifasi"
+   },
+   {
+    "en": "ice skating",
+    "pos": "n",
+    "uz": "konki uchish"
+   },
+   {
+    "en": "interactive whiteboard",
+    "pos": "n",
+    "uz": "elektron doska"
+   },
+   {
+    "en": "IT [information technology]",
+    "pos": "n",
+    "uz": "informatika"
+   },
+   {
+    "en": "jacket",
+    "pos": "n",
+    "uz": "kurtka / pidjak"
+   },
+   {
+    "en": "jumper",
+    "pos": "n",
+    "uz": "sviter / jemper"
+   },
+   {
+    "en": "laptop",
+    "pos": "n",
+    "uz": "noutbuk"
+   },
+   {
+    "en": "leggings",
+    "pos": "n",
+    "uz": "leginsi (shim)"
+   },
+   {
+    "en": "long",
+    "pos": "adj",
+    "uz": "uzun"
+   },
+   {
+    "en": "moustache",
+    "pos": "n",
+    "uz": "mo'ylov"
+   },
+   {
+    "en": "music",
+    "pos": "n",
+    "uz": "muzika"
+   },
+   {
+    "en": "noticeboard",
+    "pos": "n",
+    "uz": "e'lonlar taxtasi"
+   },
+   {
+    "en": "PE [physical education]",
+    "pos": "n",
+    "uz": "jismoniy tarbiya"
+   },
+   {
+    "en": "picnic",
+    "pos": "n",
+    "uz": "piknik"
+   },
+   {
+    "en": "playing field",
+    "pos": "n",
+    "uz": "o'yin maydoni"
+   },
+   {
+    "en": "reception",
+    "pos": "n",
+    "uz": "qabulxona"
+   },
+   {
+    "en": "red",
+    "pos": "adj",
+    "uz": "qizil"
+   },
+   {
+    "en": "shirt",
+    "pos": "n",
+    "uz": "ko'ylak (erkaklar)"
+   },
+   {
+    "en": "short",
+    "pos": "adj",
+    "uz": "kalta / past bo'yli"
+   },
+   {
+    "en": "skateboarding",
+    "pos": "n",
+    "uz": "skeytbord uchish"
+   },
+   {
+    "en": "staff room",
+    "pos": "n",
+    "uz": "o'qituvchilar xonasi"
+   },
+   {
+    "en": "straight",
+    "pos": "adj",
+    "uz": "tekis (soch)"
+   },
+   {
+    "en": "sweatshirt",
+    "pos": "n",
+    "uz": "svitshot / qalin kofta"
+   },
+   {
+    "en": "textbook",
+    "pos": "n",
+    "uz": "darslik"
+   },
+   {
+    "en": "tie",
+    "pos": "n",
+    "uz": "galstuk"
+   },
+   {
+    "en": "trousers",
+    "pos": "n",
+    "uz": "shim"
+   },
+   {
+    "en": "video games",
+    "pos": "n",
+    "uz": "video o'yinlar"
+   },
+   {
+    "en": "walk",
+    "pos": "n",
+    "uz": "sayr / piyoda yurish"
+   },
+   {
+    "en": "wavy",
+    "pos": "adj",
+    "uz": "to'lqinli (soch)"
+   },
+   {
+    "en": "whiteboard",
+    "pos": "n",
+    "uz": "oq doska"
+   }
+  ]
+ },
+ {
   "unit": 1,
   "words": [
    {

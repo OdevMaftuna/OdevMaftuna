@@ -48,7 +48,7 @@ export default async function TeacherTopicPage({ params }: { params: Promise<{ i
       </Link>
       <header>
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">
-          {topic.courses?.name} · Unit {topic.unit} · {topic.code}
+          {topic.courses?.name} · Unit {topic.unit === 0 ? "I" : topic.unit} · {topic.code}
         </p>
         <h1 lang="en" className="mt-1 text-xl font-semibold tracking-tight">{topic.title}</h1>
         <p className="text-sm text-neutral-600">{topic.title_uz}</p>
