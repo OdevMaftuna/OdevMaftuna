@@ -106,35 +106,43 @@ function Card({ s, now }: { s: SupportCard; now: number }) {
 }
 
 function AssignRow({ g, candidates }: { g: SupportBoard["allGroups"][number]; candidates: SupportBoard["candidates"] }) {
-  const [value, setValue] = useState(g.supportId ?? "");
+  const [values, setValues] = useState<[string, string]>([g.supportId ?? "", g.support2Id ?? ""]);
   const [pending, start] = useTransition();
   const [msg, setMsg] = useState<string | null>(null);
+  const pick = (slot: 1 | 2) => (
+    <select
+      value={values[slot - 1]}
+      disabled={pending}
+      onChange={(e) => {
+        const v = e.target.value;
+        const prev = values;
+        setValues(slot === 1 ? [v, prev[1]] : [prev[0], v]);
+        start(async () => {
+          const r = await setGroupSupport(g.id, v || null, slot);
+          if (r.error) setValues(prev);
+          setMsg(r.error ?? "✓");
+        });
+      }}
+      className="rounded-xl border border-white/10 bg-black/30 px-2 py-1.5 text-sm text-white"
+    >
+      <option value="">{slot === 1 ? "— mas’ul yo‘q —" : "— 2-support yo‘q —"}</option>
+      {candidates
+        .filter((c) => c.id !== values[slot === 1 ? 1 : 0])
+        .map((c) => (
+          <option key={c.id} value={c.id}>
+            🛟 {c.name}
+          </option>
+        ))}
+    </select>
+  );
   return (
     <li className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-white/[0.03] px-3 py-2">
       <Link href={`/oqituvchi/guruhlar/${g.id}`} className="font-bold text-white hover:text-[#7ddc5a]">
         {g.name}
       </Link>
-      <span className="flex items-center gap-2">
-        <select
-          value={value}
-          disabled={pending}
-          onChange={(e) => {
-            const v = e.target.value;
-            setValue(v);
-            start(async () => {
-              const r = await setGroupSupport(g.id, v || null);
-              setMsg(r.error ?? "✓");
-            });
-          }}
-          className="rounded-xl border border-white/10 bg-black/30 px-2 py-1.5 text-sm text-white"
-        >
-          <option value="">— mas’ul yo‘q —</option>
-          {candidates.map((c) => (
-            <option key={c.id} value={c.id}>
-              🛟 {c.name}
-            </option>
-          ))}
-        </select>
+      <span className="flex flex-wrap items-center gap-2">
+        {pick(1)}
+        {pick(2)}
         {msg ? <span className={`text-xs ${msg === "✓" ? "text-[#7ddc5a]" : "text-[#ff9a9a]"}`}>{msg}</span> : null}
       </span>
     </li>

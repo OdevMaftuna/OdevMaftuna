@@ -21,6 +21,8 @@ export type DailyGroup = {
   teacherName: string | null;
   /** Mas'ul support o'qituvchi (0023). */
   supportId: string | null;
+  /** Barcha mas'ul supportlar (support_id + support2_id, 0024). */
+  supportIds: string[];
   low: LowScore[];
   courseName: string | null;
   today: { id: string; title: string; dueAt: string; done: DailyPerson[]; notDone: DailyPerson[] } | null;
@@ -31,7 +33,7 @@ export type DailyGroup = {
 export async function loadDailyHomework(now = Date.now()): Promise<DailyGroup[]> {
   const admin = createAdminClient();
   const [{ data: groups }, { data: members }, { data: teachers }, { data: courses }, shifts] = await Promise.all([
-    admin.from("class_groups").select("id, name, course_id, teacher_id, support_id, sort").order("sort"),
+    admin.from("class_groups").select("id, name, course_id, teacher_id, support_id, support2_id, sort").order("sort"),
     admin.from("group_members").select("id, group_id, student_id, full_name, phone").eq("status", "approved"),
     admin.from("profiles").select("id, full_name").eq("role", "teacher"),
     admin.from("courses").select("id, name"),
@@ -82,7 +84,7 @@ export async function loadDailyHomework(now = Date.now()): Promise<DailyGroup[]>
   const tName = new Map(((teachers ?? []) as { id: string; full_name: string }[]).map((t) => [t.id, t.full_name]));
   const cName = new Map(((courses ?? []) as { id: string; name: string }[]).map((c) => [c.id, c.name]));
 
-  return ((groups ?? []) as { id: string; name: string; course_id: string | null; teacher_id: string | null; support_id: string | null }[]).map((g) => {
+  return ((groups ?? []) as { id: string; name: string; course_id: string | null; teacher_id: string | null; support_id: string | null; support2_id: string | null }[]).map((g) => {
     const ms = ((members ?? []) as { id: string; group_id: string; student_id: string | null; full_name: string; phone: string | null }[])
       .filter((m) => m.group_id === g.id)
       .map((m) => ({ memberId: m.id, studentId: m.student_id, name: m.full_name, phone: m.phone }))
@@ -104,6 +106,7 @@ export async function loadDailyHomework(now = Date.now()): Promise<DailyGroup[]>
       groupName: g.name,
       teacherId: g.teacher_id,
       supportId: g.support_id,
+      supportIds: [g.support_id, g.support2_id].filter((x): x is string => Boolean(x)),
       low,
       teacherName: g.teacher_id ? (tName.get(g.teacher_id) ?? null) : null,
       courseName: g.course_id ? (cName.get(g.course_id) ?? null) : null,

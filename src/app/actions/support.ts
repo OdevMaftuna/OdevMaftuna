@@ -17,8 +17,8 @@ const KINDS = ["remind", "call", "explain", "retake", "note"] as const;
 /** Guruhga mas'ul supportmi (yoki asosiy o'qituvchi). */
 async function canActOn(me: { id: string; isAdmin: boolean }, groupId: string): Promise<boolean> {
   if (me.isAdmin) return true;
-  const { data } = await createAdminClient().from("class_groups").select("support_id, teacher_id").eq("id", groupId).maybeSingle();
-  return data?.support_id === me.id || data?.teacher_id === me.id;
+  const { data } = await createAdminClient().from("class_groups").select("support_id, support2_id, teacher_id").eq("id", groupId).maybeSingle();
+  return data?.support_id === me.id || data?.support2_id === me.id || data?.teacher_id === me.id;
 }
 
 export async function logSupportAction(input: {
@@ -62,7 +62,7 @@ export async function logSupportAction(input: {
 }
 
 /** Guruhga mas'ul support biriktirish — faqat asosiy o'qituvchi. */
-export async function setGroupSupport(groupId: string, supportId: string | null): Promise<{ error?: string }> {
+export async function setGroupSupport(groupId: string, supportId: string | null, slot: 1 | 2 = 1): Promise<{ error?: string }> {
   const me = await requireTeacher();
   if (!me.isAdmin) return { error: "Bu amal faqat asosiy o‘qituvchi uchun." };
   if (!uuid.safeParse(groupId).success || (supportId && !uuid.safeParse(supportId).success)) return { error: "Noto‘g‘ri so‘rov." };
@@ -71,7 +71,13 @@ export async function setGroupSupport(groupId: string, supportId: string | null)
     const { data: t } = await admin.from("profiles").select("role").eq("id", supportId).maybeSingle();
     if (t?.role !== "teacher") return { error: "O‘qituvchi topilmadi." };
   }
-  const { error } = await admin.from("class_groups").update({ support_id: supportId }).eq("id", groupId);
+  // 0024: guruhda 2 ta support bo'lishi mumkin (slot 1 — support_id, slot 2 — support2_id).
+  const { data: g } = await admin.from("class_groups").select("support_id, support2_id").eq("id", groupId).maybeSingle();
+  if (supportId && (slot === 1 ? g?.support2_id : g?.support_id) === supportId) return { error: "Bu support guruhga allaqachon biriktirilgan." };
+  const { error } = await admin
+    .from("class_groups")
+    .update(slot === 2 ? { support2_id: supportId } : { support_id: supportId })
+    .eq("id", groupId);
   if (error) return { error: "Saqlab bo‘lmadi." };
   refresh();
   return {};

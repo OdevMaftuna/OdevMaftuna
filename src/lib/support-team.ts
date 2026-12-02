@@ -5,7 +5,7 @@ import { loadSupportFlags } from "@/lib/support";
 
 /**
  * SUPPORT JAMOASI (0023).
- *  - Har bir guruhga bitta mas'ul support (class_groups.support_id).
+ *  - Har bir guruhga 1–2 mas'ul support (class_groups.support_id, support2_id — 0024).
  *  - Support o'quvchi bilan qilgan ishini belgilaydi (support_actions): eslatma, qo'ng'iroq, mavzu tushuntirish, 100/100.
  *  - Asosiy o'qituvchi har bir support qanday ishlayotganini ko'radi (loadSupportBoard).
  */
@@ -35,7 +35,7 @@ export type SupportDeskData = {
 };
 
 export async function loadSupportDesk(supportId: string, now = Date.now()): Promise<SupportDeskData | null> {
-  const groups = (await loadDailyHomework(now).catch(() => [] as DailyGroup[])).filter((g) => g.supportId === supportId);
+  const groups = (await loadDailyHomework(now).catch(() => [] as DailyGroup[])).filter((g) => g.supportIds.includes(supportId));
   if (!groups.length) return null;
   const studentIds = [
     ...new Set(groups.flatMap((g) => [...(g.today?.notDone ?? []), ...(g.today?.done ?? [])].map((p) => p.studentId).concat(g.low.map((l) => l.studentId))).filter((x): x is string => Boolean(x))),
@@ -96,7 +96,7 @@ export type SupportBoard = {
   /** Mas'ul support biriktirilmagan guruhlar. */
   unassigned: { id: string; name: string }[];
   /** Biriktirish uchun barcha guruhlar va mumkin bo'lgan supportlar. */
-  allGroups: { id: string; name: string; supportId: string | null }[];
+  allGroups: { id: string; name: string; supportId: string | null; support2Id: string | null }[];
   candidates: { id: string; name: string }[];
   now: number;
 };
@@ -106,7 +106,7 @@ export async function loadSupportBoard(now = Date.now()): Promise<SupportBoard> 
   const since7 = new Date(now - 7 * DAY).toISOString();
   const [{ data: teachers }, { data: groups }, daily, { data: acts }, { data: msgs }, { data: checks }, { data: studentNames }] = await Promise.all([
     admin.from("profiles").select("id, full_name, is_admin").eq("role", "teacher").eq("is_active", true),
-    admin.from("class_groups").select("id, name, support_id, sort").order("sort"),
+    admin.from("class_groups").select("id, name, support_id, support2_id, sort").order("sort"),
     loadDailyHomework(now).catch(() => [] as DailyGroup[]),
     admin.from("support_actions").select("support_id, student_id, group_id, kind, note, created_at").gte("created_at", since7).order("created_at", { ascending: false }).limit(5000),
     admin.from("chat_messages").select("sender_id, created_at").gte("created_at", since7).limit(20000),
@@ -114,9 +114,9 @@ export async function loadSupportBoard(now = Date.now()): Promise<SupportBoard> 
     admin.from("profiles").select("id, full_name").eq("role", "student").limit(5000),
   ]);
   const tList = ((teachers ?? []) as { id: string; full_name: string; is_admin: boolean }[]).filter((t) => !t.is_admin);
-  const gList = (groups ?? []) as { id: string; name: string; support_id: string | null }[];
+  const gList = (groups ?? []) as { id: string; name: string; support_id: string | null; support2_id: string | null }[];
   const flags = await loadSupportFlags(tList.map((t) => t.id));
-  const assigned = new Set(gList.map((g) => g.support_id).filter(Boolean));
+  const assigned = new Set(gList.flatMap((g) => [g.support_id, g.support2_id]).filter(Boolean));
   const supportIds = tList.filter((t) => flags.has(t.id) || assigned.has(t.id)).map((t) => t.id);
   const sName = new Map(((studentNames ?? []) as { id: string; full_name: string }[]).map((s) => [s.id, s.full_name]));
   const gName = new Map(gList.map((g) => [g.id, g.name]));
@@ -133,8 +133,8 @@ export async function loadSupportBoard(now = Date.now()): Promise<SupportBoard> 
 
   const supports: SupportCard[] = supportIds.map((id) => {
     const t = tList.find((x) => x.id === id)!;
-    const myGroups = gList.filter((g) => g.support_id === id);
-    const myDaily = daily.filter((d) => d.supportId === id);
+    const myGroups = gList.filter((g) => g.support_id === id || g.support2_id === id);
+    const myDaily = daily.filter((d) => d.supportIds.includes(id));
     const mine = actions.filter((a) => a.support_id === id);
     const perKind7d = { remind: 0, call: 0, explain: 0, retake: 0, note: 0 } as Record<ActionKind, number>;
     for (const a of mine) perKind7d[a.kind]++;
@@ -212,8 +212,8 @@ export async function loadSupportBoard(now = Date.now()): Promise<SupportBoard> 
 
   return {
     supports,
-    unassigned: gList.filter((g) => !g.support_id).map((g) => ({ id: g.id, name: g.name })),
-    allGroups: gList.map((g) => ({ id: g.id, name: g.name, supportId: g.support_id })),
+    unassigned: gList.filter((g) => !g.support_id && !g.support2_id).map((g) => ({ id: g.id, name: g.name })),
+    allGroups: gList.map((g) => ({ id: g.id, name: g.name, supportId: g.support_id, support2Id: g.support2_id })),
     candidates: tList.filter((t) => flags.has(t.id) || assigned.has(t.id)).map((t) => ({ id: t.id, name: t.full_name })),
     now,
   };

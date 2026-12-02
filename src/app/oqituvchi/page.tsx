@@ -38,11 +38,11 @@ export default async function TeacherDashboard() {
   const manager = profile.isAdmin || (await isSupportTeacher(profile.id));
   const allDaily = await loadDailyHomework().catch(() => []);
   // Mas'ul support: o'z stoli (pastda) + umumiy panelda faqat o'z guruhlari. Admin — hammasi.
-  const mySupportGroups = allDaily.some((g) => g.supportId === profile.id);
+  const mySupportGroups = allDaily.some((g) => g.supportIds.includes(profile.id));
   const daily = profile.isAdmin
     ? allDaily
     : mySupportGroups
-      ? allDaily.filter((g) => g.supportId === profile.id || g.teacherId === profile.id)
+      ? allDaily.filter((g) => g.supportIds.includes(profile.id) || g.teacherId === profile.id)
       : manager
         ? allDaily
         : allDaily.filter((g) => g.teacherId === profile.id);

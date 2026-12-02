@@ -69,12 +69,13 @@ export default async function GuidePage() {
   // Kim qaysi guruhga mas'ul (0023) — jonli ro'yxat.
   const admin = createAdminClient();
   const [{ data: groupRows }, { data: teacherRows }] = await Promise.all([
-    admin.from("class_groups").select("name, support_id, sort").not("support_id", "is", null).order("sort"),
+    admin.from("class_groups").select("name, support_id, support2_id, sort").order("sort"),
     admin.from("profiles").select("id, full_name").eq("role", "teacher"),
   ]);
   const tName = new Map(((teacherRows ?? []) as { id: string; full_name: string }[]).map((t) => [t.id, t.full_name]));
   const owners = new Map<string, string[]>();
-  for (const g of (groupRows ?? []) as { name: string; support_id: string }[]) owners.set(g.support_id, [...(owners.get(g.support_id) ?? []), g.name]);
+  for (const g of (groupRows ?? []) as { name: string; support_id: string | null; support2_id: string | null }[])
+    for (const sid of [g.support_id, g.support2_id]) if (sid) owners.set(sid, [...(owners.get(sid) ?? []), g.name]);
   const myGroups = owners.get(me.id) ?? [];
 
   return (
