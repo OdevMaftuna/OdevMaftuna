@@ -2,6 +2,7 @@
  * FAQAT SPEAKING KURSINI JOYLASH (masalan, Logistika speaking kurslari)
  *
  *   node --env-file=.env.local scripts/load-speaking.mjs materiallar/logistika/beginner "Logistika Beginner" --start 2026-12-10
+ *   ... --undated  — sanasiz: hamma mavzu birdan ochiladi, o'quvchi o'z tezligida ishlaydi (muddat 2027-yil oxiri)
  *   ... --remove   — shu kursdagi speaking darslarini o'chiradi (javob bo'lsa --force kerak)
  *
  * Papkada: speaking.json (har biri: topic, title, uzTitle, grammar, questions, vocab, phrases, sample).
@@ -16,6 +17,7 @@ import { createClient } from "@supabase/supabase-js";
 const [dir, courseName, ...flags] = process.argv.slice(2);
 const remove = flags.includes("--remove");
 const force = flags.includes("--force");
+const undated = flags.includes("--undated");
 const start = flags.includes("--start") ? flags[flags.indexOf("--start") + 1] : null;
 if (!dir || !courseName || (!remove && !/^\d{4}-\d{2}-\d{2}$/.test(start ?? ""))) {
   console.error('Foydalanish: node --env-file=.env.local scripts/load-speaking.mjs <papka> "<kurs nomi>" --start YYYY-MM-DD [--remove]');
@@ -72,13 +74,14 @@ const DAY = 86_400_000;
 const base = Date.parse(`${start}T02:00:00Z`); // 07:00 Toshkent
 const rows = topics.map((t, i) => ({
   course_id: course.id,
-  title: `${i + 1}-kun · Speaking: ${t.title}`,
-  instructions: `Bugungi dars. Speaking: “${t.title}” (${t.uzTitle}) — 20 ta ovozli javob, har biri kamida 1 daqiqa. Mavzu so'zlari bilan 4 ta gap.`,
+  title: undated ? `Speaking ${i + 1}: ${t.title}` : `${i + 1}-kun · Speaking: ${t.title}`,
+  instructions: `${undated ? "Mavzu" : "Bugungi dars"}. Speaking: “${t.title}” (${t.uzTitle}) — 20 ta ovozli javob, har biri kamida 1 daqiqa. Mavzu so'zlari bilan 4 ta gap.`,
   submission_type: "text",
   rubric: "",
   max_score: 100,
-  publish_at: new Date(base + i * DAY).toISOString(),
-  due_at: new Date(base + i * DAY + 20 * 3_600_000).toISOString(), // ertasi kuni 03:00 Toshkent
+  // Sanasiz: hammasi bugun ochiladi, muddat uzoq (tartib saqlansin deb har biri 1 daqiqa farq bilan).
+  publish_at: undated ? new Date(base - 2 * 3_600_000).toISOString() : new Date(base + i * DAY).toISOString(),
+  due_at: undated ? new Date(Date.parse("2027-12-31T18:00:00Z") + i * 60_000).toISOString() : new Date(base + i * DAY + 20 * 3_600_000).toISOString(),
   late_allowed: true,
   late_penalty_percent: 20,
   lesson: {

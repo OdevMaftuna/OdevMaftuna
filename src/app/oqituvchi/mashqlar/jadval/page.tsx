@@ -14,13 +14,14 @@ export const metadata: Metadata = { title: "Mashqlar — umumiy jadval" };
  * Har bir katakda — eng yaxshi natija (%). Har bir mashqqa alohida kirmasdan, kim nimani ishlaganini bir qarashda ko'rish uchun.
  */
 
-type Kind = TopicKind | "writing";
+type Kind = TopicKind | "writing" | "speaking";
 const KINDS: { key: Kind; label: string }[] = [
   { key: "grammar", label: "Grammatika" },
   { key: "vocab", label: "Lug‘at" },
   { key: "phrasal", label: "Useful phrases" },
   { key: "reading", label: "Reading" },
   { key: "writing", label: "✍️ Writing" },
+  { key: "speaking", label: "🎙 Speaking" },
 ];
 
 /** Writing card_id → ustun: qisqa nom, to'liq nom, guruh sarlavhasi, maksimal ball, tartib. */
@@ -68,6 +69,9 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
   /** Ustunlar guruhi sarlavhasi: Unit 1 / Mock 2 / Formal letter. */
   const unitLabel = new Map<number, string>();
   const isWriting = kind === "writing";
+  const isSpeaking = kind === "speaking";
+  /** Ustun nomini bosganda ochiladigan sahifa (mashq / vazifa). */
+  const colHref = new Map<string, string>();
   let students: { id: string; name: string }[] = [];
   const cells = new Map<string, Cell>();
   if (group) {
@@ -75,9 +79,39 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
       admin.from("practice_topics").select("id, course_id, kind, unit, code, title, title_uz, sort_order").eq("course_id", group.course_id!).eq("published", true).order("sort_order"),
       admin.from("group_members").select("student_id, full_name").eq("group_id", group.id).eq("status", "approved").not("student_id", "is", null),
     ]);
-    topics = isWriting ? [] : ((tRaw ?? []) as Topic[]).filter((t) => kind === "all" || t.kind === kind).sort((a, b) => a.unit - b.unit || a.sort_order - b.sort_order);
+    topics = isWriting || isSpeaking ? [] : ((tRaw ?? []) as Topic[]).filter((t) => kind === "all" || t.kind === kind).sort((a, b) => a.unit - b.unit || a.sort_order - b.sort_order);
     for (const t of topics) unitLabel.set(t.unit, `Unit ${t.unit === 0 ? "I" : t.unit}`);
     students = ((mRaw ?? []) as { student_id: string; full_name: string }[]).map((m) => ({ id: m.student_id, name: m.full_name })).sort((a, b) => a.name.localeCompare(b.name));
+    if (isSpeaking) {
+      // Speaking darslari (kurs vazifalari): har bir mavzu — ustun, katakda topshirilgan darsning bahosi.
+      type A = { id: string; title: string; max_score: number | null; lesson: { day?: number; speaking?: { title: string; topic: number } } | null };
+      const { data: aRaw } = await admin.from("assignments").select("id, title, max_score, lesson").eq("course_id", group.course_id!).not("lesson", "is", null).order("due_at");
+      const list = ((aRaw ?? []) as A[]).filter((a) => a.lesson?.speaking);
+      topics = list.map((a, i) => {
+        const n = a.lesson?.speaking?.topic ?? i + 1;
+        const block = Math.floor((n - 1) / 10);
+        unitLabel.set(block, `Mavzu ${block * 10 + 1}–${block * 10 + 10}`);
+        colHref.set(a.id, `/oqituvchi/vazifalar/${a.id}`);
+        return { id: a.id, course_id: group.course_id!, kind: "grammar" as TopicKind, unit: block, code: String(n), title: a.lesson!.speaking!.title, title_uz: "", sort_order: n };
+      });
+      const maxOf = new Map(list.map((a) => [a.id, a.max_score || 100]));
+      if (list.length && students.length) {
+        type Sub = { assignment_id: string; student_id: string; ai_score: number | null; teacher_score: number | null };
+        const subs: Sub[] = [];
+        for (let i = 0; i < list.length; i += 100) {
+          const chunk = list.slice(i, i + 100).map((a) => a.id);
+          subs.push(
+            ...(await fetchAll<Sub>((a, b) =>
+              admin.from("submissions").select("assignment_id, student_id, ai_score, teacher_score").in("assignment_id", chunk).in("student_id", students.map((x) => x.id)).range(a, b),
+            )),
+          );
+        }
+        for (const sb of subs) {
+          const v = sb.teacher_score ?? sb.ai_score;
+          cells.set(`${sb.assignment_id}:${sb.student_id}`, { pct: v == null ? null : Math.round((Number(v) / maxOf.get(sb.assignment_id)!) * 100), tr: null, ts: null, started: true });
+        }
+      }
+    }
     if (isWriting && students.length) {
       // Writing: guruh o'quvchilari yozgan (qoralama emas) xatlar — ustunlar faqat kimdir yozgan cue card'lar.
       type W = { student_id: string; card_id: string; status: string; score: number | null };
@@ -103,7 +137,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
     const ids = topics.map((t) => t.id);
     const sids = students.map((s) => s.id);
     const atts: Att[] = [];
-    for (let i = 0; !isWriting && i < ids.length && sids.length; i += 100) {
+    for (let i = 0; !isWriting && !isSpeaking && i < ids.length && sids.length; i += 100) {
       const chunk = ids.slice(i, i + 100);
       atts.push(
         ...(await fetchAll<Att>((a, b) =>
@@ -191,7 +225,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
           </div>
 
           {!topics.length ? (
-            <p className="text-sm text-neutral-500">{isWriting ? "Bu guruhda hali hech kim writing yozmagan." : "Bu kursda bu turdagi mashq yo‘q."}</p>
+            <p className="text-sm text-neutral-500">{isWriting ? "Bu guruhda hali hech kim writing yozmagan." : isSpeaking ? "Bu guruh kursida speaking darslari yo‘q." : "Bu kursda bu turdagi mashq yo‘q."}</p>
           ) : !students.length ? (
             <p className="text-sm text-neutral-500">Guruhda saytda hisobi bor o‘quvchi yo‘q.</p>
           ) : (
@@ -224,7 +258,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
                           {isWriting ? (
                             <span className="block whitespace-nowrap">{t.code}</span>
                           ) : (
-                            <Link href={`/oqituvchi/mashqlar/${t.id}`} className="block hover:text-[#7ddc5a]">
+                            <Link href={colHref.get(t.id) ?? `/oqituvchi/mashqlar/${t.id}`} className="block hover:text-[#7ddc5a]">
                               {t.code}
                             </Link>
                           )}
@@ -252,7 +286,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
                         {topics.map((t, i) => {
                           const c = cells.get(`${t.id}:${s.id}`);
                           const first = i === 0 || topics[i - 1].unit !== t.unit;
-                          const tip = `${isWriting ? "" : `${t.code} `}${t.title}${c?.tr != null ? ` · tarjima ${c.tr}%` : ""}${c?.ts != null ? ` · test ${c.ts}%` : ""}${c && c.pct == null ? " · boshlagan, tekshirmagan" : ""}`;
+                          const tip = `${isWriting ? "" : `${t.code}. `}${t.title}${c?.tr != null ? ` · tarjima ${c.tr}%` : ""}${c?.ts != null ? ` · test ${c.ts}%` : ""}${c && c.pct == null ? " · boshlagan, tekshirmagan" : ""}`;
                           return (
                             <td key={t.id} className={`px-0.5 py-1 text-center ${first ? "border-l border-white/[0.06]" : ""}`}>
                               {c?.pct != null ? (
@@ -286,7 +320,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
             </div>
           )}
           <p className="text-[11px] text-neutral-500">
-            <b>—</b> ishlamagan · <b>…</b> {isWriting ? "yuborgan, baho hali chiqmagan" : "boshlagan, lekin tekshirmagan"} · foiz — eng yaxshi natija. Ustun nomini bossangiz — o‘sha mashqning batafsil sahifasi.
+            <b>—</b> ishlamagan · <b>…</b> {isWriting || isSpeaking ? "yuborgan, baho hali chiqmagan" : "boshlagan, lekin tekshirmagan"} · foiz — eng yaxshi natija. Ustun nomini bossangiz — o‘sha mashqning batafsil sahifasi.
           </p>
         </>
       ) : null}

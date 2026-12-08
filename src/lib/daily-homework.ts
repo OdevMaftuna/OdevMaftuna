@@ -53,7 +53,8 @@ export async function loadDailyHomework(now = Date.now()): Promise<DailyGroup[]>
         .order("due_at")
     : { data: [] as never[] };
   type A = { id: string; title: string; course_id: string; publish_at: string; due_at: string };
-  const list = (assignments ?? []) as A[];
+  // Faqat kunlik vazifalar: sanasiz (o'z tezligida ishlanadigan, masalan speaking kursi) darslar kunlik nazoratga kirmaydi.
+  const list = ((assignments ?? []) as A[]).filter((a) => Date.parse(a.due_at) - Date.parse(a.publish_at) <= 3 * 86_400_000);
   const ids = list.map((a) => a.id);
   const { data: subs } = ids.length ? await admin.from("submissions").select("assignment_id, student_id").in("assignment_id", ids) : { data: [] as never[] };
 
