@@ -167,13 +167,13 @@ export async function removeMember(memberId: string): Promise<{ error?: string }
 const BAN_FOREVER = "876000h";
 
 /**
- * Guruhdan chiqarish + BLOKLASH ("kiritmaslik" belgisi) — faqat asosiy o'qituvchi.
+ * Guruhdan chiqarish + BLOKLASH ("kiritmaslik" belgisi) — asosiy va support o'qituvchi.
  * O'quvchi barcha guruhlardan chiqariladi, saytdagi hisobi yopiladi (kira olmaydi),
  * telefoni va emaili qora ro'yxatga yoziladi: qayta ro'yxatdan o'tolmaydi, guruhga qo'shib bo'lmaydi.
  */
 export async function blockMember(memberId: string, reason: string): Promise<{ error?: string }> {
   const me = await requireTeacher();
-  if (!me.isAdmin) return { error: ADMIN_ONLY };
+  if (!(await canManage(me))) return { error: MANAGERS_ONLY };
   if (!uuid.safeParse(memberId).success) return { error: "Noto‘g‘ri so‘rov." };
   const admin = createAdminClient();
   const { data: m } = await admin.from("group_members").select("id, student_id, phone, full_name").eq("id", memberId).maybeSingle();
@@ -203,10 +203,10 @@ export async function blockMember(memberId: string, reason: string): Promise<{ e
   return {};
 }
 
-/** Blokdan chiqarish — faqat asosiy o'qituvchi. O'quvchi "Ketganlar"da qoladi; keyin "Qaytarish" bilan guruhga olinadi. */
+/** Blokdan chiqarish — asosiy va support o'qituvchi. O'quvchi "Ketganlar"da qoladi; keyin "Qaytarish" bilan guruhga olinadi. */
 export async function unblockMember(memberId: string): Promise<{ error?: string }> {
   const me = await requireTeacher();
-  if (!me.isAdmin) return { error: ADMIN_ONLY };
+  if (!(await canManage(me))) return { error: MANAGERS_ONLY };
   if (!uuid.safeParse(memberId).success) return { error: "Noto‘g‘ri so‘rov." };
   const admin = createAdminClient();
   const { data: m } = await admin.from("group_members").select("student_id, phone").eq("id", memberId).maybeSingle();
