@@ -12,6 +12,7 @@ import { TeacherAlert } from "@/components/teacher-alert";
 
 const NAV = [
   { href: "/oqituvchi", label: "Bosh sahifa", exact: true },
+  { href: "/oqituvchi/nazorat", label: "📅 Nazorat" },
   { href: "/oqituvchi/vazifalar", label: "Vazifalar" },
   { href: "/oqituvchi/guruhlar", label: "Guruhlar" },
   { href: "/oqituvchi/mashqlar", label: "Mashqlar" },

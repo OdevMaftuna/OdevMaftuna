@@ -99,6 +99,9 @@ function GroupCard({ g, now }: { g: DailyGroup; now: number }) {
         </div>
       ) : null}
 
+      <Link href={`/oqituvchi/nazorat?d=7&g=${g.groupId}`} className="mt-2 inline-block text-[11px] font-bold text-[#7ddc5a] hover:underline">
+        📅 Shu guruhning kunma-kun jadvali →
+      </Link>
       {g.yesterday ? (
         <p className="mt-2 text-[11px] text-neutral-500">
           Kechagi: <b className="text-white/80">{g.yesterday.done}/{g.yesterday.total}</b> topshirgan
@@ -128,11 +131,30 @@ export function DailyPanel({ groups }: { groups: DailyGroup[] }) {
           <p className="text-[11px] font-extrabold tracking-[0.2em] text-[#ff8a5a]">📋 KUNLIK NAZORAT</p>
           <h2 className="text-[20px] font-black tracking-tight">Bugungi vazifa — guruhlar bo‘yicha</h2>
         </div>
-        {totalAll ? (
-          <span className="rounded-full bg-white/[0.07] px-3 py-1 text-sm font-black">
-            Jami: <span className="text-[#7ddc5a]">{totalDone}</span>/{totalAll} topshirgan
-          </span>
-        ) : null}
+        <div className="flex flex-wrap items-center gap-2">
+          {totalAll ? (
+            <span className="rounded-full bg-white/[0.07] px-3 py-1 text-sm font-black">
+              Jami: <span className="text-[#7ddc5a]">{totalDone}</span>/{totalAll} topshirgan
+            </span>
+          ) : null}
+          <Link
+            href="/oqituvchi/nazorat?d=7"
+            className="rounded-full bg-gradient-to-r from-[#2f6b1f] to-[#22c55e] px-3.5 py-1 text-sm font-black text-white shadow-[0_8px_20px_-8px_rgba(34,197,94,.8)] hover:brightness-110"
+          >
+            📅 Kunma-kun jadval →
+          </Link>
+        </div>
+      </div>
+      <div className="flex flex-wrap gap-1.5 text-xs">
+        {[
+          { d: "kecha", l: "Kecha" },
+          { d: "7", l: "Shu hafta (7 kun)" },
+          { d: "30", l: "Oy (30 kun)" },
+        ].map((x) => (
+          <Link key={x.d} href={`/oqituvchi/nazorat?d=${x.d}`} className="rounded-full bg-white/[0.05] px-3 py-1 font-bold text-white/70 hover:bg-white/[0.12] hover:text-white">
+            {x.l}
+          </Link>
+        ))}
       </div>
       <div className="grid gap-3 lg:grid-cols-2">
         {[...groups]
