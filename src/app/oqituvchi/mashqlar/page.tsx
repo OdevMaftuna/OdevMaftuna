@@ -80,6 +80,14 @@ export default async function TeacherPracticePage({ searchParams }: { searchPara
       <PageHeader
         title="Mashqlar"
         description="Muddatsiz mashqlar: grammatika mavzulari (qoida, 100 tarjima, 30 test) va lug‘at. O‘quvchilarning natijalarini shu yerda ko‘rasiz."
+        actions={
+          <Link
+            href="/oqituvchi/mashqlar/jadval"
+            className="rounded-full bg-gradient-to-r from-[#2f6b1f] to-[#22c55e] px-4 py-2 text-sm font-black text-white shadow-[0_8px_20px_-8px_rgba(34,197,94,.8)] hover:brightness-110"
+          >
+            📊 Umumiy jadval: kim nimani ishlagan →
+          </Link>
+        }
       />
       <CourseTabs basePath="/oqituvchi/mashqlar" courses={courses} selectedId={selected?.id ?? null} counts={counts} total={topics.length} />
       {list.length === 0 ? (
