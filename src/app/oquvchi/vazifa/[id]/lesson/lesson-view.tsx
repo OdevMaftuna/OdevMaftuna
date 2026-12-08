@@ -6,6 +6,7 @@ import { retryLesson, submitLesson } from "@/app/actions/lessons";
 import { Notice, btn } from "@/components/ui";
 import {
   emptyAnswers,
+  isSpeakingOnly,
   lessonWeights,
   progress,
   type Lesson,
@@ -347,7 +348,9 @@ function BeginnerLessonView({
     () => [
       ...(lesson.kind === "reading"
         ? lesson.readings.map((_, i) => ({ id: `r${i}` as Tab, label: `Text ${i + 1}` }))
-        : [{ id: "review" as Tab, label: lesson.kind === "final" ? "Final test" : "Review" }]),
+        : isSpeakingOnly(lesson)
+          ? []
+          : [{ id: "review" as Tab, label: lesson.kind === "final" ? "Final test" : "Review" }]),
       ...(lesson.listening ? [{ id: "listening" as Tab, label: "Listening" }] : []),
       ...(lesson.speaking && !retry ? [{ id: "speaking" as Tab, label: "Speaking" }] : []),
       { id: "submit" as Tab, label: "Submit" },
@@ -495,8 +498,8 @@ function BeginnerLessonView({
       {tab === "submit" ? (
         <Section title="Submit the lesson" hint="Tests are checked at once; writing and recordings are marked by AI.">
           <ul className="space-y-1.5 rounded-xl border border-neutral-200 p-3 text-sm">
-            <li className="flex justify-between"><span>{lesson.kind === "reading" ? "Reading" : "Review"} — test</span><b className="tabular-nums">{w.auto}</b></li>
-            <li className="flex justify-between"><span>Writing (translation, sentences) — AI</span><b className="tabular-nums">{w.written}</b></li>
+            {w.auto ? <li className="flex justify-between"><span>{lesson.kind === "reading" ? "Reading" : "Review"} — test</span><b className="tabular-nums">{w.auto}</b></li> : null}
+            <li className="flex justify-between"><span>{w.auto ? "Writing (translation, sentences) — AI" : "Sentences with topic words — AI"}</span><b className="tabular-nums">{w.written}</b></li>
             {lesson.listening ? <li className="flex justify-between"><span>Listening — test</span><b className="tabular-nums">{w.listening}</b></li> : null}
             {lesson.speaking ? (
               <>

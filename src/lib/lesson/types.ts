@@ -255,9 +255,20 @@ export type Weights = {
  *  - speaking + listening bor kun: Reading test 30 + yozma 20, Speaking 20 (bajarish) + 10 (AI), Listening 20.
  *  - faqat reading/takrorlash: test 60 + yozma 40.
  */
-export function lessonWeights(lesson: Pick<Lesson, "speaking" | "listening" | "kind">): Weights {
+/**
+ * Faqat speaking darsi (masalan, Logistika speaking kursi): takrorlash qismi bo'sh, faqat speaking bor.
+ * Ballar: ovozli javoblar 50 + AI 30 + mavzu so'zlari bilan gaplar (AI) 20 = 100.
+ */
+export function isSpeakingOnly(lesson: Pick<Lesson, "speaking" | "listening" | "kind"> & { review?: ReviewContent }): boolean {
+  if (lesson.kind !== "review" || !lesson.speaking || lesson.listening) return false;
+  const r = lesson.review;
+  return !r || (!r.vocabQuiz.length && !r.wordTr.length && !r.sentences.length && !r.writing);
+}
+
+export function lessonWeights(lesson: Pick<Lesson, "speaking" | "listening" | "kind"> & { review?: ReviewContent }): Weights {
   // Multilevel: hamma savollar kitob kaliti bilan avtomatik tekshiriladi — 100 ball.
   if (lesson.kind === "multilevel") return { auto: 100, written: 0, speakingDone: 0, speakingAi: 0, listening: 0 };
+  if (isSpeakingOnly(lesson)) return { auto: 0, written: 20, speakingDone: 50, speakingAi: 30, listening: 0 };
   const s = lesson.speaking ? { speakingDone: 20, speakingAi: 10 } : { speakingDone: 0, speakingAi: 0 };
   const listening = lesson.listening ? 20 : 0;
   const rest = 100 - s.speakingDone - s.speakingAi - listening;

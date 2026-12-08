@@ -3,6 +3,7 @@ import { MultilevelResult } from "./multilevel";
 import { FeedbackView, parseFeedback } from "@/components/feedback-view";
 import { formatScore } from "@/lib/format";
 import {
+  isSpeakingOnly,
   lessonWeights,
   type CheckedItem,
   type Lesson,
@@ -368,7 +369,7 @@ export function LessonResultView({
           ))
         : null}
 
-      {lesson.kind !== "reading" && result?.review && answers.review ? (
+      {lesson.kind !== "reading" && result?.review && answers.review && !isSpeakingOnly(lesson) ? (
         <div className="space-y-3">
           <Block title="Vocabulary test" score={count(result.review.vocabQuiz)}>
             {result.review.vocabQuiz.map((it, i) => (

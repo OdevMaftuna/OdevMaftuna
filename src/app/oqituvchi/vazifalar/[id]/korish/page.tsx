@@ -151,7 +151,7 @@ export default async function LessonPreviewPage({ params }: { params: Promise<{ 
             <>Ballar: hamma savollar kitob kaliti bilan avtomatik tekshiriladi = 100</>
           ) : (
             <>
-              Ballar: {lesson.kind === "reading" ? "Reading" : "Takrorlash"} test {w.auto} + yozma {w.written}
+              Ballar: {w.auto ? `${lesson.kind === "reading" ? "Reading" : "Takrorlash"} test ${w.auto} + ` : ""}yozma {w.written}
               {lesson.listening ? ` · Listening ${w.listening}` : ""}
               {lesson.speaking ? ` · Speaking ${w.speakingDone} + AI ${w.speakingAi}` : ""} = 100
             </>
