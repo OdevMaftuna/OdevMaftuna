@@ -5,6 +5,7 @@ import { linkStudentByPhone, normPhone } from "@/lib/groups";
 import { z } from "zod";
 import { REQUIRE_PASSWORD_CHANGE } from "@/lib/config";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { isBlocked } from "@/lib/blocked";
 import { createClient } from "@/lib/supabase/server";
 import { ROUTES, homeFor, type Role } from "@/lib/routes";
 
@@ -177,6 +178,10 @@ export async function signUp(_prev: SignUpState, formData: FormData): Promise<Si
   if (!parsed.success) return { error: parsed.error.issues[0]?.message ?? "Please check the form.", values };
 
   const admin = createAdminClient();
+  // Bloklangan telefon yoki email bilan qayta ro'yxatdan o'tib bo'lmaydi.
+  if (await isBlocked({ phone: parsed.data.phone ? normPhone(parsed.data.phone) : null, email: parsed.data.email })) {
+    return { error: "Registration is not available. Please contact your teacher.", values };
+  }
   const { data: course } = await admin.from("courses").select("id").eq("id", parsed.data.course_id).maybeSingle();
   if (!course) return { error: "Please choose your course.", values };
   const { data: teacher } = await admin.from("profiles").select("id").eq("id", parsed.data.teacher_id).eq("role", "teacher").eq("is_active", true).maybeSingle();

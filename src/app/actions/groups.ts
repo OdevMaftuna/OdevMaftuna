@@ -6,6 +6,7 @@ import { requireStudent, requireTeacher } from "@/lib/auth";
 import { linkStudentByPhone, normPhone, syncGroupCourses } from "@/lib/groups";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { isSupportTeacher } from "@/lib/support";
+import { BLOCKED_MSG, isBlocked } from "@/lib/blocked";
 import type { CurrentProfile } from "@/lib/auth";
 
 /**
@@ -110,6 +111,7 @@ export async function addMember(groupId: string, input: { fullName: string; phon
     const { data: byPhone } = await admin.from("profiles").select("id").eq("role", "student").eq("phone", phone).limit(1).maybeSingle();
     studentId = (byPhone?.id as string | undefined) ?? null;
   }
+  if (await isBlocked({ phone, studentId })) return { error: BLOCKED_MSG };
   const manager = await canManage(me);
   const status = manager ? "approved" : "pending";
   const now = new Date().toISOString();
@@ -162,12 +164,75 @@ export async function removeMember(memberId: string): Promise<{ error?: string }
   return {};
 }
 
+const BAN_FOREVER = "876000h";
+
+/**
+ * Guruhdan chiqarish + BLOKLASH ("kiritmaslik" belgisi) — faqat asosiy o'qituvchi.
+ * O'quvchi barcha guruhlardan chiqariladi, saytdagi hisobi yopiladi (kira olmaydi),
+ * telefoni va emaili qora ro'yxatga yoziladi: qayta ro'yxatdan o'tolmaydi, guruhga qo'shib bo'lmaydi.
+ */
+export async function blockMember(memberId: string, reason: string): Promise<{ error?: string }> {
+  const me = await requireTeacher();
+  if (!me.isAdmin) return { error: ADMIN_ONLY };
+  if (!uuid.safeParse(memberId).success) return { error: "Noto‘g‘ri so‘rov." };
+  const admin = createAdminClient();
+  const { data: m } = await admin.from("group_members").select("id, student_id, phone, full_name").eq("id", memberId).maybeSingle();
+  if (!m) return { error: "O‘quvchi topilmadi." };
+  const why = reason.trim().slice(0, 300) || null;
+  const now = new Date().toISOString();
+  const studentId = (m.student_id as string | null) ?? null;
+  let email: string | null = null;
+  let phone = (m.phone as string | null) ?? null;
+  if (studentId) {
+    const [{ data: u }, { data: p }] = await Promise.all([admin.auth.admin.getUserById(studentId), admin.from("profiles").select("phone").eq("id", studentId).maybeSingle()]);
+    email = u?.user?.email?.toLowerCase() ?? null;
+    phone = phone ?? ((p?.phone as string | null) ?? null);
+  }
+  // 1) Shu o'quvchining barcha guruhlardagi qatorlari: chiqarildi + bloklandi.
+  const rows = admin.from("group_members").update({ status: "left", left_at: now, left_by: me.id, blocked: true, block_reason: why });
+  const { error } = studentId && phone ? await rows.or(`id.eq.${memberId},student_id.eq.${studentId},phone.eq.${phone}`) : studentId ? await rows.or(`id.eq.${memberId},student_id.eq.${studentId}`) : phone ? await rows.or(`id.eq.${memberId},phone.eq.${phone}`) : await rows.eq("id", memberId);
+  if (error) return { error: "Bloklab bo‘lmadi." };
+  // 2) Qora ro'yxat.
+  await admin.from("blocked_contacts").insert({ phone, email, student_id: studentId, full_name: m.full_name, reason: why, blocked_by: me.id });
+  // 3) Saytdagi hisob: kira olmaydi.
+  if (studentId) {
+    await admin.auth.admin.updateUserById(studentId, { ban_duration: BAN_FOREVER });
+    await admin.from("profiles").update({ is_active: false }).eq("id", studentId);
+  }
+  refresh();
+  return {};
+}
+
+/** Blokdan chiqarish — faqat asosiy o'qituvchi. O'quvchi "Ketganlar"da qoladi; keyin "Qaytarish" bilan guruhga olinadi. */
+export async function unblockMember(memberId: string): Promise<{ error?: string }> {
+  const me = await requireTeacher();
+  if (!me.isAdmin) return { error: ADMIN_ONLY };
+  if (!uuid.safeParse(memberId).success) return { error: "Noto‘g‘ri so‘rov." };
+  const admin = createAdminClient();
+  const { data: m } = await admin.from("group_members").select("student_id, phone").eq("id", memberId).maybeSingle();
+  if (!m) return { error: "O‘quvchi topilmadi." };
+  const studentId = (m.student_id as string | null) ?? null;
+  const phone = (m.phone as string | null) ?? null;
+  const or = [`id.eq.${memberId}`, studentId ? `student_id.eq.${studentId}` : null, phone ? `phone.eq.${phone}` : null].filter(Boolean).join(",");
+  await admin.from("group_members").update({ blocked: false, block_reason: null }).or(or);
+  const bl = [studentId ? `student_id.eq.${studentId}` : null, phone ? `phone.eq.${phone}` : null].filter(Boolean).join(",");
+  if (bl) await admin.from("blocked_contacts").delete().or(bl);
+  if (studentId) {
+    await admin.auth.admin.updateUserById(studentId, { ban_duration: "none" });
+    await admin.from("profiles").update({ is_active: true }).eq("id", studentId);
+  }
+  refresh();
+  return {};
+}
+
 /** Ketgan o'quvchini guruhga qaytarish — asosiy va support o'qituvchi. */
 export async function restoreMember(memberId: string): Promise<{ error?: string }> {
   const me = await requireTeacher();
   if (!(await canManage(me))) return { error: MANAGERS_ONLY };
   if (!uuid.safeParse(memberId).success) return { error: "Noto‘g‘ri so‘rov." };
   const now = new Date().toISOString();
+  const { data: cur } = await createAdminClient().from("group_members").select("blocked").eq("id", memberId).maybeSingle();
+  if (cur?.blocked) return { error: BLOCKED_MSG };
   const { data: m, error } = await createAdminClient().from("group_members").update({ status: "approved", left_at: null, left_by: null, decided_by: me.id, decided_at: now }).eq("id", memberId).select("student_id").maybeSingle();
   if (error) return { error: "Qaytarib bo‘lmadi." };
   if (m?.student_id) await syncGroupCourses(m.student_id as string);

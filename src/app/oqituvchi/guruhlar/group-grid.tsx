@@ -1,7 +1,7 @@
 "use client";
 
 import { useMemo, useState, useTransition } from "react";
-import { addMember, decideMember, linkMember, removeMember, restoreMember, setCheck, setCurrentUnit } from "@/app/actions/groups";
+import { addMember, blockMember, decideMember, linkMember, removeMember, restoreMember, setCheck, setCurrentUnit, unblockMember } from "@/app/actions/groups";
 import type { GridMember, SiteState } from "@/lib/groups";
 
 const unitLabel = (u: string) => `Unit ${u}`;
@@ -183,6 +183,25 @@ export function GroupGrid({
                         >
                           ✕
                         </button>
+                        <button
+                          type="button"
+                          title="Chiqarish va bloklash (kiritmaslik)"
+                          onClick={() => {
+                            const reason = window.prompt(
+                              `🚫 ${r.name} guruhdan chiqariladi va BLOKLANADI:\n• saytga kira olmaydi;\n• shu telefon/email bilan qayta ro‘yxatdan o‘tolmaydi;\n• hech qaysi guruhga qo‘shib bo‘lmaydi.\n\nSababini yozing (ixtiyoriy) va OK bosing:`,
+                              "",
+                            );
+                            if (reason === null) return;
+                            setRows((rs) => rs.map((x) => (x.id === r.id ? { ...x, status: "left", leftAt: new Date().toISOString(), blocked: true, blockReason: reason.trim() || null } : x)));
+                            start(async () => {
+                              const res = await blockMember(r.id, reason);
+                              setMsg(res.error ?? `🚫 ${r.name} chiqarildi va bloklandi.`);
+                            });
+                          }}
+                          className="text-xs text-white/30 hover:text-[#ff5a5a]"
+                        >
+                          🚫
+                        </button>
                       </span>
                     ) : null}
                   </span>
@@ -348,8 +367,28 @@ export function GroupGrid({
                 <span>
                   <b>{r.name}</b> <span className="text-xs text-white/50">{fmtPhone(r.phone)}</span>
                   <span className="ml-2 text-xs text-white/40">ketdi: {r.leftAt ? new Date(r.leftAt).toLocaleDateString("uz-UZ") : "—"}</span>
+                  {r.blocked ? (
+                    <span className="ml-2 rounded-full bg-[#D03B3B]/25 px-2 py-0.5 text-[11px] font-black text-[#ff8a8a]">
+                      🚫 Bloklangan{r.blockReason ? ` · ${r.blockReason}` : ""}
+                    </span>
+                  ) : null}
                 </span>
-                {isAdmin ? (
+                {isAdmin && r.blocked ? (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      if (!window.confirm(`${r.name} blokdan chiqarilsinmi? Hisobi yana ochiladi; guruhga qaytarish uchun keyin “↩ Qaytarish”ni bosasiz.`)) return;
+                      setRows((rs) => rs.map((x) => (x.id === r.id ? { ...x, blocked: false, blockReason: null } : x)));
+                      start(async () => {
+                        const res = await unblockMember(r.id);
+                        setMsg(res.error ?? `✓ ${r.name} blokdan chiqarildi.`);
+                      });
+                    }}
+                    className="rounded-full border border-[#ff8a8a]/50 px-3 py-1 text-xs font-bold text-[#ff8a8a]"
+                  >
+                    🔓 Blokdan chiqarish
+                  </button>
+                ) : isAdmin ? (
                   <button
                     type="button"
                     onClick={() => {
@@ -376,7 +415,7 @@ export function GroupGrid({
             const r = await addMember(groupId, { fullName: name, phone });
             if (r.error) setMsg(r.error);
             else if (r.id) {
-              setRows((rs) => [...rs, { id: r.id!, studentId: r.studentId ?? null, name: name.trim(), phone: phone.replace(/\D/g, "").replace(/^(\d{9})$/, "998$1") || null, status: r.status ?? "pending", joinedAt: new Date().toISOString(), leftAt: null, site: r.studentId ? "never" : "none", lastSeen: null, topic: {}, vocab: {}, tests: {}, overall: 0 }]);
+              setRows((rs) => [...rs, { id: r.id!, studentId: r.studentId ?? null, name: name.trim(), phone: phone.replace(/\D/g, "").replace(/^(\d{9})$/, "998$1") || null, status: r.status ?? "pending", joinedAt: new Date().toISOString(), leftAt: null, blocked: false, blockReason: null, site: r.studentId ? "never" : "none", lastSeen: null, topic: {}, vocab: {}, tests: {}, overall: 0 }]);
               setName("");
               setPhone("");
             }

@@ -29,6 +29,9 @@ export type GridMember = {
   name: string;
   phone: string | null;
   status: "pending" | "approved" | "left";
+  /** Chiqarilgan va bloklangan ("kiritmaslik" belgisi, 0025). */
+  blocked: boolean;
+  blockReason: string | null;
   /** Guruhga qo'shilgan va (ketgan bo'lsa) ketgan sana. */
   joinedAt: string;
   leftAt: string | null;
@@ -110,13 +113,13 @@ export async function loadGroupGrid(groupId: string): Promise<{
   if (!g) return null;
   const group = g as GroupRow;
   const [{ data: members }, { data: course }, { data: teacher }, { data: allStudents }] = await Promise.all([
-    supabase.from("group_members").select("id, student_id, full_name, phone, status, created_at, left_at").eq("group_id", groupId),
+    supabase.from("group_members").select("id, student_id, full_name, phone, status, created_at, left_at, blocked, block_reason").eq("group_id", groupId),
     group.course_id ? supabase.from("courses").select("name").eq("id", group.course_id).maybeSingle() : Promise.resolve({ data: null }),
     group.teacher_id ? supabase.from("profiles").select("full_name").eq("id", group.teacher_id).maybeSingle() : Promise.resolve({ data: null }),
     supabase.from("profiles").select("id, full_name, courses!profiles_course_id_fkey(name)").eq("role", "student").eq("is_active", true).order("full_name").limit(5000),
   ]);
   const courseName = (course as { name: string } | null)?.name ?? null;
-  type M = { id: string; student_id: string | null; full_name: string; phone: string | null; status: "pending" | "approved" | "left"; created_at: string; left_at: string | null };
+  type M = { id: string; student_id: string | null; full_name: string; phone: string | null; status: "pending" | "approved" | "left"; created_at: string; left_at: string | null; blocked: boolean | null; block_reason: string | null };
   const mem = (members ?? []) as M[];
   const memberIds = mem.map((m) => m.id);
   const studentIds = mem.map((m) => m.student_id).filter((x): x is string => Boolean(x));
@@ -157,6 +160,8 @@ export async function loadGroupGrid(groupId: string): Promise<{
         name: m.full_name,
         phone: m.phone,
         status: m.status,
+        blocked: Boolean(m.blocked),
+        blockReason: m.block_reason ?? null,
         joinedAt: m.created_at,
         leftAt: m.left_at,
         site: siteState(m.student_id, last, now),
@@ -226,7 +231,8 @@ export async function linkStudentByPhone(studentId: string, rawPhone: string): P
   if (!phone) return 0;
   const admin = createAdminClient();
   await admin.from("profiles").update({ phone }).eq("id", studentId);
-  const { data } = await admin.from("group_members").update({ student_id: studentId }).eq("phone", phone).is("student_id", null).select("id");
+  // Bloklangan qatorlarga bog'lanmaydi.
+  const { data } = await admin.from("group_members").update({ student_id: studentId }).eq("phone", phone).is("student_id", null).eq("blocked", false).select("id");
   if ((data ?? []).length) await syncGroupCourses(studentId);
   return (data ?? []).length;
 }
