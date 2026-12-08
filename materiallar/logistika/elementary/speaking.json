@@ -1,0 +1,5582 @@
+[
+ {
+  "title": "About Me",
+  "uzTitle": "O'zim haqimda",
+  "grammar": "to be; Present Simple",
+  "questions": [
+   "Describe yourself. You should say: who you are and where you are from; what you study or do; what kind of person you are — and explain what you like doing in your free time and what your dream is."
+  ],
+  "vocab": [
+   {
+    "en": "be from",
+    "uz": "...dan bo‘lmoq (kelib chiqishi)"
+   },
+   {
+    "en": "was born in",
+    "uz": "...da tug‘ilganman"
+   },
+   {
+    "en": "live with my family",
+    "uz": "oilam bilan yashamoq"
+   },
+   {
+    "en": "be in the ... grade",
+    "uz": "...-sinfda o‘qimoq"
+   },
+   {
+    "en": "be good at",
+    "uz": "...ni yaxshi bilmoq, ...ga usta bo‘lmoq"
+   },
+   {
+    "en": "can speak two languages",
+    "uz": "ikki tilda gapira olmoq"
+   },
+   {
+    "en": "friendly",
+    "uz": "samimiy, do‘stona"
+   },
+   {
+    "en": "hard-working",
+    "uz": "mehnatkash"
+   },
+   {
+    "en": "a bit shy",
+    "uz": "biroz uyatchan"
+   },
+   {
+    "en": "be interested in",
+    "uz": "...ga qiziqmoq"
+   },
+   {
+    "en": "in my free time",
+    "uz": "bo‘sh vaqtimda"
+   },
+   {
+    "en": "my favourite ...",
+    "uz": "eng yoqtirgan ...im"
+   },
+   {
+    "en": "spend time with",
+    "uz": "... bilan vaqt o‘tkazmoq"
+   },
+   {
+    "en": "my dream is to",
+    "uz": "orzuim — ..."
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let me tell you a little about myself.",
+    "uz": "1. Kirish: ism, yosh, qayerdan"
+   },
+   {
+    "en": "I am a student. I am in the ... grade.",
+    "uz": "2. O‘qish / ish"
+   },
+   {
+    "en": "What kind of person am I? I think I am...",
+    "uz": "3. Xarakter"
+   },
+   {
+    "en": "I am interested in... In my free time, I...",
+    "uz": "4. Qiziqishlar"
+   },
+   {
+    "en": "My dream is to... So, that is a little about me.",
+    "uz": "5. Orzu va yakun"
+   }
+  ],
+  "sample": "Hello! Let me tell you a little about myself. My name is Dilnoza and my surname is Rakhimova. I am fifteen years old. I **am from** Uzbekistan. I **was born in** Khiva, but now I **live with my family** in Urgench. There are five people in my family: my parents, my two brothers and me.\n\nI am a student. I **am in the ninth grade** at School 5. I study hard because I want to go to university. I **am good at** maths and English, but physics is difficult for me. I **can speak two languages**: Uzbek and English. I want to learn Russian too.\n\nWhat kind of person am I? I think I am **friendly** and **hard-working**. I like helping people. But I am **a bit shy** when I meet new people. My friends say I am a good listener.\n\nI **am interested in** books and music. **In my free time**, I read short stories in English and listen to music. I also like cooking. **My favourite** dish is plov, and I can cook it with my mother. At the weekend I **spend time with** my friends. We walk in the park or go to a cafe.\n\n**My dream is to** become a doctor, because I want to help people. I know it is hard, but I am ready to work for it.\n\nSo, that is a little about me. Thank you for listening!",
+  "task": "O‘zingizni 2 daqiqa davomida tanishtiring: kim, qayerdan, nima qilasiz, qanday odamsiz, nimani yoqtirasiz.",
+  "topic": 1,
+  "day": 1,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Family",
+  "uzTitle": "Mening oilam",
+  "grammar": "there is / there are; have got",
+  "questions": [
+   "Describe your family. You should say: how many people there are in your family; what your family members do; who you get on well with — and explain what you do together as a family."
+  ],
+  "vocab": [
+   {
+    "en": "there are ... people in my family",
+    "uz": "oilamizda ... kishi bor"
+   },
+   {
+    "en": "parents",
+    "uz": "ota-ona"
+   },
+   {
+    "en": "older brother / younger sister",
+    "uz": "aka / singil"
+   },
+   {
+    "en": "work as a ...",
+    "uz": "... bo‘lib ishlamoq"
+   },
+   {
+    "en": "strict but kind",
+    "uz": "qattiqqo‘l, lekin mehribon"
+   },
+   {
+    "en": "look like",
+    "uz": "...ga o‘xshamoq (tashqi ko‘rinishda)"
+   },
+   {
+    "en": "look after",
+    "uz": "qaramoq, g‘amxo‘rlik qilmoq"
+   },
+   {
+    "en": "get on well with",
+    "uz": "... bilan yaxshi chiqishmoq"
+   },
+   {
+    "en": "argue",
+    "uz": "tortishmoq, janjallashmoq"
+   },
+   {
+    "en": "help with the housework",
+    "uz": "uy ishlariga yordam bermoq"
+   },
+   {
+    "en": "have dinner together",
+    "uz": "birga kechki ovqat qilmoq"
+   },
+   {
+    "en": "relatives",
+    "uz": "qarindoshlar"
+   },
+   {
+    "en": "close",
+    "uz": "ahil, bir-biriga yaqin"
+   },
+   {
+    "en": "be proud of",
+    "uz": "...dan faxrlanmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I’d like to tell you about my family. There are...",
+    "uz": "1. Kirish: necha kishi"
+   },
+   {
+    "en": "My father works as... My mother is...",
+    "uz": "2. Ota-ona"
+   },
+   {
+    "en": "I get on well with... Sometimes we argue about...",
+    "uz": "3. Buvi/bobo, aka-uka, opa-singil"
+   },
+   {
+    "en": "In the evening we have dinner together...",
+    "uz": "4. Birga nima qilamiz"
+   },
+   {
+    "en": "Our family is very close. I am proud of...",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I’d like to tell you about my family. **There are six people in my family**: my **parents**, my grandmother, my **older brother**, my **younger sister** and me. We live together in a big house in Urgench.\n\nMy father is forty-five. He **works as an engineer** at a factory. He is **strict but kind**. My mother is a teacher at a primary school. She is very friendly and she cooks very well. I **look like** my mother. We both have dark hair and brown eyes.\n\nMy grandmother is seventy years old. She doesn’t work now. She stays at home and **looks after** my little sister. She tells us old stories in the evening.\n\nMy brother is twenty. He studies at university in Tashkent, so he comes home only in summer. I **get on well with** him. We talk on the phone every day. My sister is eight. She is funny, but sometimes we **argue** about the TV!\n\nEvery day I **help with the housework**. I clean my room and wash the dishes. In the evening we **have dinner together** and talk about our day. At the weekend we often visit our **relatives**. My uncle and aunt live in Khiva, and we go there by car.\n\nOur family is very **close**. We help each other all the time. I **am proud of** my family and I love them very much.",
+  "task": "Oilangizdagi har bir kishi haqida 2–3 gapdan ayting: kim, nima ish qiladi, qanday odam.",
+  "topic": 2,
+  "day": 2,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Friends",
+  "uzTitle": "Do'stlarim",
+  "grammar": "Present Perfect: we have been friends; Present Simple",
+  "questions": [
+   "Describe your best friend. You should say: who this person is; how and when you met; what he or she is like — and explain why this person is a good friend."
+  ],
+  "vocab": [
+   {
+    "en": "best friend",
+    "uz": "eng yaqin do‘st"
+   },
+   {
+    "en": "classmate",
+    "uz": "sinfdosh"
+   },
+   {
+    "en": "neighbour",
+    "uz": "qo‘shni"
+   },
+   {
+    "en": "we met ... ago",
+    "uz": "... oldin tanishganmiz"
+   },
+   {
+    "en": "funny",
+    "uz": "kulgili, quvnoq"
+   },
+   {
+    "en": "make me laugh",
+    "uz": "meni kuldirmoq"
+   },
+   {
+    "en": "honest",
+    "uz": "rostgo‘y"
+   },
+   {
+    "en": "keep a secret",
+    "uz": "sir saqlamoq"
+   },
+   {
+    "en": "trust",
+    "uz": "ishonmoq"
+   },
+   {
+    "en": "have a lot in common",
+    "uz": "umumiy jihatlarimiz ko‘p"
+   },
+   {
+    "en": "help me with",
+    "uz": "menga ...da yordam bermoq"
+   },
+   {
+    "en": "hang out",
+    "uz": "birga vaqt o‘tkazmoq, aylanmoq"
+   },
+   {
+    "en": "chat online",
+    "uz": "onlayn yozishmoq"
+   },
+   {
+    "en": "a good friend is someone who",
+    "uz": "yaxshi do‘st — bu ... odam"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "My best friend is... We met... ago.",
+    "uz": "1. Kirish: kim, qanday tanishgansiz"
+   },
+   {
+    "en": "She is very funny and honest...",
+    "uz": "2. Tashqi ko‘rinish va xarakter"
+   },
+   {
+    "en": "We have a lot in common...",
+    "uz": "3. Umumiy jihatlar"
+   },
+   {
+    "en": "After school we hang out...",
+    "uz": "4. Birga nima qilasiz"
+   },
+   {
+    "en": "I think a good friend is someone who...",
+    "uz": "5. Fikr va yakun"
+   }
+  ],
+  "sample": "I have a lot of friends, but today I want to talk about my **best friend**. Her name is Madina. She is my **classmate**, and she is also my **neighbour**. She lives in the next house. **We met** at kindergarten ten years **ago**, so we have been friends for a long time.\n\nMadina is tall and she has long black hair. She is very **funny**. She always **makes me laugh**, even on bad days. She is also **honest**. She always tells the truth, and she can **keep a secret**. I **trust** her one hundred percent.\n\nWe **have a lot in common**. We both like English, music and cats. We sit together in class. She is good at maths, so she often **helps me with** my homework. I help her with English.\n\nAfter school we **hang out** together. We walk in the park, eat ice cream or go to the library. In the evening we **chat online** for an hour. At the weekend we sometimes cook pizza at her house.\n\nOf course, sometimes we don’t agree. But we never stay angry for long. The next day we are friends again.\n\nI think **a good friend is someone who** listens to you and helps you. Madina is that kind of friend. I am very lucky to have her.",
+  "task": "Eng yaqin do‘stingizni tasvirlang: qanday tanishgansiz, u qanday odam, birga nima qilasiz.",
+  "topic": 3,
+  "day": 3,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Home",
+  "uzTitle": "Mening uyim",
+  "grammar": "there is / there are; prepositions",
+  "questions": [
+   "Describe your home. You should say: where it is; what rooms there are; what your favourite room looks like — and explain why you like this room."
+  ],
+  "vocab": [
+   {
+    "en": "live in a flat",
+    "uz": "kvartirada yashamoq"
+   },
+   {
+    "en": "on the ... floor",
+    "uz": "...-qavatda"
+   },
+   {
+    "en": "comfortable",
+    "uz": "qulay"
+   },
+   {
+    "en": "living room",
+    "uz": "mehmonxona, zal"
+   },
+   {
+    "en": "share a room with",
+    "uz": "xonani ... bilan bo‘lishmoq"
+   },
+   {
+    "en": "wardrobe",
+    "uz": "kiyim shkafi"
+   },
+   {
+    "en": "in the corner",
+    "uz": "burchakda"
+   },
+   {
+    "en": "on the wall",
+    "uz": "devorda"
+   },
+   {
+    "en": "bookshelf",
+    "uz": "kitob javoni"
+   },
+   {
+    "en": "a view of",
+    "uz": "...ga qaragan manzara"
+   },
+   {
+    "en": "cosy",
+    "uz": "shinam"
+   },
+   {
+    "en": "spend most of my time",
+    "uz": "ko‘p vaqtimni o‘tkazmoq"
+   },
+   {
+    "en": "tidy my room",
+    "uz": "xonamni yig‘ishtirmoq"
+   },
+   {
+    "en": "garden",
+    "uz": "hovli, bog‘"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I live in a flat... It is on the ... floor.",
+    "uz": "1. Kirish: uy yoki kvartira, qayerda"
+   },
+   {
+    "en": "There are four rooms: a living room...",
+    "uz": "2. Xonalar"
+   },
+   {
+    "en": "My favourite room is... There is a... In the corner...",
+    "uz": "3. Mening xonam"
+   },
+   {
+    "en": "I spend most of my time there...",
+    "uz": "4. U yerda nima qilaman"
+   },
+   {
+    "en": "That is my home. It is not perfect, but I love it.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I’d like to describe my home. I **live in a flat** in the centre of Urgench. It is **on the fourth floor** of a nine-storey building. There is a lift, but I usually walk up the stairs.\n\nOur flat is not very big, but it is **comfortable**. There are four rooms: a **living room**, two bedrooms and a kitchen. There is also a bathroom. The living room is the biggest room. We have a big sofa and a TV there, and we watch films together in the evening.\n\nMy favourite room is my bedroom. I **share a room with** my younger sister. There are two beds, a desk and a big **wardrobe**. My desk is **in the corner**, near the window. **On the wall** there is a map of the world and some photos of my family. I also have a small **bookshelf** with my English books. From the window I have **a view of** the park.\n\nThe room is small, but it is very **cosy**. I **spend most of my time** there. I do my homework, read and listen to music. Every Saturday I **tidy my room**, because my mother doesn’t like a messy room!\n\nMy grandparents live in a house in a village. It has a big **garden** with apple trees. I love it there, but I prefer our flat, because it is warm in winter.\n\nThat is my home. It is not perfect, but I love it.",
+  "task": "Ko‘zingizni yuming va xonangizni tasvirlang: nima bor, qayerda turibdi, nima uchun yoqadi.",
+  "topic": 4,
+  "day": 4,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Hometown",
+  "uzTitle": "Tug'ilgan shahrim",
+  "grammar": "Present Simple; comparatives",
+  "questions": [
+   "Describe your hometown. You should say: where it is; what it is famous for; what you like and don’t like about it — and explain what visitors can do there."
+  ],
+  "vocab": [
+   {
+    "en": "hometown",
+    "uz": "tug‘ilgan shahar (ona shahar)"
+   },
+   {
+    "en": "in the west of",
+    "uz": "...ning g‘arbida"
+   },
+   {
+    "en": "about ... people live here",
+    "uz": "bu yerda taxminan ... kishi yashaydi"
+   },
+   {
+    "en": "be famous for",
+    "uz": "... bilan mashhur bo‘lmoq"
+   },
+   {
+    "en": "old town",
+    "uz": "eski shahar"
+   },
+   {
+    "en": "historical",
+    "uz": "tarixiy"
+   },
+   {
+    "en": "tourists",
+    "uz": "sayyohlar"
+   },
+   {
+    "en": "go sightseeing",
+    "uz": "diqqatga sazovor joylarni ko‘rmoq"
+   },
+   {
+    "en": "main street",
+    "uz": "bosh ko‘cha"
+   },
+   {
+    "en": "market",
+    "uz": "bozor"
+   },
+   {
+    "en": "peaceful",
+    "uz": "osoyishta, tinch"
+   },
+   {
+    "en": "there is not much to do",
+    "uz": "qiladigan narsa ko‘p emas"
+   },
+   {
+    "en": "the best time to visit",
+    "uz": "borish uchun eng yaxshi vaqt"
+   },
+   {
+    "en": "I’d recommend",
+    "uz": "tavsiya qilgan bo‘lardim"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "My hometown is... It is in the west of...",
+    "uz": "1. Kirish: qayerda, qancha aholi"
+   },
+   {
+    "en": "It is famous for...",
+    "uz": "2. Nima bilan mashhur"
+   },
+   {
+    "en": "Outside the old town... There is also a big market.",
+    "uz": "3. Shaharning boshqa joylari"
+   },
+   {
+    "en": "What do I like about it? ... What don’t I like?",
+    "uz": "4. Yoqadi / yoqmaydi"
+   },
+   {
+    "en": "The best time to visit is... I’d recommend...",
+    "uz": "5. Mehmonga maslahat va yakun"
+   }
+  ],
+  "sample": "My **hometown** is Khiva. It is a small city **in the west of** Uzbekistan, in Khorezm region. **About ninety thousand people live here**.\n\nKhiva **is famous for** its **old town**, Itchan Kala. It is very old and **historical**. There are high walls around it, and inside there are old mosques, madrasahs and minarets. The most famous minaret is Kalta Minor. It is blue and green, and it is very beautiful. Every year a lot of **tourists** come here from many countries. They **go sightseeing**, take photos and buy souvenirs.\n\nOutside the old town, Khiva is a modern city. There is a long **main street** with shops and cafes. There is also a big **market**. People buy fresh fruit, vegetables and bread there. I often go to the market with my mother.\n\nWhat do I like about Khiva? It is clean and **peaceful**. People are friendly and everyone knows each other. What don’t I like? Summers are very hot, and for young people **there is not much to do** in the evening. There is no cinema.\n\nIf you want to come to Khiva, **the best time to visit** is spring or autumn. The weather is warm, not hot. **I’d recommend** a walk in Itchan Kala in the evening. It is magical!\n\nI love my hometown and I am proud of it.",
+  "task": "Shahringizga kelgan chet ellik mehmonga shahar haqida gapirib, uchta joyni tavsiya qiling.",
+  "topic": 5,
+  "day": 5,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Daily Routine",
+  "uzTitle": "Kun tartibim",
+  "grammar": "Present Simple; time expressions",
+  "questions": [
+   "Describe your typical day. You should say: what you do in the morning; what you do at school or work; what you do in the afternoon and evening — and explain how your weekend is different."
+  ],
+  "vocab": [
+   {
+    "en": "wake up",
+    "uz": "uyg‘onmoq"
+   },
+   {
+    "en": "get up",
+    "uz": "o‘rnidan turmoq"
+   },
+   {
+    "en": "brush my teeth",
+    "uz": "tishimni tozalamoq"
+   },
+   {
+    "en": "get dressed",
+    "uz": "kiyinmoq"
+   },
+   {
+    "en": "have breakfast",
+    "uz": "nonushta qilmoq"
+   },
+   {
+    "en": "walk to school",
+    "uz": "maktabga piyoda bormoq"
+   },
+   {
+    "en": "lessons start / finish",
+    "uz": "darslar boshlanadi / tugaydi"
+   },
+   {
+    "en": "come back home",
+    "uz": "uyga qaytmoq"
+   },
+   {
+    "en": "have a rest",
+    "uz": "dam olmoq"
+   },
+   {
+    "en": "do my homework",
+    "uz": "uy vazifamni qilmoq"
+   },
+   {
+    "en": "help my mother",
+    "uz": "onamga yordam bermoq"
+   },
+   {
+    "en": "have dinner",
+    "uz": "kechki ovqat qilmoq"
+   },
+   {
+    "en": "go to bed",
+    "uz": "uxlashga yotmoq"
+   },
+   {
+    "en": "fall asleep",
+    "uz": "uxlab qolmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I want to tell you about my daily routine.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "I wake up at... First... Then... After that...",
+    "uz": "2. Ertalab"
+   },
+   {
+    "en": "My lessons start at... and finish at...",
+    "uz": "3. Maktab / ish"
+   },
+   {
+    "en": "I come back home at... In the evening...",
+    "uz": "4. Tushdan keyin va kechqurun"
+   },
+   {
+    "en": "At weekends my routine is different... So, that’s my day.",
+    "uz": "5. Dam olish kunlari va yakun"
+   }
+  ],
+  "sample": "Hello! I want to tell you about my daily routine. My name is Malika and I’m a student. I live with my family in Urgench.\n\nI **wake up** at half past six every day. I **get up**, wash my face and **brush my teeth**. Then I **get dressed**. At seven o’clock I **have breakfast** with my family. I usually eat bread, eggs and cheese, and I drink tea. I don’t drink coffee.\n\nAfter breakfast, I go to school. My school is not far from my house, so I **walk to school**. It takes ten minutes. My **lessons start** at eight o’clock and **finish** at one. My favourite subject is English. At school I have lunch with my friends.\n\nI **come back home** at two o’clock. First, I **have a rest** for an hour. Then I **do my homework**. It usually takes two hours. In the afternoon, I sometimes **help my mother** in the kitchen. My brother doesn’t help, he plays football with his friends!\n\nIn the evening, we **have dinner** together at seven. After dinner, I watch TV or I read a book. I like books very much. I often use my phone too, but only for thirty minutes.\n\nI **go to bed** at ten o’clock. I always **fall asleep** quickly because I am tired.\n\nAt weekends my routine is different. I get up at nine and I visit my grandmother. So, that’s my day. It is simple, but I like it. Thank you!",
+  "task": "Bir kuningizni ertalabdan kechgacha First, Then, After that, Finally so‘zlari bilan aytib bering.",
+  "topic": 6,
+  "day": 6,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Weekend",
+  "uzTitle": "Dam olish kunlarim",
+  "grammar": "Present Simple; adverbs of frequency",
+  "questions": [
+   "Describe a typical weekend. You should say: what you do on Saturday; what you do on Sunday; what you did last weekend — and explain why weekends are important to you."
+  ],
+  "vocab": [
+   {
+    "en": "at the weekend",
+    "uz": "dam olish kunlari"
+   },
+   {
+    "en": "sleep until",
+    "uz": "...gacha uxlamoq"
+   },
+   {
+    "en": "do the housework",
+    "uz": "uy ishlarini qilmoq"
+   },
+   {
+    "en": "go shopping",
+    "uz": "xaridga bormoq"
+   },
+   {
+    "en": "meet my friends",
+    "uz": "do‘stlarim bilan uchrashmoq"
+   },
+   {
+    "en": "go for a walk",
+    "uz": "sayr qilmoq"
+   },
+   {
+    "en": "relax",
+    "uz": "hordiq chiqarmoq, dam olmoq"
+   },
+   {
+    "en": "watch a film",
+    "uz": "film ko‘rmoq"
+   },
+   {
+    "en": "visit relatives",
+    "uz": "qarindoshlarnikiga bormoq"
+   },
+   {
+    "en": "get ready for Monday",
+    "uz": "dushanbaga tayyorlanmoq"
+   },
+   {
+    "en": "last weekend",
+    "uz": "o‘tgan dam olish kunlari"
+   },
+   {
+    "en": "have a great time",
+    "uz": "ajoyib vaqt o‘tkazmoq"
+   },
+   {
+    "en": "too short",
+    "uz": "juda qisqa"
+   },
+   {
+    "en": "can’t wait for",
+    "uz": "...ni intiqlik bilan kutmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I really love weekends, because...",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "On Saturday I sleep until... Then we do the housework...",
+    "uz": "2. Shanba"
+   },
+   {
+    "en": "Sunday is a family day. We usually visit relatives...",
+    "uz": "3. Yakshanba"
+   },
+   {
+    "en": "Last weekend was special. We... We had a great time.",
+    "uz": "4. O‘tgan hafta oxiri (Past Simple)"
+   },
+   {
+    "en": "For me, the weekend is always too short...",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I really love weekends, because I don’t have to go to school. Let me tell you what I usually do.\n\n**At the weekend** I don’t set an alarm. On Saturday I **sleep until** nine o’clock. After breakfast, I help my mother. We **do the housework**: I clean my room and wash the dishes. Then I sometimes **go shopping** with my father. We buy food for the whole week at the bazaar.\n\nIn the afternoon, I **meet my friends**. We **go for a walk** in the park or play football. In the evening, I **relax** at home. I **watch a film** with my family or read a book.\n\nSunday is a family day. We usually **visit relatives**. My grandparents live in a village near Urgench, and we go there by car. My grandmother cooks plov for everyone. In the evening I **get ready for Monday**. I check my homework and pack my school bag.\n\n**Last weekend** was special. It was my cousin’s birthday. We went to a restaurant with all our family. There was a big cake, music and dancing. We **had a great time**.\n\nFor me, the weekend is always **too short**. Two days are not enough! Today is only Monday, but I already **can’t wait for** Saturday.",
+  "task": "O‘tgan dam olish kunlaringiz haqida gapiring: Last weekend, I... (o‘tgan zamonda).",
+  "topic": 7,
+  "day": 7,
+  "minSeconds": 120
+ },
+ {
+  "title": "Food and Drinks",
+  "uzTitle": "Ovqat va ichimliklar",
+  "grammar": "like / love / enjoy + -ing",
+  "questions": [
+   "Describe your favourite food. You should say: what it is; what it is made with; who cooks it and when you eat it — and explain what other food you like and don’t like."
+  ],
+  "vocab": [
+   {
+    "en": "my favourite dish",
+    "uz": "eng yoqtirgan taomim"
+   },
+   {
+    "en": "it is made with",
+    "uz": "...dan tayyorlanadi"
+   },
+   {
+    "en": "delicious",
+    "uz": "juda mazali"
+   },
+   {
+    "en": "for breakfast",
+    "uz": "nonushtaga"
+   },
+   {
+    "en": "a cup of green tea",
+    "uz": "bir piyola ko‘k choy"
+   },
+   {
+    "en": "home-made",
+    "uz": "uyda tayyorlangan"
+   },
+   {
+    "en": "fresh fruit and vegetables",
+    "uz": "yangi meva va sabzavotlar"
+   },
+   {
+    "en": "sweet",
+    "uz": "shirin"
+   },
+   {
+    "en": "spicy",
+    "uz": "achchiq (ziravorli)"
+   },
+   {
+    "en": "try not to",
+    "uz": "...maslikka harakat qilmoq"
+   },
+   {
+    "en": "I’m not a big fan of",
+    "uz": "...ni unchalik yoqtirmayman"
+   },
+   {
+    "en": "fast food",
+    "uz": "fast-fud"
+   },
+   {
+    "en": "unhealthy",
+    "uz": "zararli (sog‘liq uchun)"
+   },
+   {
+    "en": "help in the kitchen",
+    "uz": "oshxonada yordam bermoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "My favourite dish is... It is made with...",
+    "uz": "1. Kirish va sevimli taom"
+   },
+   {
+    "en": "For breakfast, I usually eat...",
+    "uz": "2. Kundalik ovqat"
+   },
+   {
+    "en": "I eat a lot of fresh fruit and vegetables...",
+    "uz": "3. Meva va shirinliklar"
+   },
+   {
+    "en": "I don’t like spicy food... I’m not a big fan of...",
+    "uz": "4. Yoqmaydigan ovqat"
+   },
+   {
+    "en": "Can I cook? Yes, a little...",
+    "uz": "5. Ovqat pishirish va yakun"
+   }
+  ],
+  "sample": "Food is very important in my family, so I am happy to talk about it.\n\n**My favourite dish** is plov, of course. **It is made with** rice, meat, carrots and onions. My father cooks plov every Friday in a big kazan. It is really **delicious**. In Khorezm we also have shivit oshi. It is green noodles with meat and yoghurt. I like it very much too.\n\n**For breakfast**, I usually eat bread, eggs and cheese, and I drink **a cup of green tea**. I don’t drink coffee. For lunch I often have soup. In the evening, we eat dinner together at home. My mother says **home-made** food is the best food.\n\nI eat a lot of **fresh fruit and vegetables**. In summer we have melons, grapes and watermelons. Khorezm melons are famous in all of Uzbekistan!\n\nI like **sweet** things like cakes and chocolate, but I **try not to** eat a lot of them. I don’t like **spicy** food, because it hurts my stomach. Also, **I’m not a big fan of fast food**. Burgers and chips are tasty, but they are **unhealthy**.\n\nCan I cook? Yes, a little. I often **help in the kitchen**. I can make salad, fried eggs and soup. Next year I want to learn to cook plov like my father.\n\nSo, for me food is not only eating. It is time with my family.",
+  "task": "Eng yoqtirgan taomingizni tasvirlang: nimadan tayyorlanadi, kim pishiradi, qachon yeysiz.",
+  "topic": 8,
+  "day": 8,
+  "minSeconds": 120
+ },
+ {
+  "title": "At a Restaurant",
+  "uzTitle": "Restoranda",
+  "grammar": "Past Simple; polite requests",
+  "questions": [
+   "Describe a time when you ate at a restaurant. You should say: where the restaurant is; when and why you went there; what you ordered — and explain how you felt about the food and the service."
+  ],
+  "vocab": [
+   {
+    "en": "eat out",
+    "uz": "tashqarida (restoranda) ovqatlanmoq"
+   },
+   {
+    "en": "special occasion",
+    "uz": "alohida (bayram) kun"
+   },
+   {
+    "en": "reasonable prices",
+    "uz": "maqbul narxlar"
+   },
+   {
+    "en": "book a table",
+    "uz": "stol band qilmoq"
+   },
+   {
+    "en": "waiter",
+    "uz": "ofitsiant"
+   },
+   {
+    "en": "menu",
+    "uz": "menyu"
+   },
+   {
+    "en": "order",
+    "uz": "buyurtma bermoq"
+   },
+   {
+    "en": "main course",
+    "uz": "asosiy taom"
+   },
+   {
+    "en": "Can I have ..., please?",
+    "uz": "Menga ... bera olasizmi?"
+   },
+   {
+    "en": "dessert",
+    "uz": "shirinlik (desert)"
+   },
+   {
+    "en": "I’d like",
+    "uz": "... xohlardim"
+   },
+   {
+    "en": "the service was",
+    "uz": "xizmat ... edi"
+   },
+   {
+    "en": "the bill",
+    "uz": "hisob"
+   },
+   {
+    "en": "pay by card",
+    "uz": "karta bilan to‘lamoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "In my family we don’t eat out very often...",
+    "uz": "1. Kirish: qanchalik tez-tez"
+   },
+   {
+    "en": "Our favourite place is... It has reasonable prices.",
+    "uz": "2. Sevimli joy"
+   },
+   {
+    "en": "Last month we went there... We ordered...",
+    "uz": "3. Oxirgi tashrif: buyurtma (Past Simple)"
+   },
+   {
+    "en": "The service was... My father paid by card.",
+    "uz": "4. Xizmat va hisob"
+   },
+   {
+    "en": "I like going to restaurants, because... But home food is the best.",
+    "uz": "5. Fikr va yakun"
+   }
+  ],
+  "sample": "In my family we don’t **eat out** very often. My mother thinks home food is better. But we go to a restaurant on a **special occasion**, for example on birthdays.\n\nOur favourite place is a small restaurant near the city centre. It is not very expensive. It has **reasonable prices**, and the food is always fresh.\n\nLast month we went there for my father’s birthday. He **booked a table** for six people by phone. When we arrived, the **waiter** gave us the **menu**. It was in Uzbek, Russian and English, so I practised my English!\n\nFirst, we **ordered** salads and bread. For the **main course**, my father had lamb shashlik and I had chicken with rice. My little brother said, “ **Can I have** chips, **please**?” For **dessert**, I chose ice cream. My mother said, “ **I’d like** a pot of green tea, please.”\n\nThe food was very tasty. **The service was** fast and the waiter was very polite. At the end, my father asked for **the bill**. He **paid by card**. We also left a small tip for the waiter.\n\nI like going to restaurants, because you don’t need to cook or wash the dishes. But I agree with my mother. Restaurant food is nice, but home food is the best.",
+  "task": "Sherigingiz bilan ofitsiant va mijoz bo‘lib dialog qiling: menyu so‘rang, buyurtma bering, hisobni so‘rang.",
+  "topic": 9,
+  "day": 9,
+  "minSeconds": 120
+ },
+ {
+  "title": "Shopping",
+  "uzTitle": "Xarid qilish",
+  "grammar": "Past Simple; How much ...?",
+  "questions": [
+   "Describe a time when you bought something. You should say: what you bought; where you bought it; how much it cost and how you paid — and explain how you feel about shopping in general."
+  ],
+  "vocab": [
+   {
+    "en": "do the shopping",
+    "uz": "oziq-ovqat xarid qilmoq"
+   },
+   {
+    "en": "shopping centre",
+    "uz": "savdo markazi"
+   },
+   {
+    "en": "buy online",
+    "uz": "internet orqali sotib olmoq"
+   },
+   {
+    "en": "shop assistant",
+    "uz": "sotuvchi"
+   },
+   {
+    "en": "I’m looking for",
+    "uz": "...ni qidiryapman"
+   },
+   {
+    "en": "How much is it?",
+    "uz": "Bu qancha turadi?"
+   },
+   {
+    "en": "too expensive",
+    "uz": "juda qimmat"
+   },
+   {
+    "en": "on sale",
+    "uz": "chegirmada"
+   },
+   {
+    "en": "size",
+    "uz": "o‘lcham"
+   },
+   {
+    "en": "try on",
+    "uz": "kiyib ko‘rmoq"
+   },
+   {
+    "en": "I’ll take it / them",
+    "uz": "buni olaman"
+   },
+   {
+    "en": "pay in cash",
+    "uz": "naqd to‘lamoq"
+   },
+   {
+    "en": "receipt",
+    "uz": "chek"
+   },
+   {
+    "en": "save money",
+    "uz": "pul tejamoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "To be honest, I don’t like shopping very much...",
+    "uz": "1. Kirish: yoqadimi"
+   },
+   {
+    "en": "For clothes, we usually go to a shopping centre...",
+    "uz": "2. Qayerdan sotib olaman"
+   },
+   {
+    "en": "Last week I needed... I said, “I’m looking for...”",
+    "uz": "3. Do‘kondagi voqea (Past Simple)"
+   },
+   {
+    "en": "My mother paid in cash...",
+    "uz": "4. To‘lov"
+   },
+   {
+    "en": "I try to save money...",
+    "uz": "5. Fikr va yakun"
+   }
+  ],
+  "sample": "To be honest, I don’t like shopping very much. I get tired quickly. But I often **do the shopping** for my family. I go to a small shop near my house and buy bread, milk and eggs.\n\nFor clothes, we usually go to a **shopping centre**. There are many shops, cafes and even a cinema there. Some of my friends **buy online**, but I like to see and touch clothes before I buy them.\n\nLast week I needed new trainers for PE lessons. I went to a sports shop with my mother. I said to the **shop assistant**, “Hello! **I’m looking for** black trainers.” She showed me three pairs. I asked, “ **How much is it**? ” The first pair was **too expensive**. The second pair was nice and it was **on sale**, thirty percent cheaper. I asked for my **size**, thirty-eight, and I **tried them on**. They were comfortable. I said, “Great, **I’ll take them**.”\n\nMy mother **paid in cash**, and the shop assistant gave us the **receipt**.\n\nI try to **save money**. I don’t buy things I don’t need. When I want something, I wait for a sale. My little sister is the opposite. She loves shopping and wants to buy everything!\n\nSo, shopping is not my hobby, but I think I am a smart customer!",
+  "task": "Do‘konda sotuvchi bilan gaplashing: narxini so‘rang, o‘lchamini so‘rang, kiyib ko‘ring va sotib oling.",
+  "topic": 10,
+  "day": 10,
+  "minSeconds": 120
+ },
+ {
+  "title": "Clothes",
+  "uzTitle": "Kiyimlar",
+  "grammar": "Present Continuous: I am wearing",
+  "questions": [
+   "Describe the clothes you usually wear. You should say: what you are wearing today; what you wear at home and at the weekend; what you wear in winter — and explain what traditional clothes people wear in your country."
+  ],
+  "vocab": [
+   {
+    "en": "I am wearing",
+    "uz": "hozir ... kiyib turibman"
+   },
+   {
+    "en": "school uniform",
+    "uz": "maktab formasi"
+   },
+   {
+    "en": "look smart",
+    "uz": "ozoda (chiroyli) ko‘rinmoq"
+   },
+   {
+    "en": "casual clothes",
+    "uz": "oddiy kundalik kiyim"
+   },
+   {
+    "en": "jeans and a T-shirt",
+    "uz": "jinsi shim va futbolka"
+   },
+   {
+    "en": "trainers",
+    "uz": "krossovka"
+   },
+   {
+    "en": "fashionable",
+    "uz": "zamonaviy, modaga mos"
+   },
+   {
+    "en": "don’t care about",
+    "uz": "...ga e’tibor bermaslik"
+   },
+   {
+    "en": "put on / take off",
+    "uz": "kiymoq / yechmoq"
+   },
+   {
+    "en": "a warm coat",
+    "uz": "issiq palto"
+   },
+   {
+    "en": "it suits me",
+    "uz": "menga yarashadi"
+   },
+   {
+    "en": "dark / bright colours",
+    "uz": "to‘q / yorqin ranglar"
+   },
+   {
+    "en": "go with",
+    "uz": "...ga mos kelmoq"
+   },
+   {
+    "en": "traditional clothes",
+    "uz": "milliy kiyimlar"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Today I am wearing...",
+    "uz": "1. Bugun nima kiyganman"
+   },
+   {
+    "en": "At home I wear casual clothes...",
+    "uz": "2. Kundalik kiyim"
+   },
+   {
+    "en": "In winter... I put on a warm coat...",
+    "uz": "3. Qishki kiyim"
+   },
+   {
+    "en": "My favourite colour is... It suits me...",
+    "uz": "4. Rang va uslub"
+   },
+   {
+    "en": "For weddings and Navruz, people wear traditional clothes...",
+    "uz": "5. Milliy kiyim va yakun"
+   }
+  ],
+  "sample": "Clothes are important for me, but I don’t buy expensive clothes. I like simple things.\n\nToday **I am wearing** my **school uniform**: a white shirt, dark blue trousers and black shoes. On weekdays we must wear a uniform at school. I think it is a good idea, because everyone **looks smart** and nobody thinks about fashion.\n\nAt home and at the weekend, I wear **casual clothes**. Usually I wear **jeans and a T-shirt** and **trainers**. They are comfortable, and I can walk and run in them. My sister always wears **fashionable** clothes, but I **don’t care about** fashion much.\n\nIn winter it is very cold in Khorezm, sometimes minus fifteen. So I **put on a warm coat**, a hat and gloves. When I come home, I **take off** my coat and boots at the door.\n\nMy favourite colour is green. I have a green jacket and **it suits me** very well. I like **dark colours** in winter and **bright colours** in summer. I always try to choose clothes that **go with** each other. For example, a blue shirt goes with grey trousers.\n\nFor weddings and Navruz, people in Uzbekistan wear **traditional clothes**. Women wear atlas dresses, and men wear a doppi on their heads. I have an atlas dress too, and I love it.\n\nSo, my style is simple, clean and comfortable.",
+  "task": "Bugun nima kiyganingizni, sinfdoshingiz nima kiyganini va qaysi kiyimni yoqtirishingizni ayting.",
+  "topic": 11,
+  "day": 11,
+  "minSeconds": 120
+ },
+ {
+  "title": "Weather and Seasons",
+  "uzTitle": "Ob-havo va fasllar",
+  "grammar": "comparatives; It is + adjective",
+  "questions": [
+   "Describe your favourite season. You should say: what the weather is like today; which season you like best; what the other seasons are like in your region — and explain why you like this season."
+  ],
+  "vocab": [
+   {
+    "en": "What’s the weather like?",
+    "uz": "Ob-havo qanday?"
+   },
+   {
+    "en": "cloudy / sunny",
+    "uz": "bulutli / quyoshli"
+   },
+   {
+    "en": "about ... degrees",
+    "uz": "taxminan ... daraja"
+   },
+   {
+    "en": "weather forecast",
+    "uz": "ob-havo ma’lumoti"
+   },
+   {
+    "en": "an umbrella",
+    "uz": "soyabon"
+   },
+   {
+    "en": "my favourite season",
+    "uz": "eng yoqtirgan faslim"
+   },
+   {
+    "en": "in spring",
+    "uz": "bahorda"
+   },
+   {
+    "en": "boiling hot",
+    "uz": "jazirama issiq"
+   },
+   {
+    "en": "dry / wet",
+    "uz": "quruq / ho‘l"
+   },
+   {
+    "en": "stay indoors",
+    "uz": "uyda (ichkarida) qolmoq"
+   },
+   {
+    "en": "leaves fall",
+    "uz": "barglar to‘kiladi"
+   },
+   {
+    "en": "it’s freezing",
+    "uz": "qahraton sovuq"
+   },
+   {
+    "en": "make a snowman",
+    "uz": "qordan odam yasamoq"
+   },
+   {
+    "en": "when it rains",
+    "uz": "yomg‘ir yoqqanda"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "What’s the weather like today? It is...",
+    "uz": "1. Bugungi ob-havo"
+   },
+   {
+    "en": "My favourite season is... because...",
+    "uz": "2. Sevimli fasl"
+   },
+   {
+    "en": "Summer in Khorezm is boiling hot... In autumn...",
+    "uz": "3. Yoz va kuz"
+   },
+   {
+    "en": "Winter is not very long, but it’s freezing...",
+    "uz": "4. Qish"
+   },
+   {
+    "en": "So, every season is beautiful, but for me...",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "**What’s the weather like** today? It is **cloudy** and cold. It is **about** five **degrees**. In the morning I checked the **weather forecast** on my phone. It says it will rain tomorrow, so I need to take **an umbrella**.\n\nUzbekistan has four seasons, and every season is different. **My favourite season** is spring. **In spring** the weather is warm and **sunny**. Everything is green and there are a lot of flowers. We celebrate Navruz in March, and people go out to the parks.\n\nSummer in Khorezm is **boiling hot**. In July it is often forty-five degrees! It is very **dry** and it almost never rains. In the afternoon people **stay indoors**, because it is too hot. But summer has two good things: sweet melons and long holidays.\n\nAutumn is nice too. The **leaves fall** from the trees and the weather is cool. It sometimes rains, and the streets are **wet**.\n\nWinter here is not very long, but **it’s freezing**. Sometimes it is minus fifteen at night. When it snows, I go outside with my little brother and we **make a snowman**. Then we come home and drink hot tea.\n\nWhat do I do **when it rains**? I stay at home, read a book or watch a film.\n\nSo, every season is beautiful, but for me spring is the best.",
+  "task": "To‘rt fasl haqida 2–3 gapdan ayting va eng yoqtirgan faslingizni sababi bilan tanlang.",
+  "topic": 12,
+  "day": 12,
+  "minSeconds": 120
+ },
+ {
+  "title": "Health",
+  "uzTitle": "Sog'liq",
+  "grammar": "Past Simple; should",
+  "questions": [
+   "Describe a time when you were ill. You should say: when it happened; how you felt; what the doctor told you to do — and explain what you do to stay healthy."
+  ],
+  "vocab": [
+   {
+    "en": "feel well",
+    "uz": "o‘zini yaxshi his qilmoq"
+   },
+   {
+    "en": "catch a cold",
+    "uz": "shamollab qolmoq"
+   },
+   {
+    "en": "have a headache / a sore throat / a temperature",
+    "uz": "boshi og‘rimoq / tomog‘i og‘rimoq / isitmasi chiqmoq"
+   },
+   {
+    "en": "see a doctor",
+    "uz": "shifokorga ko‘rinmoq"
+   },
+   {
+    "en": "take medicine",
+    "uz": "dori ichmoq"
+   },
+   {
+    "en": "stay in bed",
+    "uz": "yotib dam olmoq"
+   },
+   {
+    "en": "get better",
+    "uz": "tuzalmoq"
+   },
+   {
+    "en": "stay healthy",
+    "uz": "sog‘lom bo‘lmoq"
+   },
+   {
+    "en": "eat healthy food",
+    "uz": "foydali ovqat yemoq"
+   },
+   {
+    "en": "drink plenty of water",
+    "uz": "ko‘p suv ichmoq"
+   },
+   {
+    "en": "do exercise",
+    "uz": "badantarbiya qilmoq"
+   },
+   {
+    "en": "get enough sleep",
+    "uz": "yetarlicha uxlamoq"
+   },
+   {
+    "en": "wash my hands",
+    "uz": "qo‘limni yuvmoq"
+   },
+   {
+    "en": "go for a check-up",
+    "uz": "tibbiy ko‘rikdan o‘tmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I think health is the most important thing...",
+    "uz": "1. Kirish: sog‘liq muhim"
+   },
+   {
+    "en": "Two weeks ago I caught a cold...",
+    "uz": "2. Oxirgi marta kasal bo‘lganim (Past Simple)"
+   },
+   {
+    "en": "The doctor said, “You need to...” I got better quickly.",
+    "uz": "3. Shifokor maslahati"
+   },
+   {
+    "en": "To stay healthy, first... second... third...",
+    "uz": "4. Sog‘lom bo‘lish uchun"
+   },
+   {
+    "en": "My grandmother always says, “Health is wealth.”",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I think health is the most important thing in life. Without health, you can’t study, work or enjoy anything.\n\nToday I **feel well**, but two weeks ago I was ill. It was very cold and windy, and I **caught a cold**. First I **had a sore throat**. The next day I **had a headache** and **a temperature** of thirty-eight. I didn’t go to school. My mother took me to **see a doctor**. The doctor checked me and said, “You need to **take medicine** three times a day and **stay in bed** for three days.” I followed her advice, and I **got better** quickly.\n\nWhat do I do to **stay healthy**? First, I try to **eat healthy food**: soup, vegetables, fruit and not too many sweets. Second, I **drink plenty of water**, about two litres a day. Third, I **do exercise** every morning for fifteen minutes. I also walk to school.\n\nI also try to **get enough sleep**. I go to bed at ten, because if I go to bed late, I feel tired at school.\n\nIn winter many people catch a cold, so I always **wash my hands** when I come home. Once a year my family and I **go for a check-up** at the clinic.\n\nMy grandmother always says, “Health is wealth.” I agree with her.",
+  "task": "Shifokor oldidasiz: nima og‘riyotganini ayting. Keyin sog‘lom bo‘lish uchun nima qilishingizni gapiring.",
+  "topic": 13,
+  "day": 13,
+  "minSeconds": 120
+ },
+ {
+  "title": "Sports",
+  "uzTitle": "Sport",
+  "grammar": "Present Simple; like + -ing",
+  "questions": [
+   "Describe a sport you like. You should say: what sport it is; how often and where you do it; a match you played or watched — and explain why sport is important for you."
+  ],
+  "vocab": [
+   {
+    "en": "do sport",
+    "uz": "sport bilan shug‘ullanmoq"
+   },
+   {
+    "en": "keep fit",
+    "uz": "chiniqmoq, sog‘lom qomatda bo‘lmoq"
+   },
+   {
+    "en": "play football",
+    "uz": "futbol o‘ynamoq"
+   },
+   {
+    "en": "twice a week",
+    "uz": "haftada ikki marta"
+   },
+   {
+    "en": "coach",
+    "uz": "murabbiy"
+   },
+   {
+    "en": "train",
+    "uz": "mashg‘ulot qilmoq"
+   },
+   {
+    "en": "get tired",
+    "uz": "charchamoq"
+   },
+   {
+    "en": "match",
+    "uz": "o‘yin, uchrashuv"
+   },
+   {
+    "en": "score a goal",
+    "uz": "gol urmoq"
+   },
+   {
+    "en": "win / lose",
+    "uz": "yutmoq / yutqazmoq"
+   },
+   {
+    "en": "go swimming",
+    "uz": "suzishga bormoq"
+   },
+   {
+    "en": "go to the gym",
+    "uz": "sport zaliga bormoq"
+   },
+   {
+    "en": "support a team",
+    "uz": "jamoaga muxlislik qilmoq"
+   },
+   {
+    "en": "watch on TV",
+    "uz": "televizorda tomosha qilmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I love sport. I think every young person should...",
+    "uz": "1. Kirish: sport nima uchun kerak"
+   },
+   {
+    "en": "I play football twice a week... Our coach is...",
+    "uz": "2. Mening sportim"
+   },
+   {
+    "en": "Last Saturday we had a match... I scored a goal!",
+    "uz": "3. Oxirgi o‘yin (Past Simple)"
+   },
+   {
+    "en": "I also go swimming... I support...",
+    "uz": "4. Boshqa sportlar va muxlislik"
+   },
+   {
+    "en": "In the future I want to try...",
+    "uz": "5. Yakun / kelajak"
+   }
+  ],
+  "sample": "I love sport. I think every young person should **do sport**, because it helps you **keep fit** and feel happy.\n\nMy favourite sport is football. I **play football twice a week** with the school team. Our **coach** is very strict. We **train** for two hours: first we run, then we practise passing and shooting. I always **get tired**, but I feel great after training.\n\nLast Saturday we had a **match** against another school. It was a difficult game. In the second half I **scored a goal**! In the end we **won** three–two. Everyone was very happy. Last month we **lost** one match, but our coach said, “It’s OK. Learn from it.”\n\nI also **go swimming** in summer. There is a pool near my house. In winter I sometimes **go to the gym** with my older brother.\n\nI **support** a Spanish football **team**, Real Madrid. I often **watch** their matches **on TV** with my father. We shout a lot!\n\nUzbekistan is also famous for boxing, wrestling and gymnastics. Our sportsmen win a lot of medals at the Olympics. I am proud of them.\n\nIn the future I want to try tennis. It looks interesting, and it is good for your body. My father says it is never too late to start a new sport.",
+  "task": "Qaysi sport turini yoqtirasiz? Qachon, qayerda, kim bilan shug‘ullanasiz? Bitta o‘yin haqida o‘tgan zamonda gapiring.",
+  "topic": 14,
+  "day": 14,
+  "minSeconds": 120
+ },
+ {
+  "title": "Hobbies",
+  "uzTitle": "Qiziqishlar",
+  "grammar": "Present Simple; enjoy + -ing",
+  "questions": [
+   "Describe your hobby. You should say: what it is; when and how you started it; how you learn and practise it — and explain why you enjoy it."
+  ],
+  "vocab": [
+   {
+    "en": "hobby",
+    "uz": "sevimli mashg‘ulot"
+   },
+   {
+    "en": "take up",
+    "uz": "(yangi mashg‘ulotni) boshlamoq"
+   },
+   {
+    "en": "draw / paint",
+    "uz": "qalamda chizmoq / bo‘yoqda chizmoq"
+   },
+   {
+    "en": "enjoy + -ing",
+    "uz": "...dan zavq olmoq"
+   },
+   {
+    "en": "it helps me relax",
+    "uz": "bu menga dam olishga yordam beradi"
+   },
+   {
+    "en": "for hours",
+    "uz": "soatlab"
+   },
+   {
+    "en": "be patient",
+    "uz": "sabrli bo‘lmoq"
+   },
+   {
+    "en": "watch tutorials",
+    "uz": "video darslar ko‘rmoq"
+   },
+   {
+    "en": "join a club",
+    "uz": "to‘garakka a’zo bo‘lmoq"
+   },
+   {
+    "en": "get better",
+    "uz": "yaxshilanmoq, rivojlanmoq"
+   },
+   {
+    "en": "play chess",
+    "uz": "shaxmat o‘ynamoq"
+   },
+   {
+    "en": "collect",
+    "uz": "yig‘moq, to‘plamoq (kolleksiya)"
+   },
+   {
+    "en": "try something new",
+    "uz": "yangi narsani sinab ko‘rmoq"
+   },
+   {
+    "en": "take photos",
+    "uz": "suratga olmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "My main hobby is...",
+    "uz": "1. Kirish: qanday hobbi"
+   },
+   {
+    "en": "I took up drawing when I was...",
+    "uz": "2. Qachon boshlaganman"
+   },
+   {
+    "en": "Why do I like it? Because it helps me relax...",
+    "uz": "3. Nima uchun yoqadi"
+   },
+   {
+    "en": "I watch tutorials... I joined a club... I also...",
+    "uz": "4. Qanday o‘rganaman"
+   },
+   {
+    "en": "Next year I want to try something new...",
+    "uz": "5. Kelajak va yakun"
+   }
+  ],
+  "sample": "I think everyone needs a **hobby**. My main hobby is drawing.\n\nI **took up** drawing when I was ten years old. My aunt is an artist, and she gave me some pencils and paints for my birthday. Since then I **draw** almost every day. I **enjoy drawing** people, animals and the old buildings of Khiva. Sometimes I **paint** with watercolours too.\n\nWhy do I like it? Because **it helps me relax**. When I draw, I forget about school and problems. I can sit and draw **for hours**. Drawing also teaches me to **be patient**, because a good picture needs a lot of time.\n\nHow do I learn? I **watch tutorials** on YouTube. Last year I **joined an art club** at school. We meet every Wednesday. Our teacher shows us new ideas, and I am **getting better** every month.\n\nMy second hobby is chess. I **play chess** with my grandfather on Fridays. He always wins, but I am learning!\n\nI also **collect** coins from different countries. I have about fifty coins now. My favourite one is from Japan.\n\nNext year I want to **try something new**. Maybe I will learn to **take photos** with a real camera. I think photography and drawing are similar: both show the beauty of the world.",
+  "task": "Sevimli mashg‘ulotingiz haqida gapiring: qachon boshlagansiz, nima uchun yoqadi, qanday rivojlanyapsiz.",
+  "topic": 15,
+  "day": 15,
+  "minSeconds": 120
+ },
+ {
+  "title": "Music",
+  "uzTitle": "Musiqa",
+  "grammar": "Present Simple; favourite",
+  "questions": [
+   "Describe the music you like. You should say: what kind of music you listen to; who your favourite singer is; whether you can play an instrument — and explain why music is important for you."
+  ],
+  "vocab": [
+   {
+    "en": "listen to music",
+    "uz": "musiqa tinglamoq"
+   },
+   {
+    "en": "kind of music",
+    "uz": "musiqa turi"
+   },
+   {
+    "en": "pop / traditional music",
+    "uz": "pop / an’anaviy musiqa"
+   },
+   {
+    "en": "favourite singer",
+    "uz": "eng yoqtirgan xonanda"
+   },
+   {
+    "en": "a beautiful voice",
+    "uz": "chiroyli ovoz"
+   },
+   {
+    "en": "the words of the song",
+    "uz": "qo‘shiq so‘zlari"
+   },
+   {
+    "en": "sing along",
+    "uz": "qo‘shiqqa jo‘r bo‘lmoq"
+   },
+   {
+    "en": "headphones",
+    "uz": "quloqchin"
+   },
+   {
+    "en": "loud",
+    "uz": "baland (ovoz)"
+   },
+   {
+    "en": "play the dutar / the guitar",
+    "uz": "dutor / gitara chalmoq"
+   },
+   {
+    "en": "take lessons",
+    "uz": "dars olmoq"
+   },
+   {
+    "en": "put me in a good mood",
+    "uz": "kayfiyatimni ko‘tarmoq"
+   },
+   {
+    "en": "go to a concert",
+    "uz": "konsertga bormoq"
+   },
+   {
+    "en": "live music",
+    "uz": "jonli musiqa"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I can’t live without music. I listen to music...",
+    "uz": "1. Kirish: qachon tinglayman"
+   },
+   {
+    "en": "I like pop music... My favourite singer is...",
+    "uz": "2. Musiqa turi va xonanda"
+   },
+   {
+    "en": "Can I play an instrument? Yes, a little...",
+    "uz": "3. Cholg‘u asbobi"
+   },
+   {
+    "en": "It puts me in a good mood...",
+    "uz": "4. Musiqa men uchun nima"
+   },
+   {
+    "en": "Last summer I went to a concert...",
+    "uz": "5. Konsert (Past Simple) va yakun"
+   }
+  ],
+  "sample": "I can’t live without music. I **listen to music** every day: on the way to school, when I do housework and before I sleep.\n\nWhat **kind of music** do I like? I like **pop music**, both Uzbek and English. I also like **traditional music**, especially Khorezm songs and lazgi. Lazgi is our famous dance, and when I hear it, I want to dance!\n\nMy **favourite singer** is Sevara Nazarkhan. She has **a beautiful voice**, and her songs are calm and deep. I also listen to English songs, because they help me learn new words. I read **the words of the song** and try to **sing along**.\n\nI always use my **headphones**, because my father doesn’t like **loud** music at home.\n\nCan I play an instrument? Yes, a little. My grandfather **plays the dutar**, and he taught me some simple songs. Now I **take lessons** at a music school twice a week. It is difficult, but I practise every evening.\n\nMusic is important for me, because it **puts me in a good mood**. When I am sad, I listen to happy songs and I feel better.\n\nLast summer I **went to a concert** in Tashkent with my sister. It was my first time. The **live music** was amazing, and everyone sang together. I want to go again.",
+  "task": "Eng yoqtirgan qo‘shig‘ingiz haqida gapiring: kim aytadi, qachon tinglaysiz, nima uchun yoqadi.",
+  "topic": 16,
+  "day": 16,
+  "minSeconds": 120
+ },
+ {
+  "title": "Films and TV",
+  "uzTitle": "Filmlar va televizor",
+  "grammar": "Past Simple; opinion",
+  "questions": [
+   "Describe a film you watched recently. You should say: what kind of films you like; where and who you watched it with; what it is about — and explain why you would recommend it."
+  ],
+  "vocab": [
+   {
+    "en": "comedies / cartoons / action films",
+    "uz": "komediyalar / multfilmlar / jangari filmlar"
+   },
+   {
+    "en": "scary",
+    "uz": "qo‘rqinchli"
+   },
+   {
+    "en": "go to the cinema",
+    "uz": "kinoteatrga bormoq"
+   },
+   {
+    "en": "watch online",
+    "uz": "internetda ko‘rmoq"
+   },
+   {
+    "en": "buy tickets",
+    "uz": "chipta sotib olmoq"
+   },
+   {
+    "en": "the last film I saw",
+    "uz": "oxirgi ko‘rgan filmim"
+   },
+   {
+    "en": "it’s about",
+    "uz": "u ... haqida"
+   },
+   {
+    "en": "the main character",
+    "uz": "bosh qahramon"
+   },
+   {
+    "en": "in the end",
+    "uz": "oxirida"
+   },
+   {
+    "en": "happy ending",
+    "uz": "baxtli yakun"
+   },
+   {
+    "en": "recommend",
+    "uz": "tavsiya qilmoq"
+   },
+   {
+    "en": "TV series",
+    "uz": "serial"
+   },
+   {
+    "en": "episode",
+    "uz": "serialning bir qismi"
+   },
+   {
+    "en": "with subtitles",
+    "uz": "subtitrlar bilan"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I like watching films... My favourite kinds of films are...",
+    "uz": "1. Kirish: qanday filmlar"
+   },
+   {
+    "en": "We don’t go to the cinema very often... We watch online...",
+    "uz": "2. Qayerda ko‘raman"
+   },
+   {
+    "en": "The last film I saw was... It’s about... The main character...",
+    "uz": "3. Oxirgi film: nima haqida"
+   },
+   {
+    "en": "I also watch TV series... with subtitles...",
+    "uz": "4. Seriallar va ingliz tili"
+   },
+   {
+    "en": "I recommend it to everyone...",
+    "uz": "5. Tavsiya va yakun"
+   }
+  ],
+  "sample": "I like watching films, especially in the evening with my family.\n\nMy favourite kinds of films are **comedies** and **cartoons**. I don’t like **scary** films, because I can’t sleep after them! My brother loves **action films**, so we often argue about what to watch.\n\nWe don’t **go to the cinema** very often, because it is far from our house. Usually we **watch online** at home. But last month we went to the cinema in the city centre. My father **bought tickets** for the whole family. We had popcorn, and the screen was huge.\n\n**The last film I saw** was “Paddington”. **It’s about** a small bear from Peru. He travels to London and lives with a kind family. **The main character**, Paddington, is very polite, but he often makes funny mistakes. **In the end**, everything is good. It has a **happy ending**. I **recommend** it to everyone, especially families with children.\n\nAt home I also watch **TV series**. Now I am watching a Turkish series with my mother. We watch one **episode** every evening.\n\nTo improve my English, I watch cartoons in English **with subtitles**. At first it was hard, but now I understand a lot.\n\nSo, films are not only fun for me. They help me learn English too.",
+  "task": "Oxirgi ko‘rgan filmingizni gapirib bering (nima haqida, bosh qahramon kim) va uni do‘stingizga tavsiya qiling.",
+  "topic": 17,
+  "day": 17,
+  "minSeconds": 120
+ },
+ {
+  "title": "Books and Reading",
+  "uzTitle": "Kitob o'qish",
+  "grammar": "Present Continuous: I am reading",
+  "questions": [
+   "Describe a book you are reading now. You should say: what kind of books you like; what this book is about; where you get your books — and explain why reading is useful."
+  ],
+  "vocab": [
+   {
+    "en": "fairy tales",
+    "uz": "ertaklar"
+   },
+   {
+    "en": "novels / short stories",
+    "uz": "romanlar / hikoyalar"
+   },
+   {
+    "en": "writer",
+    "uz": "yozuvchi"
+   },
+   {
+    "en": "at the moment",
+    "uz": "hozirda"
+   },
+   {
+    "en": "the story is about",
+    "uz": "voqea ... haqida"
+   },
+   {
+    "en": "pages a day",
+    "uz": "kuniga ... sahifa"
+   },
+   {
+    "en": "I can’t put it down",
+    "uz": "qo‘limdan qo‘ya olmayman"
+   },
+   {
+    "en": "borrow",
+    "uz": "vaqtincha olib turmoq"
+   },
+   {
+    "en": "the library",
+    "uz": "kutubxona"
+   },
+   {
+    "en": "e-books",
+    "uz": "elektron kitoblar"
+   },
+   {
+    "en": "easy to read",
+    "uz": "o‘qish oson"
+   },
+   {
+    "en": "look up",
+    "uz": "(lug‘atdan) qidirib topmoq"
+   },
+   {
+    "en": "before bed",
+    "uz": "uxlashdan oldin"
+   },
+   {
+    "en": "teach",
+    "uz": "o‘rgatmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I am not a very big reader, but I try to read every day.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "When I was small... Now I like novels... My favourite writer is...",
+    "uz": "2. Qanday kitoblar, yozuvchi"
+   },
+   {
+    "en": "At the moment I am reading... The story is about...",
+    "uz": "3. Hozir nima o‘qiyapman"
+   },
+   {
+    "en": "I usually borrow them from the library...",
+    "uz": "4. Kitoblarni qayerdan olaman"
+   },
+   {
+    "en": "When I don’t know a word, I look it up... Reading teaches us...",
+    "uz": "5. Ingliz tilida o‘qish va yakun"
+   }
+  ],
+  "sample": "I am not a very big reader, but I try to read every day. My English teacher says reading is the best way to learn new words.\n\nWhen I was small, my grandmother read **fairy tales** to me every night. Now I like **novels** and **short stories**. My favourite **writer** is Abdulla Qodiriy. His books are about the history of Uzbekistan.\n\n**At the moment** I am reading “O’tkan kunlar”. **The story is about** a young man, Otabek, and his love for Kumush. It is a sad but beautiful story. It is a long book, so I read about twenty **pages a day**. Sometimes it is so interesting that **I can’t put it down**.\n\nWhere do I get books? Books are not cheap, so I usually **borrow** them from **the library**. Our school library is small, but the city library is very big. I also read **e-books** on my phone.\n\nI read easy books in English too. They are short and **easy to read**. When I don’t know a word, I **look it up** in a dictionary. I write new words in my notebook.\n\nI usually read **before bed**. It helps me relax and sleep well.\n\nI think reading **teaches** us a lot: about people, history and life. And of course, it makes our language better.",
+  "task": "Bir kitob haqida gapiring: nomi, muallifi, nima haqida, nima uchun yoqdi.",
+  "topic": 18,
+  "day": 18,
+  "minSeconds": 120
+ },
+ {
+  "title": "My School",
+  "uzTitle": "Maktabim",
+  "grammar": "Present Simple; Past Simple",
+  "questions": [
+   "Describe your school. You should say: where it is and what it is like; what your timetable is like; what your favourite subject is — and explain why you like your school."
+  ],
+  "vocab": [
+   {
+    "en": "study at",
+    "uz": "...da o‘qimoq"
+   },
+   {
+    "en": "sports hall / computer room",
+    "uz": "sport zali / kompyuter xonasi"
+   },
+   {
+    "en": "lessons start at",
+    "uz": "darslar ...da boshlanadi"
+   },
+   {
+    "en": "timetable",
+    "uz": "dars jadvali"
+   },
+   {
+    "en": "subjects",
+    "uz": "fanlar"
+   },
+   {
+    "en": "favourite subject",
+    "uz": "eng yoqtirgan fanim"
+   },
+   {
+    "en": "explain clearly",
+    "uz": "tushunarli qilib tushuntirmoq"
+   },
+   {
+    "en": "break",
+    "uz": "tanaffus"
+   },
+   {
+    "en": "canteen",
+    "uz": "maktab oshxonasi"
+   },
+   {
+    "en": "homework",
+    "uz": "uy vazifasi"
+   },
+   {
+    "en": "get good marks",
+    "uz": "yaxshi baho olmoq"
+   },
+   {
+    "en": "after-school clubs",
+    "uz": "darsdan keyingi to‘garaklar"
+   },
+   {
+    "en": "take exams",
+    "uz": "imtihon topshirmoq"
+   },
+   {
+    "en": "pass",
+    "uz": "(imtihondan) o‘tmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I study at... It is a big school...",
+    "uz": "1. Kirish: maktab qanday"
+   },
+   {
+    "en": "Lessons start at... We have six lessons a day...",
+    "uz": "2. Dars jadvali"
+   },
+   {
+    "en": "My favourite subject is... Our teacher explains...",
+    "uz": "3. Sevimli fan va o‘qituvchi"
+   },
+   {
+    "en": "In the long break, we go to the canteen...",
+    "uz": "4. Tanaffus va uy vazifasi"
+   },
+   {
+    "en": "In May we take exams... I like my school because...",
+    "uz": "5. Imtihonlar va yakun"
+   }
+  ],
+  "sample": "I **study at** School 12 in Urgench. It is a big school with about a thousand students. The building is old, but the classrooms are bright and clean. There is a **sports hall**, a **computer room** and a library.\n\n**Lessons start at** eight o’clock and finish at two. We have six lessons a day. Our **timetable** is busy: we study maths, physics, chemistry, biology, history, English and other **subjects**.\n\nMy **favourite subject** is chemistry. I like doing experiments in the lab. Our chemistry teacher **explains** everything **clearly**, and she is very kind. Maths is difficult for me, so I need to work harder.\n\nBetween lessons we have a short **break**. In the long break, we go to the **canteen** and buy samsa and tea. Sometimes we play table tennis.\n\nWe get a lot of **homework** every day. It usually takes me two hours. I try to **get good marks**, because I want to enter university.\n\nAfter school there are **after-school clubs**. I go to the English club on Tuesdays and Thursdays.\n\nIn May we **take exams**. I am a little nervous, but I hope to **pass** them all.\n\nI like my school, because my teachers care about us and I have good friends there. I will miss it after I finish.",
+  "task": "Bir o‘quv kuningiz haqida gapiring: qaysi darslar bor, qaysi biri yoqadi va nima uchun.",
+  "topic": 19,
+  "day": 19,
+  "minSeconds": 120
+ },
+ {
+  "title": "Learning English",
+  "uzTitle": "Ingliz tilini o'rganish",
+  "grammar": "Present Continuous; Present Perfect",
+  "questions": [
+   "Describe how you learn English. You should say: when you started learning it; why you learn it; what is difficult for you — and explain how you practise and what your goal is."
+  ],
+  "vocab": [
+   {
+    "en": "start learning",
+    "uz": "o‘rganishni boshlamoq"
+   },
+   {
+    "en": "study abroad",
+    "uz": "chet elda o‘qimoq"
+   },
+   {
+    "en": "take a course",
+    "uz": "kursda o‘qimoq"
+   },
+   {
+    "en": "practise speaking",
+    "uz": "gapirishni mashq qilmoq"
+   },
+   {
+    "en": "grammar",
+    "uz": "grammatika"
+   },
+   {
+    "en": "pronunciation",
+    "uz": "talaffuz"
+   },
+   {
+    "en": "make mistakes",
+    "uz": "xato qilmoq"
+   },
+   {
+    "en": "be afraid of",
+    "uz": "...dan qo‘rqmoq"
+   },
+   {
+    "en": "learn new words",
+    "uz": "yangi so‘z yodlamoq"
+   },
+   {
+    "en": "native speakers",
+    "uz": "ingliz tili ona tili bo‘lgan odamlar"
+   },
+   {
+    "en": "speak fluently",
+    "uz": "ravon gapirmoq"
+   },
+   {
+    "en": "get a certificate",
+    "uz": "sertifikat olmoq"
+   },
+   {
+    "en": "improve",
+    "uz": "yaxshilamoq, rivojlantirmoq"
+   },
+   {
+    "en": "step by step",
+    "uz": "qadamma-qadam, asta-sekin"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I started learning English... years ago...",
+    "uz": "1. Kirish: qachon boshlaganman"
+   },
+   {
+    "en": "Why do I learn English? First... Second... Third...",
+    "uz": "2. Nima uchun"
+   },
+   {
+    "en": "Grammar is not very hard, but speaking...",
+    "uz": "3. Nima qiyin"
+   },
+   {
+    "en": "I learn new words every day... I watch videos of native speakers...",
+    "uz": "4. Qanday mashq qilaman"
+   },
+   {
+    "en": "I want to speak fluently... I improve step by step.",
+    "uz": "5. Maqsad va yakun"
+   }
+  ],
+  "sample": "I **started learning** English five years ago at school. At first, it was just a school subject for me. But now English is very important in my life.\n\nWhy do I learn English? First, I want to **study abroad**, maybe in Korea or the UK. Second, English helps you find a good job. And third, a lot of information on the internet is in English.\n\nTwo years ago I **took a course** at a language centre. I go there three times a week. Our teacher speaks only English in the lessons, so we **practise speaking** a lot.\n\nWhat is difficult for me? **Grammar** is not very hard, but speaking is difficult. When I speak, I think in Uzbek first, so I speak slowly. My **pronunciation** is not perfect either. Sometimes I **make mistakes**, but my teacher says, “Don’t **be afraid of** mistakes. Everyone makes them.”\n\nHow do I practise? I **learn new words** every day, about ten words. I watch videos of **native speakers** on YouTube and repeat after them. I also read short stories in English.\n\nI want to **speak fluently**. This year I am going to take the CEFR exam and **get a certificate**. I need B2.\n\nI know learning a language takes time. But I **improve step by step**, and every month I understand more. I am sure I can do it!",
+  "task": "Ingliz tilini nima uchun o‘rganayotganingizni, nima qiyinligini va qanday mashq qilishingizni ayting.",
+  "topic": 20,
+  "day": 20,
+  "minSeconds": 120
+ },
+ {
+  "title": "Phones and the Internet",
+  "uzTitle": "Telefon va internet",
+  "grammar": "Present Simple; can",
+  "questions": [
+   "Describe how you use your phone. You should say: when you got your first smartphone; what you use it for; how many hours you spend on it — and explain whether phones are good or bad for young people."
+  ],
+  "vocab": [
+   {
+    "en": "smartphone",
+    "uz": "smartfon"
+   },
+   {
+    "en": "use my phone for",
+    "uz": "telefonimdan ... uchun foydalanmoq"
+   },
+   {
+    "en": "send messages",
+    "uz": "xabar yubormoq"
+   },
+   {
+    "en": "app",
+    "uz": "ilova"
+   },
+   {
+    "en": "make video calls",
+    "uz": "video qo‘ng‘iroq qilmoq"
+   },
+   {
+    "en": "search for information",
+    "uz": "ma’lumot qidirmoq"
+   },
+   {
+    "en": "online lessons",
+    "uz": "onlayn darslar"
+   },
+   {
+    "en": "download",
+    "uz": "yuklab olmoq"
+   },
+   {
+    "en": "social media",
+    "uz": "ijtimoiy tarmoqlar"
+   },
+   {
+    "en": "waste time",
+    "uz": "vaqtni behuda o‘tkazmoq"
+   },
+   {
+    "en": "spend ... hours on",
+    "uz": "...ga ... soat sarflamoq"
+   },
+   {
+    "en": "it’s bad for your eyes",
+    "uz": "ko‘zga zarar"
+   },
+   {
+    "en": "turn off",
+    "uz": "o‘chirmoq"
+   },
+   {
+    "en": "the battery is low / charge",
+    "uz": "quvvati kam / quvvatlamoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I got my first smartphone when I was...",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "I use my phone for... I send messages... We make video calls...",
+    "uz": "2. Aloqa uchun"
+   },
+   {
+    "en": "I search for information... I watch online lessons...",
+    "uz": "3. O‘qish uchun"
+   },
+   {
+    "en": "It is easy to waste time... I spend about... hours on...",
+    "uz": "4. Ijtimoiy tarmoqlar va muammolar"
+   },
+   {
+    "en": "So, phones are very useful, but we need to use them wisely.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I got my first **smartphone** when I was thirteen. Now I can’t imagine my day without it.\n\nI **use my phone for** many things. First, I **send messages** to my friends and family. My favourite **app** is Telegram, because all my class groups are there. My brother studies in Tashkent, so every Sunday we **make video calls** with him.\n\nSecond, I use the internet for study. I **search for information** for my homework. I also watch **online lessons** in English and maths. Sometimes I **download** books and videos, so I can watch them without the internet.\n\nOf course, I also use **social media**. I watch short videos and look at my friends’ photos. It is fun, but it is easy to **waste time**. Sometimes I want to watch one video, and then one hour is gone!\n\nHow many hours do I **spend on** my phone? About three or four hours a day. My mother thinks it is too much. She says, “ **It’s bad for your eyes**.” I agree with her, so now I try to use it less. At ten o’clock I **turn off** my phone and put it in another room.\n\nOne small problem: my **battery is low** every evening, so I **charge** it every night.\n\nSo, phones are very useful, but we need to use them wisely.",
+  "task": "Telefoningizda qaysi ilovalar bor? Har biri nima uchun kerak? Telefon foydalimi yoki zararlimi?",
+  "topic": 21,
+  "day": 21,
+  "minSeconds": 120
+ },
+ {
+  "title": "Jobs",
+  "uzTitle": "Kasblar",
+  "grammar": "would like to; want to",
+  "questions": [
+   "Describe a job you would like to do in the future. You should say: what your family members do; what job you want; what skills you need for it — and explain why you want this job."
+  ],
+  "vocab": [
+   {
+    "en": "hard work",
+    "uz": "og‘ir mehnat"
+   },
+   {
+    "en": "work long hours",
+    "uz": "uzoq soat ishlamoq"
+   },
+   {
+    "en": "work in a hospital",
+    "uz": "kasalxonada ishlamoq"
+   },
+   {
+    "en": "be responsible for",
+    "uz": "...ga mas’ul bo‘lmoq"
+   },
+   {
+    "en": "work with people",
+    "uz": "odamlar bilan ishlamoq"
+   },
+   {
+    "en": "retire",
+    "uz": "nafaqaga chiqmoq"
+   },
+   {
+    "en": "run a business",
+    "uz": "biznes yuritmoq"
+   },
+   {
+    "en": "in the future",
+    "uz": "kelajakda"
+   },
+   {
+    "en": "want to become",
+    "uz": "... bo‘lishni xohlamoq"
+   },
+   {
+    "en": "a well-paid job",
+    "uz": "yaxshi maoshli ish"
+   },
+   {
+    "en": "earn a good salary",
+    "uz": "yaxshi maosh olmoq"
+   },
+   {
+    "en": "work from home",
+    "uz": "uydan turib ishlamoq"
+   },
+   {
+    "en": "need skills",
+    "uz": "ko‘nikmalar kerak bo‘lmoq"
+   },
+   {
+    "en": "dream job",
+    "uz": "orzudagi ish"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "In my family, everyone has a different job.",
+    "uz": "1. Kirish: oiladagi kasblar"
+   },
+   {
+    "en": "My father is a farmer... My mother works in a hospital...",
+    "uz": "2. Ota-ona, bobo, amaki"
+   },
+   {
+    "en": "In the future, I want to become... Why? First... Second...",
+    "uz": "3. Men kim bo‘lmoqchiman"
+   },
+   {
+    "en": "You need a lot of skills...",
+    "uz": "4. Qanday ko‘nikmalar kerak"
+   },
+   {
+    "en": "Some people say money is the most important thing. I don’t agree...",
+    "uz": "5. Fikr va yakun"
+   }
+  ],
+  "sample": "In my family, everyone has a different job.\n\nMy father is a farmer. He grows cotton and wheat. It is **hard work**. He gets up at five and **works long hours**, especially in summer. My mother **works in a hospital**. She is a nurse. She **is responsible for** the patients in her department. She likes **working with people** and helping them. My grandfather was a teacher for forty years. He **retired** five years ago, and now he spends time in his garden. My uncle **runs** a small **business**. He has a clothes shop at the bazaar.\n\nWhat about me? **In the future**, I **want to become** a programmer. Why? First, it is **a well-paid job**. Good programmers **earn a good salary**, even in Uzbekistan. Second, you can **work from home** or for a company in another country. Third, I love computers and I like solving problems.\n\nBut it is not easy. You **need** a lot of **skills**. You need to know maths, English and programming languages. So now I study maths hard, and I take an online programming course.\n\nI don’t want to sit in an office from nine to five every day. I want a job with interesting tasks.\n\nSome people say money is the most important thing in a job. I don’t agree. I think the most important thing is to love your work. If you love your job, it is your **dream job**.",
+  "task": "Kelajakda qaysi kasbni tanlaysiz? Bu kasbda nima qilinadi, qanday ko‘nikmalar kerak, nima uchun yoqadi?",
+  "topic": 22,
+  "day": 22,
+  "minSeconds": 120
+ },
+ {
+  "title": "Transport",
+  "uzTitle": "Transport",
+  "grammar": "It takes ... minutes; comparatives",
+  "questions": [
+   "Describe how you get to school or work. You should say: what transport you use; how long it takes; what problems there are on the way — and explain which transport you like best and why."
+  ],
+  "vocab": [
+   {
+    "en": "get to school",
+    "uz": "maktabga yetib bormoq"
+   },
+   {
+    "en": "by bus",
+    "uz": "avtobusda"
+   },
+   {
+    "en": "bus stop",
+    "uz": "avtobus bekati"
+   },
+   {
+    "en": "it takes ... minutes",
+    "uz": "... daqiqa vaqt ketadi"
+   },
+   {
+    "en": "crowded",
+    "uz": "odam gavjum, tiqilinch"
+   },
+   {
+    "en": "rush hour",
+    "uz": "tig‘iz soat (ish vaqti boshi/oxiri)"
+   },
+   {
+    "en": "miss / catch the bus",
+    "uz": "avtobusga ulgurmay qolmoq / ulgurmoq"
+   },
+   {
+    "en": "take a taxi",
+    "uz": "taksiga o‘tirmoq"
+   },
+   {
+    "en": "get off",
+    "uz": "(transportdan) tushmoq"
+   },
+   {
+    "en": "traffic jam",
+    "uz": "tirbandlik"
+   },
+   {
+    "en": "public transport",
+    "uz": "jamoat transporti"
+   },
+   {
+    "en": "ride a bike",
+    "uz": "velosiped haydamoq"
+   },
+   {
+    "en": "by train",
+    "uz": "poyezdda"
+   },
+   {
+    "en": "fly",
+    "uz": "(samolyotda) uchmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "How do I get to school? Usually I go by bus...",
+    "uz": "1. Kirish: maktabga qanday boraman"
+   },
+   {
+    "en": "In the morning the bus is very crowded, especially in the rush hour...",
+    "uz": "2. Muammolar"
+   },
+   {
+    "en": "In Urgench there are not many traffic jams... I think the metro is...",
+    "uz": "3. Shahar transporti"
+   },
+   {
+    "en": "In summer I ride a bike... Last year we travelled by train...",
+    "uz": "4. Velosiped va uzoq safarlar"
+   },
+   {
+    "en": "I think in the future people will use more electric cars.",
+    "uz": "5. Yakun / kelajak"
+   }
+  ],
+  "sample": "How do I **get to school**? Usually I go **by bus**. The **bus stop** is five minutes from my house. **It takes** about twenty **minutes**.\n\nIn the morning the bus is very **crowded**, especially in the **rush hour**, from half past seven to nine. Sometimes I can’t sit down and I stand all the way. If I **miss the bus**, I **take a taxi**. A taxi is faster than a bus, but it is more expensive. So I try to **catch** the first bus at half past seven. I **get off** the bus near the bazaar and walk to school for five minutes.\n\nIn Urgench there are not many **traffic jams**, but in Tashkent there are a lot. When I was in Tashkent last year, I used the metro. I think the metro is the best **public transport**: it is fast, cheap and beautiful.\n\nIn summer I often **ride a bike**. It is good for my health, and it doesn’t cost any money.\n\nFor long trips, my family likes trains. Last year we travelled to Samarkand **by train**. It was comfortable, and we looked at the desert from the window. I have never been on a plane, but I want to **fly** to another country one day.\n\nI think in the future people will use more electric cars and bikes. It is better for the air.",
+  "task": "Uyingizdan maktabgacha (ishgacha) qanday borishingizni, qancha vaqt ketishini va qanday muammolar borligini ayting.",
+  "topic": 23,
+  "day": 23,
+  "minSeconds": 120
+ },
+ {
+  "title": "Travel and Holidays",
+  "uzTitle": "Sayohat va ta'til",
+  "grammar": "Past Simple",
+  "questions": [
+   "Describe a holiday you enjoyed. You should say: where you went and who you went with; how you travelled there; what you did there — and explain where you want to travel next."
+  ],
+  "vocab": [
+   {
+    "en": "go on holiday",
+    "uz": "ta’tilga (dam olishga) chiqmoq"
+   },
+   {
+    "en": "the mountains / the seaside",
+    "uz": "tog‘lar / dengiz bo‘yi"
+   },
+   {
+    "en": "pack my suitcase",
+    "uz": "chamadonimni yig‘moq"
+   },
+   {
+    "en": "it was worth it",
+    "uz": "bunga arzidi"
+   },
+   {
+    "en": "stay in a hotel",
+    "uz": "mehmonxonada turmoq"
+   },
+   {
+    "en": "the view was amazing",
+    "uz": "manzara ajoyib edi"
+   },
+   {
+    "en": "go hiking",
+    "uz": "piyoda (tog‘) sayriga chiqmoq"
+   },
+   {
+    "en": "fresh air",
+    "uz": "toza havo"
+   },
+   {
+    "en": "try local food",
+    "uz": "mahalliy taomlarni tatib ko‘rmoq"
+   },
+   {
+    "en": "buy souvenirs",
+    "uz": "esdalik sovg‘alar olmoq"
+   },
+   {
+    "en": "go on a trip",
+    "uz": "safarga chiqmoq"
+   },
+   {
+    "en": "go abroad",
+    "uz": "chet elga bormoq"
+   },
+   {
+    "en": "dream of visiting",
+    "uz": "...ga borishni orzu qilmoq"
+   },
+   {
+    "en": "relax on the beach",
+    "uz": "plyajda dam olmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I love travelling. I think it is the best way to...",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "Last summer my family went on holiday to...",
+    "uz": "2. Qayerga bordik, qanday (Past Simple)"
+   },
+   {
+    "en": "We went hiking every day... The view was amazing...",
+    "uz": "3. U yerda nima qildik"
+   },
+   {
+    "en": "We tried local food... I bought souvenirs...",
+    "uz": "4. Taom va sovg‘alar"
+   },
+   {
+    "en": "Next summer I want to... My big dream is to go abroad...",
+    "uz": "5. Kelajak rejalari va orzu"
+   }
+  ],
+  "sample": "I love travelling. I think it is the best way to learn about the world.\n\nLast summer my family **went on holiday** to Chimgan. Chimgan is in **the mountains** near Tashkent. Before the trip, I **packed my suitcase** myself. I took warm clothes, because it is cool in the mountains in the evening.\n\nWe went by car. The road was long, about fifteen hours from Urgench, but **it was worth it**. We **stayed in a hotel** near Charvak Lake. Every morning we had breakfast on the balcony. **The view was amazing**: blue water and green mountains.\n\nWhat did we do there? We **went hiking** every day. The **fresh air** was wonderful after hot Khorezm. One day we took a cable car to the top of the mountain. My little brother was afraid, but I wasn’t. We also swam in the lake.\n\nWe **tried local food** too. We ate fresh fish and shashlik in a small cafe. Before we left, I **bought souvenirs** for my friends: small bags and magnets.\n\nNext summer I want to **go on a trip** to Samarkand and Bukhara. I want to see the old buildings there.\n\nMy big dream is to **go abroad**. I **dream of visiting** Turkey, because I want to see **the seaside** and **relax on the beach**. I am saving money for it now.",
+  "task": "Eng esda qolgan safaringiz haqida o‘tgan zamonda gapiring: qayerga, kim bilan, qanday bordingiz, nima ko‘rdingiz.",
+  "topic": 24,
+  "day": 24,
+  "minSeconds": 120
+ },
+ {
+  "title": "Animals and Pets",
+  "uzTitle": "Hayvonlar va uy hayvonlari",
+  "grammar": "have got; Present Simple",
+  "questions": [
+   "Describe a pet or an animal you know well. You should say: what animal it is and what it looks like; how you take care of it; what other animals your family keeps — and explain why people should protect animals."
+  ],
+  "vocab": [
+   {
+    "en": "have a pet",
+    "uz": "uy hayvoni boqmoq"
+   },
+   {
+    "en": "clever",
+    "uz": "aqlli"
+   },
+   {
+    "en": "feed",
+    "uz": "ovqat bermoq, boqmoq"
+   },
+   {
+    "en": "take care of",
+    "uz": "parvarish qilmoq"
+   },
+   {
+    "en": "vet",
+    "uz": "veterinar"
+   },
+   {
+    "en": "keep animals",
+    "uz": "hayvon (chorva) boqmoq"
+   },
+   {
+    "en": "farm animals",
+    "uz": "chorva mollari"
+   },
+   {
+    "en": "give milk / eggs",
+    "uz": "sut / tuxum bermoq"
+   },
+   {
+    "en": "loyal",
+    "uz": "sodiq"
+   },
+   {
+    "en": "take ... for a walk",
+    "uz": "...ni sayrga olib chiqmoq"
+   },
+   {
+    "en": "be scared of",
+    "uz": "...dan qo‘rqmoq"
+   },
+   {
+    "en": "wild animals",
+    "uz": "yovvoyi hayvonlar"
+   },
+   {
+    "en": "the zoo",
+    "uz": "hayvonot bog‘i"
+   },
+   {
+    "en": "in danger",
+    "uz": "xavf ostida (yo‘qolib ketish)"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I love animals, and we have a pet...",
+    "uz": "1. Kirish: uy hayvonim"
+   },
+   {
+    "en": "I feed her twice a day... I take care of her...",
+    "uz": "2. Unga qanday qarayman"
+   },
+   {
+    "en": "My grandparents keep animals... Cows give milk...",
+    "uz": "3. Qishloqdagi hayvonlar"
+   },
+   {
+    "en": "I am scared of... Last year we went to the zoo...",
+    "uz": "4. Qo‘rqadigan va yovvoyi hayvonlar"
+   },
+   {
+    "en": "Some animals are in danger today... People must protect them.",
+    "uz": "5. Fikr va yakun"
+   }
+  ],
+  "sample": "I love animals, and in my family we **have a pet**. It is a cat called Momiq. In Uzbek, momiq means soft, and she is really soft and white.\n\nMomiq is three years old. She is very **clever**. When I come home from school, she runs to the door. I **feed** her twice a day, in the morning and in the evening. She eats fish and special cat food. I **take care of** her: I clean her place and play with her. Once she was ill, and we took her to the **vet**. Now she is healthy.\n\nMy grandparents live in a village, and they **keep animals**. They have two cows, ten sheep and a lot of chickens. These are **farm animals**. Cows **give milk**, and chickens **give eggs**. In summer I help my grandfather. Every morning I give the animals water and grass.\n\nMy grandfather also has a big dog. It is very **loyal** and it protects the house. In the evening my cousin and I **take** it **for a walk**. To be honest, I **am scared of** big dogs, but this one is kind.\n\nI also like **wild animals**. Last year we went to **the zoo** in Tashkent. I saw lions, bears and monkeys. The monkeys were very funny.\n\nSome animals are **in danger** today, for example the snow leopard in Uzbekistan. I think people must protect animals and nature.",
+  "task": "Bir hayvonni tasvirlang: qanday ko‘rinadi, nima yeydi, qayerda yashaydi, unga qanday qarash kerak.",
+  "topic": 25,
+  "day": 25,
+  "minSeconds": 120
+ },
+ {
+  "title": "City and Village",
+  "uzTitle": "Shahar va qishloq",
+  "grammar": "comparatives: bigger, quieter",
+  "questions": [
+   "Describe the differences between city life and village life. You should say: where you and your relatives live; what is good and bad about the city; what is good and bad about the village — and explain where you prefer to live and why."
+  ],
+  "vocab": [
+   {
+    "en": "city life / village life",
+    "uz": "shahar hayoti / qishloq hayoti"
+   },
+   {
+    "en": "advantages / disadvantages",
+    "uz": "afzalliklar / kamchiliklar"
+   },
+   {
+    "en": "on the one hand",
+    "uz": "bir tomondan"
+   },
+   {
+    "en": "convenient",
+    "uz": "qulay"
+   },
+   {
+    "en": "everything is close",
+    "uz": "hamma narsa yaqin"
+   },
+   {
+    "en": "opportunities",
+    "uz": "imkoniyatlar"
+   },
+   {
+    "en": "entertainment",
+    "uz": "ko‘ngilochar joylar"
+   },
+   {
+    "en": "on the other hand",
+    "uz": "boshqa tomondan"
+   },
+   {
+    "en": "noisy / busy",
+    "uz": "shovqinli / serqatnov"
+   },
+   {
+    "en": "tall buildings",
+    "uz": "baland binolar"
+   },
+   {
+    "en": "quieter / slower",
+    "uz": "tinchroq / sekinroq"
+   },
+   {
+    "en": "grow vegetables",
+    "uz": "sabzavot yetishtirmoq"
+   },
+   {
+    "en": "cleaner than",
+    "uz": "...dan tozaroq"
+   },
+   {
+    "en": "neighbours know each other",
+    "uz": "qo‘shnilar bir-birini taniydi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I know both city life and village life. Both have advantages and disadvantages.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "On the one hand, the city is very convenient...",
+    "uz": "2. Shahar: afzalliklar"
+   },
+   {
+    "en": "On the other hand, the city is noisy and busy...",
+    "uz": "3. Shahar: kamchiliklar"
+   },
+   {
+    "en": "Life in the village is quieter... But there are some problems too...",
+    "uz": "4. Qishloq: afzallik va kamchilik"
+   },
+   {
+    "en": "Which do I prefer? Now I prefer..., but when I am old...",
+    "uz": "5. Men nimani tanlayman"
+   }
+  ],
+  "sample": "I live in a city, Urgench, but my grandparents live in a village. So I know both **city life** and **village life**. Both have **advantages** and **disadvantages**.\n\nLet’s start with the city. **On the one hand**, the city is very **convenient**. There are many shops, hospitals, schools and universities. **Everything is close**: you can walk or take a bus anywhere. There are more **opportunities** in the city. Young people can find good jobs and study at university. There is also more **entertainment**: cinemas, cafes, parks and shopping centres.\n\n**On the other hand**, the city is **noisy** and **busy**. There are a lot of cars, and the air is not very clean. Many people live in **tall buildings**, and they don’t know their neighbours.\n\nNow the village. Life in the village is **quieter** and **slower**. People get up early and work in the fields. They **grow vegetables** and fruit in their gardens, so the food is very fresh. The air is **cleaner than** in the city. And **neighbours know each other**. They help each other all the time.\n\nBut there are some problems too. There are not many jobs in the village, and it is far from good hospitals and universities.\n\nWhich do I prefer? Now I prefer the city, because I want to study and find a good job. But when I am old, I want to live in a village, in a big house with a garden. That is my plan!",
+  "task": "Shahar va qishloqni solishtiring (-er than, more ... than) va qaysi birini tanlashingizni sababi bilan ayting.",
+  "topic": 26,
+  "day": 26,
+  "minSeconds": 120
+ },
+ {
+  "title": "Celebrations",
+  "uzTitle": "Bayramlar",
+  "grammar": "Present Simple for traditions",
+  "questions": [
+   "Describe your favourite celebration. You should say: what it is and when it is; how people celebrate it; what food people cook — and explain what other celebrations you enjoy."
+  ],
+  "vocab": [
+   {
+    "en": "national holiday",
+    "uz": "milliy bayram"
+   },
+   {
+    "en": "celebrate",
+    "uz": "nishonlamoq"
+   },
+   {
+    "en": "cook sumalak",
+    "uz": "sumalak pishirmoq"
+   },
+   {
+    "en": "stay up all night",
+    "uz": "tun bo‘yi uxlamaslik"
+   },
+   {
+    "en": "make a wish",
+    "uz": "niyat qilmoq"
+   },
+   {
+    "en": "wear new clothes",
+    "uz": "yangi kiyim kiymoq"
+   },
+   {
+    "en": "invite guests",
+    "uz": "mehmon chaqirmoq"
+   },
+   {
+    "en": "birthday party",
+    "uz": "tug‘ilgan kun bazmi"
+   },
+   {
+    "en": "decorate",
+    "uz": "bezatmoq"
+   },
+   {
+    "en": "give presents",
+    "uz": "sovg‘a bermoq"
+   },
+   {
+    "en": "blow out the candles",
+    "uz": "shamlarni puflab o‘chirmoq"
+   },
+   {
+    "en": "New Year’s Eve",
+    "uz": "Yangi yil kechasi"
+   },
+   {
+    "en": "fireworks",
+    "uz": "mushakbozlik"
+   },
+   {
+    "en": "weddings",
+    "uz": "to‘ylar"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "In Uzbekistan we have many holidays, but my favourite is...",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "Navruz is our national holiday. We celebrate it on...",
+    "uz": "2. Navro‘z"
+   },
+   {
+    "en": "On my last birthday, my parents organised...",
+    "uz": "3. Tug‘ilgan kun (Past Simple)"
+   },
+   {
+    "en": "On New Year’s Eve, we... Uzbek weddings are very big...",
+    "uz": "4. Yangi yil va to‘ylar"
+   },
+   {
+    "en": "I think holidays are important, because they bring people together.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "In Uzbekistan we have many holidays, but my favourite is Navruz.\n\nNavruz is our **national holiday**. We **celebrate** it on the twenty-first of March. It is the start of spring and the new year. A few days before, people clean their houses and streets. Then women **cook sumalak** in a big kazan. It is a sweet dish from wheat. They **stay up all night** and sing songs. My grandmother says, “If you **make a wish** when you stir the sumalak, it comes true.”\n\nOn the day of Navruz, people **wear new clothes**. We **invite guests**, and we take food to our neighbours. In the parks there are concerts and games.\n\nI also love birthdays. On my last birthday, my parents organised a small **birthday party** at home. They **decorated** the room with balloons. My friends came and **gave** me **presents**. My best friend gave me a book. Then I **blew out the candles** on my cake, and everyone said, “Happy birthday!”\n\nNew Year is another big holiday. On **New Year’s Eve**, we have a big dinner with the family. At midnight we watch the **fireworks** from our window.\n\nAnd of course, Uzbek **weddings** are very big. Sometimes there are five hundred guests! There is a lot of food, music and dancing.\n\nI think holidays are important, because they bring people together.",
+  "task": "Bir bayramni tasvirlang: qachon nishonlanadi, nima qilinadi, nima pishiriladi, siz uni nima uchun yoqtirasiz.",
+  "topic": 27,
+  "day": 27,
+  "minSeconds": 120
+ },
+ {
+  "title": "Directions in the City",
+  "uzTitle": "Shaharda yo'l topish",
+  "grammar": "imperatives: go straight, turn left",
+  "questions": [
+   "Describe the way from your school to your home. You should say: where you start; which streets and places you pass; where exactly your home is — and explain what someone should do if they get lost."
+  ],
+  "vocab": [
+   {
+    "en": "turn left / right",
+    "uz": "chapga / o‘ngga burilmoq"
+   },
+   {
+    "en": "go straight on",
+    "uz": "to‘g‘riga yurmoq"
+   },
+   {
+    "en": "on your right / left",
+    "uz": "o‘ng / chap tomoningizda"
+   },
+   {
+    "en": "to the traffic lights",
+    "uz": "svetoforgacha"
+   },
+   {
+    "en": "cross the road",
+    "uz": "yo‘lni kesib o‘tmoq"
+   },
+   {
+    "en": "take the second street on the left",
+    "uz": "chapdagi ikkinchi ko‘chaga burilmoq"
+   },
+   {
+    "en": "at the corner",
+    "uz": "muyulishda, burchakda"
+   },
+   {
+    "en": "next to",
+    "uz": "yonida"
+   },
+   {
+    "en": "between",
+    "uz": "orasida"
+   },
+   {
+    "en": "opposite",
+    "uz": "qarshisida"
+   },
+   {
+    "en": "it’s a ten-minute walk",
+    "uz": "piyoda o‘n daqiqalik yo‘l"
+   },
+   {
+    "en": "you can’t miss it",
+    "uz": "adashmaysiz, darrov topasiz"
+   },
+   {
+    "en": "get lost",
+    "uz": "adashib qolmoq"
+   },
+   {
+    "en": "Excuse me, how can I get to ...?",
+    "uz": "Kechirasiz, ...ga qanday borsam bo‘ladi?"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Imagine a friend wants to come to my house from school...",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "First, turn left. Go straight on... You will see... on your right.",
+    "uz": "2. Yo‘lning birinchi qismi"
+   },
+   {
+    "en": "Then you come to the traffic lights... Take the second street on the left...",
+    "uz": "3. Svetofor va burilishlar"
+   },
+   {
+    "en": "My house is between... and opposite... It’s a ten-minute walk.",
+    "uz": "4. Uy qayerda"
+   },
+   {
+    "en": "If you get lost, ask: “Excuse me, how can I get to...?”",
+    "uz": "5. Adashsangiz va yakun"
+   }
+  ],
+  "sample": "Imagine a friend wants to come to my house from school. This is how I explain the way.\n\nFirst, when you leave the school, **turn left**. **Go straight on** along Al-Khorezmi Street for about two hundred metres. You will see a big supermarket **on your right**. There is a bus stop **next to** the supermarket. Walk past it.\n\nThen you come **to the traffic lights**. Here you need to **cross the road**. Be careful, there are a lot of cars. After that, **take the second street on the left**. It is a quiet street with many trees.\n\nWalk along this street. **At the corner** there is a small bakery. The bread there is very good, so you can buy some for my mother! **Turn right** at the bakery. My house is the third house on the left. It is a white house with a green gate. It is **between** a pharmacy and a small shop, and it is **opposite** the park.\n\nIt is not far. **It’s a ten-minute walk** from the school. **You can’t miss it**.\n\nIf you **get lost**, just call me. Or ask someone in the street: “ **Excuse me, how can I get to** the park?” People here are friendly, and they always help.\n\nWhat places are near my home? There is a park, a bakery, a pharmacy and a mosque. The nearest bank is about one kilometre away, in the city centre. It is very easy to find everything here.",
+  "task": "Uyingizdan eng yaqin do‘kon yoki maktabgacha bo‘lgan yo‘lni tushuntiring (turn left, go straight on, opposite...).",
+  "topic": 28,
+  "day": 28,
+  "minSeconds": 120
+ },
+ {
+  "title": "When I Was a Child",
+  "uzTitle": "Bolaligim",
+  "grammar": "used to; Past Simple",
+  "questions": [
+   "Describe your childhood. You should say: where you grew up; what kind of child you were; what games you played and what your favourite toy was — and explain why you remember your childhood happily."
+  ],
+  "vocab": [
+   {
+    "en": "grow up",
+    "uz": "o‘smoq, ulg‘aymoq"
+   },
+   {
+    "en": "when I was a child",
+    "uz": "bolaligimda"
+   },
+   {
+    "en": "go to kindergarten",
+    "uz": "bog‘chaga bormoq"
+   },
+   {
+    "en": "naughty",
+    "uz": "sho‘x"
+   },
+   {
+    "en": "used to",
+    "uz": "...rdim (o‘tmishdagi odat)"
+   },
+   {
+    "en": "climb trees",
+    "uz": "daraxtga chiqmoq"
+   },
+   {
+    "en": "get into trouble",
+    "uz": "baloga qolmoq, dakki eshitmoq"
+   },
+   {
+    "en": "play outside",
+    "uz": "tashqarida o‘ynamoq"
+   },
+   {
+    "en": "hide and seek",
+    "uz": "berkinmachoq"
+   },
+   {
+    "en": "my favourite toy",
+    "uz": "eng yoqtirgan o‘yinchog‘im"
+   },
+   {
+    "en": "be scared of the dark",
+    "uz": "qorong‘ilikdan qo‘rqmoq"
+   },
+   {
+    "en": "I remember",
+    "uz": "eslayman"
+   },
+   {
+    "en": "miss",
+    "uz": "sog‘inmoq"
+   },
+   {
+    "en": "the happiest time",
+    "uz": "eng baxtli vaqt"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I grew up in... When I was a child, we lived...",
+    "uz": "1. Kirish: qayerda o‘sganman"
+   },
+   {
+    "en": "I went to kindergarten when I was... I was a very naughty child...",
+    "uz": "2. Bog‘cha va xarakterim"
+   },
+   {
+    "en": "We played outside all day... My favourite toy was...",
+    "uz": "3. O‘yinlar va o‘yinchoqlar"
+   },
+   {
+    "en": "When I was six... I was scared of the dark...",
+    "uz": "4. Esda qolgan voqealar"
+   },
+   {
+    "en": "I remember our summers best... I miss those days.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I **grew up** in a small village near Khiva. **When I was a child**, we lived in a big house with my grandparents.\n\nI **went to kindergarten** when I was four. At first I cried every morning, because I didn’t want to leave my mother. But then I made friends, and I liked it.\n\nI was a very **naughty** child. I **used to climb trees** in our garden and eat apples. Once I fell down and broke my arm! I often **got into trouble** with my grandmother, because I came home late and my clothes were dirty.\n\nThere were no smartphones then, so we **played outside** all day. We played football and **hide and seek** with the children from our street. In the evening, my grandfather told us stories.\n\n**My favourite toy** was a small red car. My father bought it in Tashkent. I took it everywhere with me, even to bed!\n\nWhen I was six, my father taught me to ride a bike. I fell many times, but I learnt in one week. I was also **scared of the dark**. I slept with the light on until I was eight.\n\n**I remember** our summers best. We swam in the canal and ate cold watermelon. Now I live in the city, and I **miss** those days. I think my childhood was **the happiest time** of my life.",
+  "task": "Bolaligingizdagi bir esda qolgan kun haqida o‘tgan zamonda gapiring (used to va Past Simple bilan).",
+  "topic": 29,
+  "day": 29,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Future Plans",
+  "uzTitle": "Kelajak rejalarim",
+  "grammar": "be going to; will",
+  "questions": [
+   "Describe your plans for the future. You should say: what you are going to do soon; what you want to study; what you hope to do in five years — and explain what your biggest dream is."
+  ],
+  "vocab": [
+   {
+    "en": "be going to",
+    "uz": "...moqchiman (aniq reja)"
+   },
+   {
+    "en": "prepare for exams",
+    "uz": "imtihonlarga tayyorlanmoq"
+   },
+   {
+    "en": "finish school",
+    "uz": "maktabni bitirmoq"
+   },
+   {
+    "en": "enter university",
+    "uz": "universitetga kirmoq"
+   },
+   {
+    "en": "study medicine",
+    "uz": "tibbiyotni o‘qimoq"
+   },
+   {
+    "en": "get a grant",
+    "uz": "grant yutmoq"
+   },
+   {
+    "en": "I hope to",
+    "uz": "...ga umid qilaman"
+   },
+   {
+    "en": "graduate",
+    "uz": "o‘qishni tamomlamoq"
+   },
+   {
+    "en": "find a job",
+    "uz": "ish topmoq"
+   },
+   {
+    "en": "in five years",
+    "uz": "besh yildan keyin"
+   },
+   {
+    "en": "earn my own money",
+    "uz": "o‘z pulimni topmoq"
+   },
+   {
+    "en": "support my parents",
+    "uz": "ota-onamni qo‘llab-quvvatlamoq"
+   },
+   {
+    "en": "work hard",
+    "uz": "astoydil mehnat qilmoq"
+   },
+   {
+    "en": "achieve my goals",
+    "uz": "maqsadlarimga erishmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Today I want to talk about my plans: short plans and big plans.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "Tomorrow I am going to... Next year I am going to...",
+    "uz": "2. Yaqin rejalar (be going to)"
+   },
+   {
+    "en": "I want to enter university... It is difficult to get a grant, so...",
+    "uz": "3. O‘qish rejasi"
+   },
+   {
+    "en": "I hope to graduate... In five years, I will...",
+    "uz": "4. Besh yildan keyin"
+   },
+   {
+    "en": "My biggest dream is... I will work hard and achieve my goals.",
+    "uz": "5. Orzu va yakun"
+   }
+  ],
+  "sample": "Today I want to talk about my plans for the future. I have short plans and big plans.\n\nFirst, my short plans. Tomorrow **I am going to** meet my English teacher after school, because we are **preparing for exams**. Next week I am going to take a practice test.\n\nNext year I am going to **finish school**. It is a very important year for me. I want to **enter university** in Tashkent. I want to **study medicine**, because I want to be a doctor like my aunt. It is very difficult to **get a grant**, so now I study biology and chemistry every day for three or four hours.\n\n**I hope to graduate** in six or seven years. After that, I want to **find a job** in a good hospital. I want to help people, especially children. **In five years**, I will still be a student, but I hope I will **earn my own money** too. Maybe I will work part-time.\n\nI would also like to travel. I want to visit Germany, because there are very good hospitals there.\n\nMy biggest dream is to open my own clinic in Urgench. Then I can **support my parents**. They do a lot for me, and I want to help them too.\n\nI know it is not easy. But I will **work hard**, and I am sure I will **achieve my goals**. Thank you for listening!",
+  "task": "Bir yillik va besh yillik rejangizni ayting: I am going to..., I want to..., I hope to..., I will...",
+  "topic": 30,
+  "day": 30,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Day Out",
+  "uzTitle": "Tashqarida o'tgan kun",
+  "grammar": "Past Simple: went, saw, took",
+  "questions": [
+   "Describe a day out you enjoyed. You should say: where you went; who you went with; what you did there — and explain why you enjoyed this day."
+  ],
+  "vocab": [
+   {
+    "en": "a day out",
+    "uz": "sayohat kuni, tashqarida o'tkazilgan kun"
+   },
+   {
+    "en": "go on a trip",
+    "uz": "sayohatga chiqmoq"
+   },
+   {
+    "en": "set off",
+    "uz": "yo'lga chiqmoq"
+   },
+   {
+    "en": "it took us",
+    "uz": "bizga ... vaqt ketdi"
+   },
+   {
+    "en": "the weather was perfect",
+    "uz": "ob-havo ajoyib edi"
+   },
+   {
+    "en": "have a picnic",
+    "uz": "sayilda ovqatlanmoq"
+   },
+   {
+    "en": "take photos",
+    "uz": "rasmga olmoq"
+   },
+   {
+    "en": "go for a walk",
+    "uz": "sayr qilmoq"
+   },
+   {
+    "en": "the view was amazing",
+    "uz": "manzara ajoyib edi"
+   },
+   {
+    "en": "get tired",
+    "uz": "charchab qolmoq"
+   },
+   {
+    "en": "on the way back",
+    "uz": "qaytishda"
+   },
+   {
+    "en": "have a great time",
+    "uz": "ajoyib vaqt o'tkazmoq"
+   },
+   {
+    "en": "it was worth it",
+    "uz": "bunga arzirdi"
+   },
+   {
+    "en": "I'll never forget",
+    "uz": "hech qachon unutmayman"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a day out I really enjoyed.",
+    "uz": "1. Kirish: qayerga, qachon"
+   },
+   {
+    "en": "I went with... We set off at...",
+    "uz": "2. Kim bilan, qanday bordingiz"
+   },
+   {
+    "en": "First we... Then we...",
+    "uz": "3. U yerda nima qildingiz"
+   },
+   {
+    "en": "On the way back... I got tired, but...",
+    "uz": "4. Qaytish va his-tuyg'u"
+   },
+   {
+    "en": "It was worth it. I'll never forget...",
+    "uz": "5. Yakun: nega yoqdi"
+   }
+  ],
+  "sample": "I'd like to talk about **a day out** I really enjoyed. Last spring my class decided to **go on a trip** to the mountains near Zomin.\n\nWe **set off** very early, at six o'clock in the morning. We went by bus, and **it took us** about four hours to get there. Our teacher and two parents came with us. On the bus we sang songs and played games.\n\nWhen we arrived, **the weather was perfect**: sunny, but not too hot. First we **went for a walk** along a small river. **The view was amazing**, with green hills and white flowers everywhere. I **took** a lot of **photos** with my phone. At lunchtime we **had a picnic** under a big tree. We ate bread, chicken, fruit and cakes that our mothers made.\n\nIn the afternoon we climbed a hill. It was difficult and I **got tired**, but at the top the air was fresh and cool. **On the way back** everybody was quiet, because we were all sleepy.\n\nWe **had a great time** together. The trip was long, but **it was worth it**. **I'll never forget** that day, because I saw how beautiful my country is.",
+  "task": "Yaqinda yoki ilgari o'zingiz yoqtirgan bir kunlik sayohat haqida gapiring: qayerga, kim bilan, nima qildingiz.",
+  "topic": 31,
+  "day": 31,
+  "minSeconds": 120
+ },
+ {
+  "title": "My Neighbourhood",
+  "uzTitle": "Mahallam",
+  "grammar": "There is / There are; comparatives",
+  "questions": [
+   "Describe the neighbourhood where you live. You should say: where it is; what places there are; what the people are like — and explain what you like and don't like about it."
+  ],
+  "vocab": [
+   {
+    "en": "neighbourhood",
+    "uz": "mahalla, atrof"
+   },
+   {
+    "en": "on the edge of",
+    "uz": "...ning chetida"
+   },
+   {
+    "en": "within walking distance",
+    "uz": "piyoda boradigan masofada"
+   },
+   {
+    "en": "corner shop",
+    "uz": "burchakdagi do'kon"
+   },
+   {
+    "en": "playground",
+    "uz": "bolalar maydonchasi"
+   },
+   {
+    "en": "it is quite quiet",
+    "uz": "ancha tinch"
+   },
+   {
+    "en": "traffic",
+    "uz": "tirbandlik, transport oqimi"
+   },
+   {
+    "en": "neighbours",
+    "uz": "qo'shnilar"
+   },
+   {
+    "en": "say hello",
+    "uz": "salomlashmoq"
+   },
+   {
+    "en": "help each other",
+    "uz": "bir-biriga yordam bermoq"
+   },
+   {
+    "en": "the only problem is",
+    "uz": "yagona muammo shuki"
+   },
+   {
+    "en": "there isn't enough",
+    "uz": "yetarli ... yo'q"
+   },
+   {
+    "en": "I wish there was",
+    "uz": "qani endi ... bo'lsa"
+   },
+   {
+    "en": "a nice place to live",
+    "uz": "yashash uchun yaxshi joy"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let me describe my neighbourhood. It is on the edge of...",
+    "uz": "1. Kirish: qayerda"
+   },
+   {
+    "en": "There is a... Everything is within walking distance.",
+    "uz": "2. Joylar"
+   },
+   {
+    "en": "My neighbours are... We say hello...",
+    "uz": "3. Odamlar"
+   },
+   {
+    "en": "The only problem is... I wish there was...",
+    "uz": "4. Kamchilik"
+   },
+   {
+    "en": "All in all, it is a nice place to live.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "Let me describe my **neighbourhood**. I live in a quiet area **on the edge of** Urgench, not far from the river.\n\nThere are many useful places near my house. Everything is **within walking distance**. There is a small **corner shop** where we buy bread and milk every morning. There is also a pharmacy, a school and a mosque. In the middle of our street there is a **playground**, so children play outside every evening.\n\nIn the daytime **it is quite quiet**, because most people are at work. But in the morning there is a lot of **traffic** on the main road, and it is noisy.\n\nThe people here are very friendly. I know almost all my **neighbours**. When we meet in the street, we always **say hello** and ask about the family. We **help each other** a lot. For example, when my neighbour was ill, my mother cooked soup for her.\n\n**The only problem is** that **there isn't enough** space for sport. There is no football field or gym. **I wish there was** a sports centre near my house, because now I have to go to the city centre.\n\nAll in all, my neighbourhood is **a nice place to live**, and I don't want to move.",
+  "task": "Mahallangizni tasvirlang: qanday joylar bor, odamlar qanday, nimasi yoqadi va nimasi yoqmaydi.",
+  "topic": 32,
+  "day": 32,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Person I Admire",
+  "uzTitle": "Havas qiladigan insonim",
+  "grammar": "Present Perfect: I have known; Past Simple",
+  "questions": [
+   "Describe a person you admire. You should say: who this person is; how you know him or her; what he or she is like — and explain why you admire this person."
+  ],
+  "vocab": [
+   {
+    "en": "admire",
+    "uz": "qadrlamoq, havas qilmoq"
+   },
+   {
+    "en": "I have known him for",
+    "uz": "uni ... dan beri taniyman"
+   },
+   {
+    "en": "look up to",
+    "uz": "o'rnak deb bilmoq"
+   },
+   {
+    "en": "generous",
+    "uz": "saxiy"
+   },
+   {
+    "en": "patient",
+    "uz": "sabrli"
+   },
+   {
+    "en": "never gives up",
+    "uz": "hech qachon taslim bo'lmaydi"
+   },
+   {
+    "en": "work hard",
+    "uz": "qattiq ishlamoq"
+   },
+   {
+    "en": "take care of",
+    "uz": "g'amxo'rlik qilmoq"
+   },
+   {
+    "en": "give advice",
+    "uz": "maslahat bermoq"
+   },
+   {
+    "en": "set a good example",
+    "uz": "yaxshi o'rnak bo'lmoq"
+   },
+   {
+    "en": "respect",
+    "uz": "hurmat qilmoq"
+   },
+   {
+    "en": "be like him",
+    "uz": "unga o'xshash bo'lmoq"
+   },
+   {
+    "en": "I am grateful",
+    "uz": "men minnatdorman"
+   },
+   {
+    "en": "role model",
+    "uz": "o'rnak oladigan inson"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a person I really admire.",
+    "uz": "1. Kirish: kim"
+   },
+   {
+    "en": "He is my... I have known him for...",
+    "uz": "2. Qanday taniysiz"
+   },
+   {
+    "en": "He is generous and patient. He never gives up.",
+    "uz": "3. Xarakteri"
+   },
+   {
+    "en": "For example, last year he...",
+    "uz": "4. Misol"
+   },
+   {
+    "en": "He sets a good example. He is my role model.",
+    "uz": "5. Yakun: nega"
+   }
+  ],
+  "sample": "I'd like to talk about a person I really **admire**. It is my grandfather, Rustam. He is seventy years old and he lives in a village near Khiva.\n\nOf course, **I have known him for** all my life. When I was small, I spent every summer at his house. I have always **looked up to** him.\n\nMy grandfather is very **generous**. He always shares what he has with other people. He is also very **patient**. He taught me to ride a bike, and I fell down many times, but he never got angry.\n\nWhen he was young, his life was hard. He didn't have much money, but he **never gives up**. He **worked hard** as a farmer and built a big house for his family. Now he **takes care of** a beautiful garden with apple and apricot trees.\n\nWhen I have a problem, I call him, and he always **gives** me good **advice**. He **sets a good example** for all his grandchildren. Everybody in our village **respects** him.\n\nI want to **be like him** when I grow up: kind, strong and honest. **I am grateful** for everything he did for me. He is my real **role model**.",
+  "task": "Siz havas qiladigan bir inson haqida gapiring: kim u, qanday odam, nega uni qadrlaysiz.",
+  "topic": 33,
+  "day": 33,
+  "minSeconds": 120
+ },
+ {
+  "title": "Cooking at Home",
+  "uzTitle": "Uyda ovqat pishirish",
+  "grammar": "Imperatives and sequence words: first, then, after that",
+  "questions": [
+   "Describe a dish you can cook. You should say: what the dish is; what you need to make it; how you make it — and explain who you usually cook it for."
+  ],
+  "vocab": [
+   {
+    "en": "I can cook",
+    "uz": "men pishira olaman"
+   },
+   {
+    "en": "ingredients",
+    "uz": "masalliqlar"
+   },
+   {
+    "en": "a recipe",
+    "uz": "retsept"
+   },
+   {
+    "en": "chop",
+    "uz": "mayda to'g'ramoq"
+   },
+   {
+    "en": "fry",
+    "uz": "qovurmoq"
+   },
+   {
+    "en": "boil",
+    "uz": "qaynatmoq"
+   },
+   {
+    "en": "stir",
+    "uz": "aralashtirmoq"
+   },
+   {
+    "en": "add salt and pepper",
+    "uz": "tuz va murch qo'shmoq"
+   },
+   {
+    "en": "for about ten minutes",
+    "uz": "taxminan o'n daqiqa"
+   },
+   {
+    "en": "it smells delicious",
+    "uz": "mazali hid keladi"
+   },
+   {
+    "en": "it's ready",
+    "uz": "tayyor bo'ldi"
+   },
+   {
+    "en": "serve it with",
+    "uz": "...bilan tortmoq"
+   },
+   {
+    "en": "my family loves it",
+    "uz": "oilam uni juda yaxshi ko'radi"
+   },
+   {
+    "en": "practice makes perfect",
+    "uz": "mashq mukammallikka olib boradi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to tell you about a dish I can cook.",
+    "uz": "1. Kirish: qaysi taom"
+   },
+   {
+    "en": "You need these ingredients:...",
+    "uz": "2. Masalliqlar"
+   },
+   {
+    "en": "First, chop... Then fry... After that, add...",
+    "uz": "3. Qanday pishiriladi"
+   },
+   {
+    "en": "I usually cook it for... My family loves it.",
+    "uz": "4. Kimga pishirasiz"
+   },
+   {
+    "en": "Practice makes perfect!",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to tell you about a dish **I can cook**. It is mastava, a rice soup. It is popular in Uzbekistan, and it is not difficult to make.\n\nThe **ingredients** are simple: meat, rice, onions, carrots, potatoes, tomatoes and some oil. My mother gave me **a recipe** last year, and now I can cook it without help.\n\nFirst, I **chop** the meat and the vegetables into small pieces. Then I **fry** the meat and onions in a pot. After that, I add the carrots and tomatoes and fry them for five minutes. Next, I put in water and **boil** it. Then I add the rice and potatoes. I **stir** the soup from time to time and **add salt and pepper**. Then I put the lid on and let it cook on low heat **for about ten minutes**, until the rice is soft.\n\nWhen **it smells delicious**, **it's ready**. I **serve it with** some yoghurt and fresh herbs on top.\n\nI usually cook mastava for my family on Sundays, when my mother is tired. **My family loves it**, and my little brother always asks for more. The first time it was too salty, but now it is much better. **Practice makes perfect!**",
+  "task": "O'zingiz pishira oladigan taom haqida gapiring: masalliqlar, qanday pishirasiz, kimga pishirasiz.",
+  "topic": 34,
+  "day": 34,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Shop I Like",
+  "uzTitle": "Yoqtirgan do'konim",
+  "grammar": "Present Simple; Past Simple",
+  "questions": [
+   "Describe a shop you like to visit. You should say: where it is; what it sells; how often you go there — and explain why you like this shop."
+  ],
+  "vocab": [
+   {
+    "en": "I often go to",
+    "uz": "men tez-tez ...ga boraman"
+   },
+   {
+    "en": "it is located",
+    "uz": "u ...da joylashgan"
+   },
+   {
+    "en": "it sells",
+    "uz": "u ... sotadi"
+   },
+   {
+    "en": "a wide choice of",
+    "uz": "keng tanlov"
+   },
+   {
+    "en": "good quality",
+    "uz": "yaxshi sifat"
+   },
+   {
+    "en": "reasonable prices",
+    "uz": "maqbul narxlar"
+   },
+   {
+    "en": "shop assistants",
+    "uz": "sotuvchilar"
+   },
+   {
+    "en": "helpful",
+    "uz": "yordam beradigan"
+   },
+   {
+    "en": "on sale",
+    "uz": "chegirmada"
+   },
+   {
+    "en": "a discount",
+    "uz": "chegirma"
+   },
+   {
+    "en": "try on",
+    "uz": "kiyib ko'rmoq"
+   },
+   {
+    "en": "pay by card",
+    "uz": "karta bilan to'lamoq"
+   },
+   {
+    "en": "window shopping",
+    "uz": "xarid qilmasdan do'kon aylanish"
+   },
+   {
+    "en": "it is worth visiting",
+    "uz": "borishga arziydi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to tell you about a shop I often go to.",
+    "uz": "1. Kirish: qaysi do'kon"
+   },
+   {
+    "en": "It is located... It sells...",
+    "uz": "2. Qayerda, nima sotadi"
+   },
+   {
+    "en": "There is a wide choice of... The prices are reasonable.",
+    "uz": "3. Nega yoqadi"
+   },
+   {
+    "en": "Last month I bought... It was on sale.",
+    "uz": "4. Oxirgi xarid"
+   },
+   {
+    "en": "It is worth visiting.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to tell you about a shop I like. It is a sports shop, and **I often go to** it with my father.\n\n**It is located** in the city centre, next to the big bank, so it is easy to find. **It sells** clothes, shoes and equipment for many sports: football, swimming, boxing and tennis.\n\nI like this shop for three reasons. First, there is **a wide choice of** trainers and T-shirts. Second, everything is **good quality**. My last trainers lasted for two years! Third, the shop has **reasonable prices**, not like the shops in big malls.\n\nThe **shop assistants** are young and very **helpful**. They know a lot about sport and they always give good advice. Sometimes I go there just for **window shopping**, because I like looking at new football boots.\n\nLast month I bought a new football. It was **on sale**, so I got **a discount** of twenty percent. I also wanted to **try on** a new jacket, but it was too big for me. I **paid by card** with my father's help.\n\nIf you like sport and you live in Urgench, I think **it is worth visiting**. I will go there again next month.",
+  "task": "O'zingiz yoqtiradigan do'kon haqida gapiring: qayerda, nima sotadi, nega yoqadi.",
+  "topic": 35,
+  "day": 35,
+  "minSeconds": 120
+ },
+ {
+  "title": "Housework",
+  "uzTitle": "Uy ishlari",
+  "grammar": "Present Simple + adverbs of frequency; don't mind / can't stand + -ing",
+  "questions": [
+   "Describe the housework you do at home. You should say: what jobs you do; how often you do them; who helps you — and explain which job you like and which you hate."
+  ],
+  "vocab": [
+   {
+    "en": "do the housework",
+    "uz": "uy ishlarini qilmoq"
+   },
+   {
+    "en": "make my bed",
+    "uz": "o'rnimni yig'ishtirmoq"
+   },
+   {
+    "en": "tidy my room",
+    "uz": "xonamni yig'ishtirmoq"
+   },
+   {
+    "en": "do the washing-up",
+    "uz": "idish yuvmoq"
+   },
+   {
+    "en": "take out the rubbish",
+    "uz": "axlatni chiqarmoq"
+   },
+   {
+    "en": "hoover",
+    "uz": "changyutgich bilan tozalamoq"
+   },
+   {
+    "en": "do the laundry",
+    "uz": "kir yuvmoq"
+   },
+   {
+    "en": "iron",
+    "uz": "dazmollamoq"
+   },
+   {
+    "en": "water the plants",
+    "uz": "gullarga suv quymoq"
+   },
+   {
+    "en": "once a week",
+    "uz": "haftada bir marta"
+   },
+   {
+    "en": "share the jobs",
+    "uz": "ishlarni bo'lishmoq"
+   },
+   {
+    "en": "I don't mind",
+    "uz": "menga farqi yo'q / qarshi emasman"
+   },
+   {
+    "en": "I can't stand",
+    "uz": "men chiday olmayman"
+   },
+   {
+    "en": "it takes me",
+    "uz": "bu menga ... vaqt oladi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let me tell you about the housework I do at home.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "Every morning I make my bed and...",
+    "uz": "2. Har kungi ishlar"
+   },
+   {
+    "en": "Once a week I hoover...",
+    "uz": "3. Haftalik ishlar"
+   },
+   {
+    "en": "In my family we share the jobs...",
+    "uz": "4. Kim yordam beradi"
+   },
+   {
+    "en": "I don't mind... but I can't stand...",
+    "uz": "5. Yoqadigan / yoqmaydigan"
+   }
+  ],
+  "sample": "Let me tell you about the housework I do at home. In my family everybody helps, so my mother doesn't **do the housework** alone.\n\nEvery morning I **make my bed** before school. After school I **tidy my room** and put my books on the shelf. In the evening I **do the washing-up** after dinner. **It takes me** about fifteen minutes. My brother **takes out the rubbish** every evening.\n\nThere are also some jobs I do **once a week**. On Saturdays I **hoover** the carpets in the living room. My mother **does the laundry**, and my sister **irons** our clothes. In summer I **water the plants** in the garden every evening, because it is very hot.\n\nWe **share the jobs**, so nobody is too tired. My father repairs things in the house, and he cooks plov on Fridays.\n\nI **don't mind** washing the dishes, because I listen to music and the time goes fast. But **I can't stand** cleaning the bathroom. It is the worst job! Luckily, my mother usually does it.\n\nI think housework is important, because when I live alone in the future, I will need to do everything myself.",
+  "task": "Uyda qiladigan ishlaringiz haqida gapiring: har kuni, haftada bir nima qilasiz, qaysi ish yoqadi, qaysi yoqmaydi.",
+  "topic": 36,
+  "day": 36,
+  "minSeconds": 120
+ },
+ {
+  "title": "Guests at Home",
+  "uzTitle": "Uyimizdagi mehmonlar",
+  "grammar": "Past Simple; polite phrases",
+  "questions": [
+   "Describe a time when guests visited your home. You should say: who the guests were; what you did to prepare; what you did together — and explain how you felt about this visit."
+  ],
+  "vocab": [
+   {
+    "en": "come to visit",
+    "uz": "mehmonga kelmoq"
+   },
+   {
+    "en": "prepare for",
+    "uz": "...ga tayyorlanmoq"
+   },
+   {
+    "en": "clean the house",
+    "uz": "uyni tozalamoq"
+   },
+   {
+    "en": "set the table",
+    "uz": "dasturxon tuzamoq"
+   },
+   {
+    "en": "pour tea",
+    "uz": "choy quymoq"
+   },
+   {
+    "en": "welcome",
+    "uz": "kutib olmoq"
+   },
+   {
+    "en": "make yourself at home",
+    "uz": "o'zingizni uyingizdagidek his qiling"
+   },
+   {
+    "en": "chat about",
+    "uz": "...haqida suhbatlashmoq"
+   },
+   {
+    "en": "catch up",
+    "uz": "yangiliklarni gaplashib olmoq"
+   },
+   {
+    "en": "stay late",
+    "uz": "kechgacha qolmoq"
+   },
+   {
+    "en": "see them off",
+    "uz": "kuzatib qo'ymoq"
+   },
+   {
+    "en": "hospitality",
+    "uz": "mehmondo'stlik"
+   },
+   {
+    "en": "feel tired but happy",
+    "uz": "charchagan, lekin xursand bo'lmoq"
+   },
+   {
+    "en": "it was a lovely evening",
+    "uz": "yoqimli oqshom bo'ldi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a time when guests came to visit us.",
+    "uz": "1. Kirish: kim keldi"
+   },
+   {
+    "en": "We prepared for... We cleaned the house and set the table.",
+    "uz": "2. Tayyorgarlik"
+   },
+   {
+    "en": "We welcomed them... I poured tea...",
+    "uz": "3. Mehmonlar kelganda"
+   },
+   {
+    "en": "We chatted about... They stayed late.",
+    "uz": "4. Nima qildingiz"
+   },
+   {
+    "en": "I felt tired but happy. It was a lovely evening.",
+    "uz": "5. Yakun: his-tuyg'u"
+   }
+  ],
+  "sample": "I'd like to talk about a time when guests **came to visit** us. Last month my aunt and her family came from Tashkent. We didn't see them for two years, so it was a special day.\n\nWe **prepared for** the visit all morning. My sister and I **cleaned the house**, and my mother cooked plov, salads and samsa. In the afternoon I helped my mother **set the table** with bread, fruit and sweets.\n\nThe guests arrived at five o'clock. My father went out to **welcome** them at the gate. He said, \"Come in, please. **Make yourself at home**!\" In our tradition young people serve the guests, so I **poured tea** for everyone.\n\nWe sat at the table for a long time. The adults **chatted about** work and prices, and my cousins and I talked about school and films. It was nice to **catch up** after such a long time.\n\nThe guests **stayed late**, until eleven o'clock. Then we **saw them off** at the gate. My aunt said thank you for our **hospitality**.\n\nAfter they left, I washed a lot of dishes. I **felt tired but happy**. **It was a lovely evening**, and I hope they will come again soon.",
+  "task": "Uyingizga mehmon kelgan bir kun haqida gapiring: kim keldi, qanday tayyorlandingiz, nima qildingiz.",
+  "topic": 37,
+  "day": 37,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Gift",
+  "uzTitle": "Sovg'a",
+  "grammar": "Past Simple; it was / they were",
+  "questions": [
+   "Describe a gift you gave or received. You should say: what the gift was; who gave it to you or who you gave it to; when it happened — and explain why this gift was special."
+  ],
+  "vocab": [
+   {
+    "en": "a gift",
+    "uz": "sovg'a"
+   },
+   {
+    "en": "for my birthday",
+    "uz": "tug'ilgan kunim uchun"
+   },
+   {
+    "en": "wrap",
+    "uz": "o'ramoq"
+   },
+   {
+    "en": "a surprise",
+    "uz": "kutilmagan sovg'a, syurpriz"
+   },
+   {
+    "en": "I couldn't believe it",
+    "uz": "ishonolmadim"
+   },
+   {
+    "en": "it was exactly what I wanted",
+    "uz": "aynan men xohlagan narsa edi"
+   },
+   {
+    "en": "expensive",
+    "uz": "qimmat"
+   },
+   {
+    "en": "save money",
+    "uz": "pul yig'moq"
+   },
+   {
+    "en": "choose",
+    "uz": "tanlamoq"
+   },
+   {
+    "en": "thank someone for",
+    "uz": "...uchun minnatdorchilik bildirmoq"
+   },
+   {
+    "en": "use it every day",
+    "uz": "har kuni ishlatmoq"
+   },
+   {
+    "en": "keep it",
+    "uz": "saqlab qo'ymoq"
+   },
+   {
+    "en": "it means a lot to me",
+    "uz": "bu men uchun juda qadrli"
+   },
+   {
+    "en": "the thought that counts",
+    "uz": "muhimi — e'tibor"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a gift I received for my birthday.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "My parents gave it to me... It was a surprise.",
+    "uz": "2. Kim berdi, qachon"
+   },
+   {
+    "en": "It was exactly what I wanted...",
+    "uz": "3. Sovg'a qanday"
+   },
+   {
+    "en": "I use it every day...",
+    "uz": "4. Qanday ishlataman"
+   },
+   {
+    "en": "It means a lot to me.",
+    "uz": "5. Yakun: nega qadrli"
+   }
+  ],
+  "sample": "I'd like to talk about **a gift** I received last year. My parents gave me a bicycle **for my birthday**, when I turned fourteen.\n\nIt was **a surprise**. In the morning my father said, \"Close your eyes and come outside.\" When I opened my eyes, I saw a big blue bicycle in the yard. My mother **wrapped** a red ribbon around it. **I couldn't believe it**!\n\nI wanted a bicycle for a long time, so **it was exactly what I wanted**. It is light and fast, and it has seven gears. I know it was quite **expensive**. Later my mother told me that they **saved money** for three months. My father **chose** it in a big shop in the city.\n\nOf course, I **thanked** them **for** the present many times. I **use it every day**: I ride to school, to my friends' houses and to the river. I take good care of it and I clean it every week. I want to **keep it** for many years.\n\nThis bicycle **means a lot to me**, because my parents worked hard for it. But I think it is not only about money. It is **the thought that counts**.",
+  "task": "Siz bergan yoki sizga berilgan sovg'a haqida gapiring: nima edi, kim berdi, nega qadrli.",
+  "topic": 38,
+  "day": 38,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Useful Gadget",
+  "uzTitle": "Foydali qurilma",
+  "grammar": "Present Simple; can / could",
+  "questions": [
+   "Describe a gadget you use every day. You should say: what it is; when you got it; what you use it for — and explain how your life would be without it."
+  ],
+  "vocab": [
+   {
+    "en": "a gadget",
+    "uz": "qurilma"
+   },
+   {
+    "en": "I got it",
+    "uz": "men uni oldim"
+   },
+   {
+    "en": "brand",
+    "uz": "brend, marka"
+   },
+   {
+    "en": "battery lasts",
+    "uz": "batareya ... chidaydi"
+   },
+   {
+    "en": "charge",
+    "uz": "quvvatlamoq"
+   },
+   {
+    "en": "download apps",
+    "uz": "ilovalar yuklab olmoq"
+   },
+   {
+    "en": "keep in touch with",
+    "uz": "...bilan aloqada bo'lmoq"
+   },
+   {
+    "en": "look up",
+    "uz": "(ma'lumot) qidirib topmoq"
+   },
+   {
+    "en": "listen to podcasts",
+    "uz": "podkast tinglamoq"
+   },
+   {
+    "en": "set an alarm",
+    "uz": "budilnik qo'ymoq"
+   },
+   {
+    "en": "easy to use",
+    "uz": "foydalanish oson"
+   },
+   {
+    "en": "waste time",
+    "uz": "vaqtni behuda sarflamoq"
+   },
+   {
+    "en": "I couldn't live without it",
+    "uz": "usiz yashay olmasdim"
+   },
+   {
+    "en": "it makes my life easier",
+    "uz": "bu hayotimni osonlashtiradi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a gadget I use every day.",
+    "uz": "1. Kirish: qaysi qurilma"
+   },
+   {
+    "en": "I got it... It is a...",
+    "uz": "2. Qachon oldingiz"
+   },
+   {
+    "en": "I use it to keep in touch with... I look up...",
+    "uz": "3. Nima uchun ishlatasiz"
+   },
+   {
+    "en": "Sometimes I waste time...",
+    "uz": "4. Kamchiligi"
+   },
+   {
+    "en": "I couldn't live without it. It makes my life easier.",
+    "uz": "5. Yakun: usiz hayot"
+   }
+  ],
+  "sample": "I'd like to talk about **a gadget** I use every day. It is my smartphone. **I got it** last year as a present from my uncle.\n\nIt is a Samsung, a popular **brand** in Uzbekistan. It has a big screen and a good camera. The **battery lasts** for a whole day, so I **charge** it only at night.\n\nI use my phone for many things. First, I **download apps** for learning English and maths. Second, I **keep in touch with** my friends and relatives on Telegram. My brother studies in Tashkent, and we talk every evening. When I don't know a word or a fact, I **look up** the answer on the internet. On the bus I **listen to podcasts** in English. And every night I **set an alarm** for half past six.\n\nThe phone is very **easy to use**, so even my grandmother can call me on it. But to be honest, sometimes I **waste time** watching funny videos, and my mother is not happy about it.\n\nI think **I couldn't live without it** now. Without my phone I couldn't talk to my family so easily or learn so quickly. **It makes my life easier** every day.",
+  "task": "Har kuni ishlatadigan qurilmangiz haqida gapiring: qachon olgansiz, nima uchun ishlatasiz, usiz qanday bo'lardi.",
+  "topic": 39,
+  "day": 39,
+  "minSeconds": 120
+ },
+ {
+  "title": "Social Media",
+  "uzTitle": "Ijtimoiy tarmoqlar",
+  "grammar": "Present Simple; opinion phrases",
+  "questions": [
+   "Describe a social media app you use. You should say: what it is; how often you use it; what you do on it — and explain whether it is good or bad for you."
+  ],
+  "vocab": [
+   {
+    "en": "social media",
+    "uz": "ijtimoiy tarmoqlar"
+   },
+   {
+    "en": "I use it",
+    "uz": "men undan foydalanaman"
+   },
+   {
+    "en": "scroll through",
+    "uz": "varaqlab ko'rmoq"
+   },
+   {
+    "en": "follow",
+    "uz": "kuzatmoq (obuna)"
+   },
+   {
+    "en": "post photos",
+    "uz": "rasm joylamoq"
+   },
+   {
+    "en": "leave a comment",
+    "uz": "izoh qoldirmoq"
+   },
+   {
+    "en": "send messages",
+    "uz": "xabar yubormoq"
+   },
+   {
+    "en": "join a group",
+    "uz": "guruhga qo'shilmoq"
+   },
+   {
+    "en": "share news",
+    "uz": "yangilik ulashmoq"
+   },
+   {
+    "en": "spend too much time",
+    "uz": "juda ko'p vaqt sarflamoq"
+   },
+   {
+    "en": "addicted to",
+    "uz": "...ga qaram (o'rganib qolgan)"
+   },
+   {
+    "en": "on the other hand",
+    "uz": "boshqa tomondan"
+   },
+   {
+    "en": "turn off notifications",
+    "uz": "bildirishnomalarni o'chirmoq"
+   },
+   {
+    "en": "in moderation",
+    "uz": "me'yorida"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about the social media app I use most.",
+    "uz": "1. Kirish: qaysi ilova"
+   },
+   {
+    "en": "I use it every day, usually...",
+    "uz": "2. Qanchalik tez-tez"
+   },
+   {
+    "en": "I follow... I post photos... I send messages...",
+    "uz": "3. Nima qilasiz"
+   },
+   {
+    "en": "It is useful, but on the other hand...",
+    "uz": "4. Yaxshi / yomon"
+   },
+   {
+    "en": "I think we should use it in moderation.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about the **social media** app I use most. It is Telegram. Almost everybody in Uzbekistan uses it, and **I use it** every day.\n\nIn the morning, before school, I **scroll through** the news for five minutes. I **follow** some channels about English, football and science. My English teacher has a channel too, and she sends us homework there.\n\nI don't often **post photos**, but sometimes I share pictures of my cat with my friends. When a friend posts something funny, I **leave a comment**. Of course, I **send messages** to my family and classmates. Last year I **joined a group** for students who want to study abroad. People there **share news** about universities and scholarships.\n\nSocial media is very useful. **On the other hand**, it has problems. Some people **spend too much time** on their phones and become **addicted to** it. I noticed that I was checking my phone every ten minutes. So now I **turn off notifications** when I do my homework.\n\nIn my opinion, social media is good if you use it **in moderation**. It can help you learn, but it can also steal your time.",
+  "task": "Foydalanadigan ijtimoiy tarmog'ingiz haqida gapiring: qanchalik tez-tez, nima qilasiz, foydalimi yoki zararli.",
+  "topic": 40,
+  "day": 40,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Teacher I Remember",
+  "uzTitle": "Eslab qolgan o'qituvchim",
+  "grammar": "Past Simple; could",
+  "questions": [
+   "Describe a teacher you remember well. You should say: who this teacher was; what subject he or she taught; what his or her lessons were like — and explain why you remember this teacher."
+  ],
+  "vocab": [
+   {
+    "en": "taught us",
+    "uz": "bizga dars bergan"
+   },
+   {
+    "en": "in primary school",
+    "uz": "boshlang'ich sinfda"
+   },
+   {
+    "en": "strict",
+    "uz": "talabchan, qattiqqo'l"
+   },
+   {
+    "en": "fair",
+    "uz": "adolatli"
+   },
+   {
+    "en": "explain things clearly",
+    "uz": "tushunarli tushuntirmoq"
+   },
+   {
+    "en": "make lessons fun",
+    "uz": "darslarni qiziqarli qilmoq"
+   },
+   {
+    "en": "pay attention",
+    "uz": "diqqat qilmoq"
+   },
+   {
+    "en": "give us homework",
+    "uz": "bizga uy vazifasi bermoq"
+   },
+   {
+    "en": "encourage",
+    "uz": "ruhlantirmoq"
+   },
+   {
+    "en": "believe in me",
+    "uz": "menga ishonmoq"
+   },
+   {
+    "en": "make a mistake",
+    "uz": "xato qilmoq"
+   },
+   {
+    "en": "thanks to her",
+    "uz": "uning sharofati bilan"
+   },
+   {
+    "en": "keep in touch",
+    "uz": "aloqani saqlamoq"
+   },
+   {
+    "en": "I will always remember",
+    "uz": "doim eslayman"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a teacher I remember very well.",
+    "uz": "1. Kirish: kim"
+   },
+   {
+    "en": "She taught us... in primary school.",
+    "uz": "2. Qaysi fan, qachon"
+   },
+   {
+    "en": "She explained things clearly and made lessons fun.",
+    "uz": "3. Darslari qanday edi"
+   },
+   {
+    "en": "She encouraged me... Thanks to her...",
+    "uz": "4. Menga ta'siri"
+   },
+   {
+    "en": "I will always remember her.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about a teacher I remember very well. Her name was Gulnora Karimovna, and she **taught us** maths **in primary school**, from the first to the fourth grade.\n\nShe was quite **strict**. Everybody had to **pay attention** in her lessons, and she didn't like noise. But she was also very **fair**. She never shouted at us, and she gave good marks only for good work.\n\nShe could **explain things clearly**, even very difficult topics. She also knew how to **make lessons fun**. For example, we played maths games with cards, and the winner got a small sticker. She **gave us homework** every day, but it was never too long.\n\nAt first maths was very hard for me. I often **made a mistake** with simple numbers and I wanted to cry. But she always **encouraged** me. She said, \"Don't worry. Try again. I **believe in** you.\" Slowly, I started to like maths.\n\n**Thanks to her**, maths is now my favourite subject, and I want to study economics in the future. We still **keep in touch**: I visit her every year on Teachers' Day with flowers.\n\n**I will always remember** her kind smile and her patience.",
+  "task": "Yaxshi eslab qolgan o'qituvchingiz haqida gapiring: qaysi fan, darslari qanday edi, nega esingizda.",
+  "topic": 41,
+  "day": 41,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Place to Relax",
+  "uzTitle": "Dam oladigan joyim",
+  "grammar": "Present Simple; when / because",
+  "questions": [
+   "Describe a place where you like to relax. You should say: where this place is; how often you go there; what you do there — and explain why this place helps you relax."
+  ],
+  "vocab": [
+   {
+    "en": "my favourite place",
+    "uz": "eng sevimli joyim"
+   },
+   {
+    "en": "by the river",
+    "uz": "daryo bo'yida"
+   },
+   {
+    "en": "it is peaceful",
+    "uz": "u yer tinch"
+   },
+   {
+    "en": "fresh air",
+    "uz": "toza havo"
+   },
+   {
+    "en": "get away from",
+    "uz": "...dan uzoqlashmoq"
+   },
+   {
+    "en": "sit under a tree",
+    "uz": "daraxt tagida o'tirmoq"
+   },
+   {
+    "en": "listen to the birds",
+    "uz": "qushlarni tinglamoq"
+   },
+   {
+    "en": "clear my head",
+    "uz": "fikrimni tiniqlashtirmoq"
+   },
+   {
+    "en": "feel stressed",
+    "uz": "stressni his qilmoq"
+   },
+   {
+    "en": "on my own",
+    "uz": "yolg'iz o'zim"
+   },
+   {
+    "en": "watch the sunset",
+    "uz": "quyosh botishini kuzatmoq"
+   },
+   {
+    "en": "calm down",
+    "uz": "tinchlanmoq"
+   },
+   {
+    "en": "recharge my batteries",
+    "uz": "kuch to'plamoq"
+   },
+   {
+    "en": "whenever I can",
+    "uz": "imkonim bo'lganda"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "My favourite place to relax is...",
+    "uz": "1. Kirish: qayerda"
+   },
+   {
+    "en": "I go there... usually on my own.",
+    "uz": "2. Qanchalik tez-tez"
+   },
+   {
+    "en": "I sit under a tree and listen to the birds...",
+    "uz": "3. U yerda nima qilasiz"
+   },
+   {
+    "en": "When I feel stressed, it helps me clear my head.",
+    "uz": "4. Nega tinchlantiradi"
+   },
+   {
+    "en": "I go there whenever I can.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "**My favourite place** to relax is a small hill **by the river**, about ten minutes from my house by bike.\n\nI go there two or three times a week, usually after school. Sometimes I go with my best friend, but most of the time I go **on my own**.\n\nThe place is very simple, but **it is peaceful**. There are no cars and no people, only trees, grass and water. The **fresh air** is wonderful, especially in spring. When I go there, I can **get away from** my phone, my homework and my noisy little brothers.\n\nUsually I **sit under a tree** and read a book or listen to music. Sometimes I don't do anything; I just **listen to the birds** and look at the water. In summer I stay until evening and **watch the sunset**. The sky becomes orange and pink, and it is really beautiful.\n\nThis place helps me a lot. When I **feel stressed** before exams, I go there to **clear my head**. After half an hour I **calm down**, and I can think about my problems more easily. I go home and **recharge my batteries** for the next day.\n\nI go there **whenever I can**, because it is my small piece of nature.",
+  "task": "Dam olish uchun yoqtirgan joyingiz haqida gapiring: qayerda, u yerda nima qilasiz, nega tinchlantiradi.",
+  "topic": 42,
+  "day": 42,
+  "minSeconds": 120
+ },
+ {
+  "title": "Keeping Fit",
+  "uzTitle": "Sog'lom turmush",
+  "grammar": "Present Simple vs Past Simple; used to",
+  "questions": [
+   "Describe how you keep fit and healthy. You should say: what exercise you do; what you eat; how much you sleep — and explain why it is important to be healthy."
+  ],
+  "vocab": [
+   {
+    "en": "keep fit",
+    "uz": "sog'lom va baquvvat bo'lmoq"
+   },
+   {
+    "en": "do exercise",
+    "uz": "jismoniy mashq qilmoq"
+   },
+   {
+    "en": "go jogging",
+    "uz": "yugurishga chiqmoq"
+   },
+   {
+    "en": "a healthy diet",
+    "uz": "sog'lom ovqatlanish"
+   },
+   {
+    "en": "junk food",
+    "uz": "zararli tez ovqat"
+   },
+   {
+    "en": "drink plenty of water",
+    "uz": "ko'p suv ichmoq"
+   },
+   {
+    "en": "get enough sleep",
+    "uz": "yetarlicha uxlamoq"
+   },
+   {
+    "en": "stay up late",
+    "uz": "kech yotmoq"
+   },
+   {
+    "en": "lose weight",
+    "uz": "ozmoq"
+   },
+   {
+    "en": "feel full of energy",
+    "uz": "g'ayratga to'la bo'lmoq"
+   },
+   {
+    "en": "avoid",
+    "uz": "...dan qochmoq"
+   },
+   {
+    "en": "a bad habit",
+    "uz": "yomon odat"
+   },
+   {
+    "en": "in good shape",
+    "uz": "yaxshi holatda (jismonan)"
+   },
+   {
+    "en": "health is wealth",
+    "uz": "sog'lik — boylik"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let me tell you how I keep fit.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "I do exercise... I go jogging...",
+    "uz": "2. Sport"
+   },
+   {
+    "en": "I try to have a healthy diet... I avoid junk food.",
+    "uz": "3. Ovqatlanish"
+   },
+   {
+    "en": "I get enough sleep... My bad habit is...",
+    "uz": "4. Uyqu va odatlar"
+   },
+   {
+    "en": "I feel full of energy. Health is wealth.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "Let me tell you how I **keep fit**. A year ago I was not very healthy, but now I try to live in a better way.\n\nFirst of all, I **do exercise** almost every day. In the morning I **go jogging** in the park for twenty minutes. Three times a week I play basketball with my classmates after school.\n\nSecond, I try to have **a healthy diet**. I eat a lot of vegetables, fruit and soup. My mother cooks at home, so we don't eat much **junk food**. I still love burgers and chips, but now I eat them only once a month. I also **drink plenty of water**, about two litres a day.\n\nThird, I **get enough sleep**, about eight hours. Before, I often **stayed up late** watching videos, and in the morning I was always tired. That was **a bad habit**. Now I put my phone away at ten o'clock. I also **avoid** sugary drinks.\n\nBecause of these changes, I **lost weight**: five kilos in six months! Now I **feel full of energy** during the day and I can study better.\n\nI think it is very important to stay **in good shape**. Money can't buy good health. As people say, **health is wealth**.",
+  "task": "Sog'lom bo'lish uchun nima qilishingiz haqida gapiring: sport, ovqat, uyqu.",
+  "topic": 43,
+  "day": 43,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Busy Day",
+  "uzTitle": "Band kun",
+  "grammar": "Past Simple; had to",
+  "questions": [
+   "Describe a busy day you had. You should say: when it was; what you had to do; how you managed everything — and explain how you felt at the end of the day."
+  ],
+  "vocab": [
+   {
+    "en": "a busy day",
+    "uz": "band kun"
+   },
+   {
+    "en": "I had to",
+    "uz": "men ... qilishim kerak edi"
+   },
+   {
+    "en": "from morning till night",
+    "uz": "ertalabdan kechgacha"
+   },
+   {
+    "en": "in a hurry",
+    "uz": "shoshib"
+   },
+   {
+    "en": "on time",
+    "uz": "o'z vaqtida"
+   },
+   {
+    "en": "an exam",
+    "uz": "imtihon"
+   },
+   {
+    "en": "run errands",
+    "uz": "mayda ishlarni bajarib yurmoq"
+   },
+   {
+    "en": "there was no time to",
+    "uz": "...ga vaqt yo'q edi"
+   },
+   {
+    "en": "skip lunch",
+    "uz": "tushlikni o'tkazib yubormoq"
+   },
+   {
+    "en": "make a list",
+    "uz": "ro'yxat tuzmoq"
+   },
+   {
+    "en": "one by one",
+    "uz": "birma-bir"
+   },
+   {
+    "en": "finally",
+    "uz": "nihoyat"
+   },
+   {
+    "en": "exhausted",
+    "uz": "holdan toygan"
+   },
+   {
+    "en": "I was proud of myself",
+    "uz": "o'zimdan faxrlandim"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a very busy day I had last month.",
+    "uz": "1. Kirish: qachon"
+   },
+   {
+    "en": "I had to... from morning till night.",
+    "uz": "2. Nima qilishim kerak edi"
+   },
+   {
+    "en": "In the morning... In the afternoon...",
+    "uz": "3. Kun davomida"
+   },
+   {
+    "en": "I made a list and did everything one by one.",
+    "uz": "4. Qanday uddaladim"
+   },
+   {
+    "en": "I was exhausted, but I was proud of myself.",
+    "uz": "5. Yakun: his-tuyg'u"
+   }
+  ],
+  "sample": "I'd like to talk about **a busy day** I had last month. It was a Tuesday, and I was busy **from morning till night**.\n\nIn the morning **I had to** write **an exam** in English at school. I woke up late, so I ate my breakfast **in a hurry** and ran to the bus stop. Luckily, I arrived **on time**. The exam was long, but I think it went well.\n\nAfter school my mother asked me to **run errands**. I went to the bank to pay a bill, then to the pharmacy for my grandmother's medicine, and then to the bazaar for vegetables. **There was no time to** eat, so I **skipped lunch**.\n\nIn the afternoon I had my football training, and in the evening I had to help my little brother with his homework. I also had a lot of my own homework for the next day.\n\nTo manage everything, I **made a list** on my phone and did the tasks **one by one**. **Finally**, at eleven o'clock at night, everything was finished.\n\nI was **exhausted** and I fell asleep immediately. But **I was proud of myself**, because I didn't forget anything. That day taught me that a simple list can help a lot.",
+  "task": "Juda band bo'lgan bir kuningiz haqida gapiring: nimalar qildingiz, qanday uddaladingiz.",
+  "topic": 44,
+  "day": 44,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Journey",
+  "uzTitle": "Uzoq safar",
+  "grammar": "Past Simple; time expressions",
+  "questions": [
+   "Describe a long journey you made. You should say: where you went; how you travelled; how long it took — and explain what happened during the journey."
+  ],
+  "vocab": [
+   {
+    "en": "a long journey",
+    "uz": "uzoq yo'l"
+   },
+   {
+    "en": "travel by train",
+    "uz": "poyezdda sayohat qilmoq"
+   },
+   {
+    "en": "buy tickets",
+    "uz": "chipta sotib olmoq"
+   },
+   {
+    "en": "pack my bag",
+    "uz": "sumkamni yig'moq"
+   },
+   {
+    "en": "the railway station",
+    "uz": "temir yo'l vokzali"
+   },
+   {
+    "en": "the train left at",
+    "uz": "poyezd ... da jo'nadi"
+   },
+   {
+    "en": "it took",
+    "uz": "... vaqt oldi"
+   },
+   {
+    "en": "look out of the window",
+    "uz": "derazadan qaramoq"
+   },
+   {
+    "en": "pass through",
+    "uz": "...orqali o'tmoq"
+   },
+   {
+    "en": "get some sleep",
+    "uz": "biroz uxlab olmoq"
+   },
+   {
+    "en": "make friends with",
+    "uz": "...bilan do'stlashmoq"
+   },
+   {
+    "en": "arrive",
+    "uz": "yetib kelmoq"
+   },
+   {
+    "en": "on the way",
+    "uz": "yo'lda"
+   },
+   {
+    "en": "a comfortable trip",
+    "uz": "qulay safar"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to tell you about a long journey I made.",
+    "uz": "1. Kirish: qayerga"
+   },
+   {
+    "en": "We bought tickets... I packed my bag...",
+    "uz": "2. Tayyorgarlik"
+   },
+   {
+    "en": "The train left at... I looked out of the window...",
+    "uz": "3. Yo'lda"
+   },
+   {
+    "en": "On the way I made friends with...",
+    "uz": "4. Qiziq voqea"
+   },
+   {
+    "en": "We arrived... It was a comfortable trip.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to tell you about **a long journey** I made last summer. I went from Urgench to Tashkent with my mother to visit my uncle.\n\nWe decided to **travel by train**, because it is cheaper than a plane and more comfortable than a bus. My mother **bought tickets** online two weeks before. The night before the trip I **packed my bag**: clothes, a book, snacks and a charger.\n\nWe went to **the railway station** in the evening. **The train left at** seven o'clock, exactly on time. **It took** about fifteen hours to get to Tashkent.\n\nAt first I **looked out of the window** for a long time. We **passed through** the desert, and later through green fields and small towns. The sky was full of stars at night. **On the way** we drank tea and ate the food we brought from home.\n\nIn our compartment there was a family with a boy of my age. I **made friends with** him, and we played cards and talked about football. Later I **got some sleep** on the top bed.\n\nWe **arrived** in Tashkent at ten in the morning. My uncle met us at the station. It was **a comfortable trip**, and I want to travel by train again.",
+  "task": "Uzoq safaringiz haqida gapiring: qayerga, nima bilan bordingiz, yo'lda nima bo'ldi.",
+  "topic": 45,
+  "day": 45,
+  "minSeconds": 120
+ },
+ {
+  "title": "Visiting Relatives",
+  "uzTitle": "Qarindoshlarni ko'rish",
+  "grammar": "Past Simple; used to",
+  "questions": [
+   "Describe a visit to your relatives. You should say: who you visited; where they live; what you did there — and explain why visiting relatives is important to you."
+  ],
+  "vocab": [
+   {
+    "en": "visit my relatives",
+    "uz": "qarindoshlarimni ko'rgani bormoq"
+   },
+   {
+    "en": "in the countryside",
+    "uz": "qishloqda"
+   },
+   {
+    "en": "once a month",
+    "uz": "oyiga bir marta"
+   },
+   {
+    "en": "give us a warm welcome",
+    "uz": "bizni iliq kutib olmoq"
+   },
+   {
+    "en": "my cousins",
+    "uz": "amakivachchalarim / xolavachchalarim"
+   },
+   {
+    "en": "we grew up together",
+    "uz": "biz birga o'sganmiz"
+   },
+   {
+    "en": "help on the farm",
+    "uz": "xo'jalikda yordam bermoq"
+   },
+   {
+    "en": "feed the animals",
+    "uz": "hayvonlarni boqmoq"
+   },
+   {
+    "en": "pick fruit",
+    "uz": "meva termoq"
+   },
+   {
+    "en": "home-made",
+    "uz": "uyda tayyorlangan"
+   },
+   {
+    "en": "tell stories",
+    "uz": "hikoyalar aytib bermoq"
+   },
+   {
+    "en": "stay overnight",
+    "uz": "tunab qolmoq"
+   },
+   {
+    "en": "family ties",
+    "uz": "oilaviy rishtalar"
+   },
+   {
+    "en": "I miss them",
+    "uz": "ularni sog'inaman"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a visit to my relatives.",
+    "uz": "1. Kirish: kimni"
+   },
+   {
+    "en": "They live in the countryside... We visit them once a month.",
+    "uz": "2. Qayerda yashaydi"
+   },
+   {
+    "en": "I helped on the farm... we picked fruit...",
+    "uz": "3. U yerda nima qildik"
+   },
+   {
+    "en": "My grandmother told stories... we stayed overnight.",
+    "uz": "4. Oqshom"
+   },
+   {
+    "en": "Family ties are important. I miss them.",
+    "uz": "5. Yakun: nega muhim"
+   }
+  ],
+  "sample": "I'd like to talk about a visit to my relatives last autumn. We often **visit my relatives** because many of them live **in the countryside** near Khonka. We usually go there **once a month**.\n\nLast time we went on a Saturday. My grandparents **gave us a warm welcome**. They were waiting for us at the gate, and my grandmother hugged everybody. **My cousins** were there too. **We grew up together**, so they are like my brothers and sisters.\n\nDuring the day I **helped on the farm** with my grandfather. In the morning we **fed the animals**: two cows, some sheep and a lot of chickens. Then my cousins and I went to the garden to **pick fruit**. There were so many apples and pomegranates!\n\nFor lunch my grandmother made **home-made** noodles, and they were delicious. In the evening we all sat together, and my grandfather **told stories** about his young years. We laughed a lot. We **stayed overnight** and went home on Sunday afternoon.\n\nI think **family ties** are very important. In the city we are always busy, but in the village everybody has time for each other. When I don't see my grandparents for a long time, **I miss them**.",
+  "task": "Qarindoshlaringizni ko'rgani borganingiz haqida gapiring: kim, qayerda, u yerda nima qildingiz.",
+  "topic": 46,
+  "day": 46,
+  "minSeconds": 120
+ },
+ {
+  "title": "Saving Money",
+  "uzTitle": "Pul yig'ish",
+  "grammar": "Present Continuous; Present Perfect: I have saved",
+  "questions": [
+   "Describe something you are saving money for. You should say: what you want to buy; how much it costs; how you save money — and explain why you want this thing."
+  ],
+  "vocab": [
+   {
+    "en": "save up for",
+    "uz": "...ga pul yig'moq"
+   },
+   {
+    "en": "pocket money",
+    "uz": "cho'ntak puli"
+   },
+   {
+    "en": "it costs",
+    "uz": "u ... turadi"
+   },
+   {
+    "en": "can't afford",
+    "uz": "sotib olishga qurbim yetmaydi"
+   },
+   {
+    "en": "put aside",
+    "uz": "chetga olib qo'ymoq"
+   },
+   {
+    "en": "a piggy bank",
+    "uz": "pul yig'adigan quti"
+   },
+   {
+    "en": "spend money on",
+    "uz": "...ga pul sarflamoq"
+   },
+   {
+    "en": "a part-time job",
+    "uz": "yarim kunlik ish"
+   },
+   {
+    "en": "earn",
+    "uz": "ishlab topmoq"
+   },
+   {
+    "en": "so far",
+    "uz": "hozirgacha"
+   },
+   {
+    "en": "half of the money",
+    "uz": "pulning yarmi"
+   },
+   {
+    "en": "it's worth saving for",
+    "uz": "yig'ishga arziydi"
+   },
+   {
+    "en": "be patient",
+    "uz": "sabr qilmoq"
+   },
+   {
+    "en": "by the end of the year",
+    "uz": "yil oxirigacha"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "At the moment I am saving up for...",
+    "uz": "1. Kirish: nima uchun"
+   },
+   {
+    "en": "It costs... I can't afford it now.",
+    "uz": "2. Narxi"
+   },
+   {
+    "en": "I put aside... I earn money by...",
+    "uz": "3. Qanday yig'yapman"
+   },
+   {
+    "en": "So far I have saved half of the money.",
+    "uz": "4. Hozirgacha"
+   },
+   {
+    "en": "I hope to buy it by the end of the year.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "At the moment I am **saving up for** a laptop. I need it for school projects and for learning programming.\n\nA good laptop is not cheap. The one I want **costs** about six million sum. My parents have many expenses, so they **can't afford** to buy it for me now. That's why I decided to save the money myself.\n\nEvery week my parents give me some **pocket money** for lunch and the bus. I try to **put aside** a part of it in **a piggy bank** in my room. I don't **spend money on** sweets and fizzy drinks any more, and I walk to school when the weather is nice.\n\nAlso, I have **a part-time job** at the weekend. I help my uncle in his small shop on Saturdays, and I **earn** some money there. Sometimes my grandparents give me money for my birthday or for holidays, and I keep it too.\n\n**So far** I have saved **half of the money**. It is a slow process, and I need to **be patient**. But I know a laptop will help me a lot in the future, so **it's worth saving for**. I hope to buy it **by the end of the year**.",
+  "task": "Pul yig'ayotgan narsangiz haqida gapiring: nima, qancha turadi, qanday yig'yapsiz.",
+  "topic": 47,
+  "day": 47,
+  "minSeconds": 120
+ },
+ {
+  "title": "Rules",
+  "uzTitle": "Qoidalar",
+  "grammar": "have to / must / be allowed to",
+  "questions": [
+   "Describe the rules in your school or home. You should say: what the rules are; who made them; what happens if you break them — and explain whether you think the rules are fair."
+  ],
+  "vocab": [
+   {
+    "en": "we have to",
+    "uz": "biz ... majburmiz"
+   },
+   {
+    "en": "we must not",
+    "uz": "biz ... mumkin emas"
+   },
+   {
+    "en": "we are allowed to",
+    "uz": "bizga ... ruxsat berilgan"
+   },
+   {
+    "en": "wear a uniform",
+    "uz": "forma kiymoq"
+   },
+   {
+    "en": "be late for",
+    "uz": "...ga kechikmoq"
+   },
+   {
+    "en": "switch off",
+    "uz": "o'chirmoq"
+   },
+   {
+    "en": "break a rule",
+    "uz": "qoidani buzmoq"
+   },
+   {
+    "en": "get into trouble",
+    "uz": "muammoga duch kelmoq"
+   },
+   {
+    "en": "be punished",
+    "uz": "jazolanmoq"
+   },
+   {
+    "en": "respect the teachers",
+    "uz": "o'qituvchilarni hurmat qilmoq"
+   },
+   {
+    "en": "I agree with",
+    "uz": "men ...ga qo'shilaman"
+   },
+   {
+    "en": "it makes sense",
+    "uz": "bu mantiqan to'g'ri"
+   },
+   {
+    "en": "too strict",
+    "uz": "juda qattiq"
+   },
+   {
+    "en": "on the whole",
+    "uz": "umuman olganda"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let me tell you about the rules in my school.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "We have to wear a uniform... We must not...",
+    "uz": "2. Majburiy qoidalar"
+   },
+   {
+    "en": "We are allowed to...",
+    "uz": "3. Ruxsat berilgan narsalar"
+   },
+   {
+    "en": "If you break a rule, you get into trouble...",
+    "uz": "4. Qoida buzilsa"
+   },
+   {
+    "en": "On the whole, I think the rules are fair.",
+    "uz": "5. Yakun: fikrim"
+   }
+  ],
+  "sample": "Let me tell you about the rules in my school. Our director made them, and every student knows them very well.\n\nFirst of all, **we have to** **wear a uniform**: a white shirt and dark trousers or a skirt. We must also come on time. If you **are late for** the first lesson three times, your parents must come to school.\n\nSecond, **we must not** use phones in lessons. We **switch off** our phones and put them in our bags. Of course, we have to **respect the teachers** and listen carefully.\n\nBut there are also some good things. **We are allowed to** use the library and the computer room after lessons, and we can play football in the yard during the long break.\n\nWhen a student **breaks a rule**, he or she **gets into trouble**. Usually the teacher talks to the student first. If it happens again, the student **is punished**: for example, he has to clean the classroom.\n\nI **agree with** most of the rules, because **it makes sense** to have order in a big school. Maybe the rule about phones is **too strict**, because sometimes we need them for dictionaries. But **on the whole**, I think our rules are fair.",
+  "task": "Maktabingiz yoki uyingizdagi qoidalar haqida gapiring: qanday qoidalar bor, buzilsa nima bo'ladi, adolatlimi.",
+  "topic": 48,
+  "day": 48,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Good Neighbour",
+  "uzTitle": "Yaxshi qo'shni",
+  "grammar": "Present Perfect: we have known; Present Simple",
+  "questions": [
+   "Describe a good neighbour you have. You should say: who this person is; how long you have known him or her; what this person does for others — and explain why you think he or she is a good neighbour."
+  ],
+  "vocab": [
+   {
+    "en": "next door",
+    "uz": "yonma-yon (qo'shni)"
+   },
+   {
+    "en": "we've known each other for",
+    "uz": "bir-birimizni ... dan beri taniymiz"
+   },
+   {
+    "en": "get on well",
+    "uz": "yaxshi chiqishmoq"
+   },
+   {
+    "en": "always ready to help",
+    "uz": "doim yordamga tayyor"
+   },
+   {
+    "en": "borrow",
+    "uz": "qarzga olmoq"
+   },
+   {
+    "en": "lend",
+    "uz": "qarzga bermoq"
+   },
+   {
+    "en": "keep an eye on",
+    "uz": "ko'z-quloq bo'lmoq"
+   },
+   {
+    "en": "while we are away",
+    "uz": "biz yo'qligimizda"
+   },
+   {
+    "en": "fix things",
+    "uz": "narsalarni tuzatmoq"
+   },
+   {
+    "en": "bring us food",
+    "uz": "bizga ovqat olib kelmoq"
+   },
+   {
+    "en": "on special days",
+    "uz": "bayram kunlari"
+   },
+   {
+    "en": "rely on",
+    "uz": "...ga tayanmoq"
+   },
+   {
+    "en": "we are lucky to have",
+    "uz": "bizda ... borligi omad"
+   },
+   {
+    "en": "like part of the family",
+    "uz": "oilaning bir a'zosidek"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a good neighbour of ours.",
+    "uz": "1. Kirish: kim"
+   },
+   {
+    "en": "She lives next door. We've known each other for...",
+    "uz": "2. Qancha vaqtdan beri"
+   },
+   {
+    "en": "She is always ready to help... She keeps an eye on...",
+    "uz": "3. Nima qiladi"
+   },
+   {
+    "en": "Last year... she brought us food...",
+    "uz": "4. Misol"
+   },
+   {
+    "en": "We are lucky to have her. She is like part of the family.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about a good neighbour of ours. Her name is Zulfiya opa. She is about fifty years old, and she lives **next door** with her husband.\n\n**We've known each other for** more than ten years, since we moved to this street. Our families **get on well**, and we often drink tea together in the evening.\n\nZulfiya opa is **always ready to help**. When my mother needs something for cooking, she can **borrow** it from her, and we **lend** her things too, for example our ladder or a big pot. Her husband can **fix things**, so he often repairs our door or the water pipe.\n\nWhen we travel, she **keeps an eye on** our house **while we are away** and waters our garden. Last winter my mother was in hospital for a week. Every day Zulfiya opa came and **brought us food**, because my father works late.\n\n**On special days**, like Navruz or a birthday, she always visits us with a cake or flowers. We know we can **rely on** her at any time.\n\nI think **we are lucky to have** such a neighbour. She is not a relative, but she is **like part of the family**.",
+  "task": "Yaxshi qo'shningiz haqida gapiring: kim, qachondan beri taniysiz, boshqalarga qanday yordam beradi.",
+  "topic": 49,
+  "day": 49,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Useful App",
+  "uzTitle": "Foydali ilova",
+  "grammar": "Present Perfect: I have used; Present Simple",
+  "questions": [
+   "Describe an app that helps you learn. You should say: what the app is; how you found it; how you use it — and explain how it has helped you."
+  ],
+  "vocab": [
+   {
+    "en": "an app",
+    "uz": "ilova"
+   },
+   {
+    "en": "a friend recommended",
+    "uz": "do'stim tavsiya qildi"
+   },
+   {
+    "en": "it's free",
+    "uz": "u bepul"
+   },
+   {
+    "en": "sign up",
+    "uz": "ro'yxatdan o'tmoq"
+   },
+   {
+    "en": "a daily goal",
+    "uz": "kunlik maqsad"
+   },
+   {
+    "en": "practise vocabulary",
+    "uz": "so'z boyligini mashq qilmoq"
+   },
+   {
+    "en": "lessons are short",
+    "uz": "darslar qisqa"
+   },
+   {
+    "en": "get points",
+    "uz": "ball to'plamoq"
+   },
+   {
+    "en": "keep a streak",
+    "uz": "ketma-ketlikni saqlamoq"
+   },
+   {
+    "en": "remind me",
+    "uz": "menga eslatmoq"
+   },
+   {
+    "en": "make progress",
+    "uz": "rivojlanmoq"
+   },
+   {
+    "en": "my vocabulary has improved",
+    "uz": "so'z boyligim oshdi"
+   },
+   {
+    "en": "I would recommend it",
+    "uz": "uni tavsiya qilardim"
+   },
+   {
+    "en": "give it a try",
+    "uz": "sinab ko'ring"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about an app that helps me learn English.",
+    "uz": "1. Kirish: qaysi ilova"
+   },
+   {
+    "en": "A friend recommended it... It's free.",
+    "uz": "2. Qanday topdim"
+   },
+   {
+    "en": "I have a daily goal... The lessons are short...",
+    "uz": "3. Qanday ishlataman"
+   },
+   {
+    "en": "I have made progress. My vocabulary has improved.",
+    "uz": "4. Natija"
+   },
+   {
+    "en": "I would recommend it. Give it a try!",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about **an app** that helps me learn English. It is Duolingo, and I have used it for about eight months.\n\n**A friend recommended** it to me when I said that English grammar was boring. The best thing is that **it's free**. I **signed up** with my email in two minutes and chose English.\n\nEvery day I have **a daily goal** of twenty minutes. I usually study on the bus or before bed. In the app I **practise vocabulary**, listening and speaking. The **lessons are short**, so I never feel tired. After each lesson I **get points**, and I can compare my points with my friends. It is like a game!\n\nThe app also counts the days you study. Now I **keep a streak** of two hundred days, and I don't want to lose it. If I forget to study, the app sends a notification to **remind me** in the evening.\n\nI think I have **made progress**. **My vocabulary has improved** a lot, and my listening is better too. In my English lessons at school I understand more than before.\n\nOf course, an app can't replace a teacher. But **I would recommend it** to every beginner. If you want to learn a language, **give it a try**!",
+  "task": "O'qishingizga yordam beradigan ilova haqida gapiring: qanday topdingiz, qanday ishlatasiz, qanday foyda berdi.",
+  "topic": 50,
+  "day": 50,
+  "minSeconds": 120
+ },
+ {
+  "title": "At the Bazaar",
+  "uzTitle": "Bozorda",
+  "grammar": "Present Simple; comparatives",
+  "questions": [
+   "Describe a market or bazaar you often visit. You should say: where it is; what you can buy there; who you go with — and explain why people like shopping there."
+  ],
+  "vocab": [
+   {
+    "en": "the bazaar",
+    "uz": "bozor"
+   },
+   {
+    "en": "it is crowded",
+    "uz": "odam gavjum"
+   },
+   {
+    "en": "stalls",
+    "uz": "rastalar, peshtaxtalar"
+   },
+   {
+    "en": "fresh fruit and vegetables",
+    "uz": "yangi meva-sabzavotlar"
+   },
+   {
+    "en": "sellers",
+    "uz": "sotuvchilar"
+   },
+   {
+    "en": "shout",
+    "uz": "baqirmoq"
+   },
+   {
+    "en": "taste",
+    "uz": "tatib ko'rmoq"
+   },
+   {
+    "en": "bargain",
+    "uz": "savdolashmoq"
+   },
+   {
+    "en": "a kilo of",
+    "uz": "bir kilo"
+   },
+   {
+    "en": "cheaper than",
+    "uz": "...dan arzonroq"
+   },
+   {
+    "en": "carry heavy bags",
+    "uz": "og'ir sumkalarni ko'tarmoq"
+   },
+   {
+    "en": "the smell of",
+    "uz": "...ning hidi"
+   },
+   {
+    "en": "it is full of life",
+    "uz": "hayotga to'la"
+   },
+   {
+    "en": "part of our culture",
+    "uz": "madaniyatimizning bir qismi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to describe the bazaar I often visit.",
+    "uz": "1. Kirish: qaysi bozor"
+   },
+   {
+    "en": "It is crowded. There are many stalls...",
+    "uz": "2. Qanday joy"
+   },
+   {
+    "en": "You can buy fresh fruit and vegetables...",
+    "uz": "3. Nima sotiladi"
+   },
+   {
+    "en": "We taste... we bargain... it is cheaper than...",
+    "uz": "4. Xarid jarayoni"
+   },
+   {
+    "en": "It is full of life. It is part of our culture.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to describe **the bazaar** I often visit. It is the central bazaar in Urgench, and I go there every Sunday with my mother.\n\nIn the morning **it is crowded** and noisy. There are hundreds of **stalls** with everything you need: meat, bread, spices, clothes and kitchen things. But the most popular part is the place with **fresh fruit and vegetables**. In summer the melons from Khorezm are famous all over the country.\n\nThe **sellers** are very friendly. They **shout**, \"Come here! Very sweet melons!\" They often let you **taste** the fruit before you buy it. My mother always **bargains** with them. She asks the price, and then she says, \"It's too expensive. Can you make it cheaper?\" Usually they give a small discount.\n\nWe usually buy **a kilo of** meat, potatoes, onions, tomatoes and some fruit. The bazaar is **cheaper than** the supermarket, and the food is fresher. My job is to **carry heavy bags** to the car!\n\nI love **the smell of** fresh bread and spices there. **It is full of life**, and you can meet neighbours and friends. For us, the bazaar is not only a place to shop; it is **part of our culture**.",
+  "task": "Tez-tez boradigan bozoringiz haqida gapiring: nima sotiladi, kim bilan borasiz, nega odamlar u yerda xarid qiladi.",
+  "topic": 51,
+  "day": 51,
+  "minSeconds": 120
+ },
+ {
+  "title": "Helping Someone",
+  "uzTitle": "Kimgadir yordam berish",
+  "grammar": "Past Simple and Past Continuous: I was waiting when...",
+  "questions": [
+   "Describe a time when you helped someone. You should say: who you helped; what the problem was; what you did — and explain how you felt after helping."
+  ],
+  "vocab": [
+   {
+    "en": "I noticed",
+    "uz": "men payqadim"
+   },
+   {
+    "en": "look worried",
+    "uz": "xavotirda ko'rinmoq"
+   },
+   {
+    "en": "lost",
+    "uz": "yo'qolgan, adashgan"
+   },
+   {
+    "en": "ask what was wrong",
+    "uz": "nima bo'lganini so'ramoq"
+   },
+   {
+    "en": "offer to help",
+    "uz": "yordam taklif qilmoq"
+   },
+   {
+    "en": "find the way",
+    "uz": "yo'lni topmoq"
+   },
+   {
+    "en": "show someone around",
+    "uz": "kimgadir joylarni ko'rsatmoq"
+   },
+   {
+    "en": "call for help",
+    "uz": "yordam chaqirmoq"
+   },
+   {
+    "en": "it didn't take long",
+    "uz": "ko'p vaqt olmadi"
+   },
+   {
+    "en": "say thank you",
+    "uz": "rahmat aytmoq"
+   },
+   {
+    "en": "feel good",
+    "uz": "o'zini yaxshi his qilmoq"
+   },
+   {
+    "en": "a small thing",
+    "uz": "kichik narsa"
+   },
+   {
+    "en": "make a difference",
+    "uz": "o'zgarish yasamoq, foyda keltirmoq"
+   },
+   {
+    "en": "do the same",
+    "uz": "xuddi shunday qilmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a time when I helped someone.",
+    "uz": "1. Kirish: qachon"
+   },
+   {
+    "en": "I noticed a woman... She looked worried. She was lost.",
+    "uz": "2. Muammo nima edi"
+   },
+   {
+    "en": "I asked what was wrong and offered to help...",
+    "uz": "3. Nima qildim"
+   },
+   {
+    "en": "It didn't take long. She said thank you...",
+    "uz": "4. Natija"
+   },
+   {
+    "en": "I felt good. A small thing can make a difference.",
+    "uz": "5. Yakun: his-tuyg'u"
+   }
+  ],
+  "sample": "I'd like to talk about a time when I helped someone. It happened last spring near the bus station in Urgench.\n\nI was waiting for my bus when **I noticed** an old woman with a big bag. She was standing in the middle of the street and she **looked worried**. I thought she was **lost**.\n\nI went to her and **asked what was wrong**. She said she came from a village to visit her daughter in hospital, but she couldn't find the right hospital. Her phone was dead, so she couldn't call anyone.\n\nI **offered to help**. First, I **called for help** from my father, because he knows the city very well. He told me where the hospital was. It was only fifteen minutes on foot, so I decided to **show** her the way myself. I carried her bag and helped her **find the way**. On the way she told me about her grandchildren.\n\n**It didn't take long**. When we arrived, she **said thank you** many times and gave me some apples from her bag.\n\nI missed my bus, but I **felt good** all day. It was just **a small thing**, but I think small things can **make a difference**. I hope someone will **do the same** for my grandmother one day.",
+  "task": "Kimgadir yordam bergan vaqtingiz haqida gapiring: kim edi, muammo nima edi, nima qildingiz.",
+  "topic": 52,
+  "day": 52,
+  "minSeconds": 120
+ },
+ {
+  "title": "Next Weekend",
+  "uzTitle": "Keyingi dam olish kunlari",
+  "grammar": "be going to; Present Continuous for plans",
+  "questions": [
+   "Describe your plans for next weekend. You should say: what you are going to do; who you are going to see; where you are going to go — and explain why you are looking forward to it."
+  ],
+  "vocab": [
+   {
+    "en": "next weekend",
+    "uz": "keyingi dam olish kunlari"
+   },
+   {
+    "en": "I'm going to",
+    "uz": "men ... moqchiman"
+   },
+   {
+    "en": "I'm meeting",
+    "uz": "men ... bilan uchrashaman"
+   },
+   {
+    "en": "have a lie-in",
+    "uz": "uzoqroq uxlamoq"
+   },
+   {
+    "en": "catch up on",
+    "uz": "...ni to'ldirib olmoq"
+   },
+   {
+    "en": "go to the cinema",
+    "uz": "kinoga bormoq"
+   },
+   {
+    "en": "a birthday party",
+    "uz": "tug'ilgan kun ziyofati"
+   },
+   {
+    "en": "it depends on the weather",
+    "uz": "ob-havoga bog'liq"
+   },
+   {
+    "en": "if it rains",
+    "uz": "agar yomg'ir yog'sa"
+   },
+   {
+    "en": "stay in",
+    "uz": "uyda qolmoq"
+   },
+   {
+    "en": "book a table",
+    "uz": "stol band qilmoq"
+   },
+   {
+    "en": "I'm looking forward to",
+    "uz": "men ...ni intiqlik bilan kutyapman"
+   },
+   {
+    "en": "I can't wait",
+    "uz": "sabrim chidamayapti"
+   },
+   {
+    "en": "relax and recharge",
+    "uz": "dam olib, kuch to'plamoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Let me tell you about my plans for next weekend.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "On Saturday I'm going to have a lie-in and...",
+    "uz": "2. Shanba"
+   },
+   {
+    "en": "On Sunday I'm meeting... we are going to...",
+    "uz": "3. Yakshanba"
+   },
+   {
+    "en": "It depends on the weather. If it rains, I'll stay in.",
+    "uz": "4. Ob-havo rejasi"
+   },
+   {
+    "en": "I'm looking forward to it. I can't wait!",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "Let me tell you about my plans for **next weekend**. This week at school is very hard, so I really need a good rest.\n\nOn Saturday morning **I'm going to** **have a lie-in** until nine o'clock. After breakfast I'll help my mother at home for two hours. In the afternoon I want to **catch up on** my favourite series, because I missed three episodes.\n\nIn the evening my cousin is having **a birthday party**. My parents have already **booked a table** at a nice restaurant in the city centre. I bought a present for him last week: a book about cars.\n\nOn Sunday **I'm meeting** my two best friends. We're planning to **go to the cinema** to see a new action film, and then eat pizza. In the afternoon we want to play football in the park, but **it depends on the weather**. **If it rains**, we'll **stay in** and play computer games at my friend's house.\n\nI'm **looking forward to** the weekend very much. **I can't wait** to see my friends, because we didn't meet for two weeks. I think it will be a great chance to **relax and recharge** before a new week.",
+  "task": "Keyingi dam olish kunlari rejalaringiz haqida gapiring: nima qilasiz, kim bilan uchrashasiz, qayerga borasiz.",
+  "topic": 53,
+  "day": 53,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Famous Place in Uzbekistan",
+  "uzTitle": "O'zbekistondagi mashhur joy",
+  "grammar": "Passive: it was built; Present Perfect: I have been",
+  "questions": [
+   "Describe a famous place in Uzbekistan. You should say: where it is; what you can see there; when you visited it — and explain why tourists should visit it."
+  ],
+  "vocab": [
+   {
+    "en": "is famous for",
+    "uz": "... bilan mashhur"
+   },
+   {
+    "en": "an ancient city",
+    "uz": "qadimiy shahar"
+   },
+   {
+    "en": "historical buildings",
+    "uz": "tarixiy binolar"
+   },
+   {
+    "en": "city walls",
+    "uz": "shahar devorlari"
+   },
+   {
+    "en": "it was built",
+    "uz": "u qurilgan"
+   },
+   {
+    "en": "centuries ago",
+    "uz": "asrlar oldin"
+   },
+   {
+    "en": "tourists from all over the world",
+    "uz": "butun dunyodan sayyohlar"
+   },
+   {
+    "en": "a guide",
+    "uz": "gid, yo'lboshlovchi"
+   },
+   {
+    "en": "climb to the top",
+    "uz": "tepasiga chiqmoq"
+   },
+   {
+    "en": "the view from the top",
+    "uz": "tepadan ko'rinish"
+   },
+   {
+    "en": "souvenirs",
+    "uz": "esdalik buyumlari"
+   },
+   {
+    "en": "it feels like",
+    "uz": "... dek tuyuladi"
+   },
+   {
+    "en": "a must-see",
+    "uz": "albatta ko'rish kerak bo'lgan joy"
+   },
+   {
+    "en": "I'm proud that",
+    "uz": "...dan faxrlanaman"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a famous place in Uzbekistan: Khiva.",
+    "uz": "1. Kirish: qaysi joy"
+   },
+   {
+    "en": "It is an ancient city. It is famous for...",
+    "uz": "2. Qayerda, nima bilan mashhur"
+   },
+   {
+    "en": "There are historical buildings... city walls...",
+    "uz": "3. Nima ko'rish mumkin"
+   },
+   {
+    "en": "Last year I climbed to the top... the view was...",
+    "uz": "4. Mening tashrifim"
+   },
+   {
+    "en": "It is a must-see. I'm proud that...",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about a famous place in Uzbekistan: Khiva. It is only thirty kilometres from Urgench, so I have been there many times.\n\nKhiva **is an ancient city**, and it **is famous for** Itchan Kala, the old town inside the walls. There are about fifty **historical buildings** there: mosques, madrasahs, palaces and minarets. The **city walls** are about ten metres high and very thick. Many of these buildings **were built** **centuries ago**.\n\nEvery year **tourists from all over the world** come to Khiva. Last summer I went there with my class, and we had **a guide**. She told us interesting stories about khans and old traders.\n\nThe best part was when we **climbed to the top** of the Islam Khodja minaret. It was hard, with more than a hundred steps! But **the view from the top** was amazing: we could see the whole city with its blue domes. After that we bought small **souvenirs**, like a wooden box and a traditional hat.\n\nWhen you walk in Itchan Kala, **it feels like** you are in a fairy tale. I think Khiva is **a must-see** for every tourist. **I'm proud that** such a beautiful place is in my region.",
+  "task": "O'zbekistondagi mashhur joy haqida gapiring: qayerda, nima ko'rish mumkin, nega sayyohlar borishi kerak.",
+  "topic": 54,
+  "day": 54,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Wedding",
+  "uzTitle": "To'y",
+  "grammar": "Past Simple; Past Continuous",
+  "questions": [
+   "Describe a wedding you went to. You should say: whose wedding it was; where and when it was; what happened there — and explain what you liked about it."
+  ],
+  "vocab": [
+   {
+    "en": "get married",
+    "uz": "turmush qurmoq"
+   },
+   {
+    "en": "the bride",
+    "uz": "kelin"
+   },
+   {
+    "en": "the groom",
+    "uz": "kuyov"
+   },
+   {
+    "en": "guests",
+    "uz": "mehmonlar"
+   },
+   {
+    "en": "a wedding hall",
+    "uz": "to'yxona"
+   },
+   {
+    "en": "dress up",
+    "uz": "yasanmoq"
+   },
+   {
+    "en": "traditional music",
+    "uz": "an'anaviy musiqa"
+   },
+   {
+    "en": "dance",
+    "uz": "raqsga tushmoq"
+   },
+   {
+    "en": "a lot of food",
+    "uz": "juda ko'p ovqat"
+   },
+   {
+    "en": "give a speech",
+    "uz": "nutq so'zlamoq"
+   },
+   {
+    "en": "wish them happiness",
+    "uz": "ularga baxt tilamoq"
+   },
+   {
+    "en": "take pictures",
+    "uz": "suratga olmoq"
+   },
+   {
+    "en": "go on until",
+    "uz": "...gacha davom etmoq"
+   },
+   {
+    "en": "an unforgettable day",
+    "uz": "unutilmas kun"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about my cousin's wedding.",
+    "uz": "1. Kirish: kimning to'yi"
+   },
+   {
+    "en": "It was in a wedding hall... There were about 300 guests.",
+    "uz": "2. Qayerda, qachon"
+   },
+   {
+    "en": "The bride... the groom... we danced to traditional music.",
+    "uz": "3. To'yda nima bo'ldi"
+   },
+   {
+    "en": "My uncle gave a speech and wished them happiness.",
+    "uz": "4. Eng qiziq qismi"
+   },
+   {
+    "en": "It went on until midnight. It was an unforgettable day.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about my cousin's wedding. My cousin Aziz **got married** last September, and the whole family was very excited.\n\nThe wedding was in **a wedding hall** in the centre of Urgench. There were about three hundred **guests**: relatives, neighbours, friends and colleagues. Everybody **dressed up** in their best clothes. I wore a new suit for the first time!\n\n**The bride** looked beautiful in her long white dress, and **the groom** wore a dark blue suit. When they came into the hall, everybody stood up and clapped. Musicians played **traditional music**, and later young people **danced** to lazgi, the famous dance of Khorezm.\n\nThere was **a lot of food** on the tables: salads, fruit, shashlik and, of course, plov. During the evening my uncle **gave a speech**. He talked about family and love, and he **wished them happiness**. Some people cried, even my father!\n\nA photographer **took pictures** of all the guests with the couple. The party **went on until** midnight, and I was very tired but happy.\n\nI liked the wedding because the whole family was together and everybody was smiling. It was **an unforgettable day**.",
+  "task": "Borgan to'yingiz haqida gapiring: kimning to'yi, qayerda bo'ldi, nima bo'ldi.",
+  "topic": 55,
+  "day": 55,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Funny Day",
+  "uzTitle": "Kulgili kun",
+  "grammar": "Past Simple and Past Continuous",
+  "questions": [
+   "Describe a funny thing that happened to you. You should say: when and where it happened; who you were with; what happened — and explain why it was funny."
+  ],
+  "vocab": [
+   {
+    "en": "something funny",
+    "uz": "kulgili narsa"
+   },
+   {
+    "en": "it happened",
+    "uz": "bu sodir bo'ldi"
+   },
+   {
+    "en": "I was with",
+    "uz": "men ... bilan edim"
+   },
+   {
+    "en": "by mistake",
+    "uz": "adashib, xato qilib"
+   },
+   {
+    "en": "at first",
+    "uz": "avvaliga"
+   },
+   {
+    "en": "I didn't realise",
+    "uz": "men sezmadim"
+   },
+   {
+    "en": "everybody started laughing",
+    "uz": "hamma kula boshladi"
+   },
+   {
+    "en": "my face went red",
+    "uz": "yuzim qizarib ketdi"
+   },
+   {
+    "en": "embarrassed",
+    "uz": "xijolat bo'lgan"
+   },
+   {
+    "en": "laugh at myself",
+    "uz": "o'zimga kulmoq"
+   },
+   {
+    "en": "in the end",
+    "uz": "oxir-oqibat"
+   },
+   {
+    "en": "we still laugh about it",
+    "uz": "hali ham bunga kulamiz"
+   },
+   {
+    "en": "a good sense of humour",
+    "uz": "yaxshi yumor hissi"
+   },
+   {
+    "en": "it was so funny",
+    "uz": "shunaqa kulgili edi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to tell you about something funny that happened to me.",
+    "uz": "1. Kirish: qachon, qayerda"
+   },
+   {
+    "en": "I was with... at...",
+    "uz": "2. Kim bilan edim"
+   },
+   {
+    "en": "By mistake I... At first I didn't realise...",
+    "uz": "3. Nima bo'ldi"
+   },
+   {
+    "en": "Everybody started laughing. My face went red.",
+    "uz": "4. Odamlarning javobi"
+   },
+   {
+    "en": "In the end I laughed at myself. We still laugh about it.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to tell you about **something funny** that happened to me. **It happened** last winter at my uncle's birthday party.\n\n**I was with** my parents and my little sister. There were many guests, and the house was full of people. I was very hungry, so I went to the kitchen to get some bread.\n\nOn the table I saw a big beautiful cake. I thought it was a normal cake for tea, and I cut a big piece **by mistake**. **At first** **I didn't realise** what I did. I was eating my piece happily when my aunt came in. She looked at the cake and then at me. It was the birthday cake for my uncle, with his name on it!\n\nShe took the cake to the living room, and **everybody started laughing**, because half of his name was missing. **My face went red**, and I felt very **embarrassed**. I wanted to hide under the table.\n\nBut my uncle has **a good sense of humour**. He said, \"Don't worry! Now I'm two years younger.\" **In the end** I **laughed at myself** too.\n\n**It was so funny** that now, every year at his birthday, **we still laugh about it**.",
+  "task": "Siz bilan bo'lgan kulgili voqea haqida gapiring: qachon, qayerda, nima bo'ldi, nega kulgili edi.",
+  "topic": 56,
+  "day": 56,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Sport Event",
+  "uzTitle": "Sport tadbiri",
+  "grammar": "Past Simple; Past Continuous",
+  "questions": [
+   "Describe a sport event you watched. You should say: what event it was; where you watched it; who you watched it with — and explain why it was exciting."
+  ],
+  "vocab": [
+   {
+    "en": "a match",
+    "uz": "o'yin, uchrashuv"
+   },
+   {
+    "en": "the final",
+    "uz": "final"
+   },
+   {
+    "en": "watch it live",
+    "uz": "jonli tomosha qilmoq"
+   },
+   {
+    "en": "on the big screen",
+    "uz": "katta ekranda"
+   },
+   {
+    "en": "support",
+    "uz": "qo'llab-quvvatlamoq (muxlislik)"
+   },
+   {
+    "en": "the score was",
+    "uz": "hisob ... edi"
+   },
+   {
+    "en": "score a goal",
+    "uz": "gol urmoq"
+   },
+   {
+    "en": "in the last minute",
+    "uz": "so'nggi daqiqada"
+   },
+   {
+    "en": "the crowd went crazy",
+    "uz": "muxlislar jo'shib ketdi"
+   },
+   {
+    "en": "cheer",
+    "uz": "olqishlamoq"
+   },
+   {
+    "en": "win the cup",
+    "uz": "kubokni yutmoq"
+   },
+   {
+    "en": "a draw",
+    "uz": "durang"
+   },
+   {
+    "en": "nervous",
+    "uz": "asabiy, hayajonlangan"
+   },
+   {
+    "en": "the atmosphere was great",
+    "uz": "muhit ajoyib edi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a sport event I watched.",
+    "uz": "1. Kirish: qaysi tadbir"
+   },
+   {
+    "en": "We watched it live / on the big screen with...",
+    "uz": "2. Qayerda, kim bilan"
+   },
+   {
+    "en": "The score was... in the last minute...",
+    "uz": "3. O'yin qanday o'tdi"
+   },
+   {
+    "en": "The crowd went crazy. Everybody cheered.",
+    "uz": "4. Muxlislar"
+   },
+   {
+    "en": "The atmosphere was great.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about a sport event I watched last year. It was **the final** of the Uzbekistan football cup, and our local team, Khorezm, was playing.\n\nI didn't have a ticket to **watch it live** in the stadium, because it was in Tashkent. So my friends and I watched it **on the big screen** in a café in the city centre. The café was full of people, and everybody came to **support** our team.\n\nThe **match** started at seven o'clock. I was very **nervous**. In the first half the other team scored, and **the score was** one–nil. In the second half our team played better, and one of our players **scored a goal**. It was one–one, and everybody thought it was **a draw**.\n\nBut then, **in the last minute**, our young striker kicked the ball from very far, and it went into the net! **The crowd went crazy**. People jumped, shouted and **cheered**. A man I didn't know hugged me!\n\nOur team **won the cup** for the first time in many years. After the match people drove around the city with flags until late at night.\n\nI think it was exciting because we were all together. **The atmosphere was great**, and I will never forget that evening.",
+  "task": "Tomosha qilgan sport tadbiri haqida gapiring: qanday tadbir, qayerda, kim bilan, nega qiziqarli edi.",
+  "topic": 57,
+  "day": 57,
+  "minSeconds": 120
+ },
+ {
+  "title": "Life Without Technology",
+  "uzTitle": "Texnologiyasiz hayot",
+  "grammar": "Past Simple; could / couldn't",
+  "questions": [
+   "Describe a day when you had no internet or phone. You should say: when it happened; why you had no internet or phone; what you did instead — and explain how you felt about it."
+  ],
+  "vocab": [
+   {
+    "en": "the internet was down",
+    "uz": "internet ishlamay qoldi"
+   },
+   {
+    "en": "my phone broke",
+    "uz": "telefonim buzildi"
+   },
+   {
+    "en": "get bored",
+    "uz": "zerikmoq"
+   },
+   {
+    "en": "at first",
+    "uz": "avvaliga"
+   },
+   {
+    "en": "I didn't know what to do",
+    "uz": "nima qilishni bilmasdim"
+   },
+   {
+    "en": "instead",
+    "uz": "o'rniga"
+   },
+   {
+    "en": "board games",
+    "uz": "stol o'yinlari"
+   },
+   {
+    "en": "go outside",
+    "uz": "tashqariga chiqmoq"
+   },
+   {
+    "en": "talk face to face",
+    "uz": "yuzma-yuz gaplashmoq"
+   },
+   {
+    "en": "notice",
+    "uz": "sezmoq, payqamoq"
+   },
+   {
+    "en": "time went slowly",
+    "uz": "vaqt sekin o'tdi"
+   },
+   {
+    "en": "it was a nice change",
+    "uz": "yoqimli o'zgarish bo'ldi"
+   },
+   {
+    "en": "depend on",
+    "uz": "...ga bog'liq bo'lmoq"
+   },
+   {
+    "en": "from time to time",
+    "uz": "vaqti-vaqti bilan"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about a day when I had no internet.",
+    "uz": "1. Kirish: qachon"
+   },
+   {
+    "en": "The internet was down... At first I got bored.",
+    "uz": "2. Nima uchun"
+   },
+   {
+    "en": "Instead, we played board games... I went outside...",
+    "uz": "3. O'rniga nima qildim"
+   },
+   {
+    "en": "I noticed that... time went slowly",
+    "uz": "4. Nimani sezdim"
+   },
+   {
+    "en": "It was a nice change. We depend on phones too much.",
+    "uz": "5. Yakun"
+   }
+  ],
+  "sample": "I'd like to talk about a day when I had no internet. It happened last December, during a big storm. **The internet was down** in our whole neighbourhood for two days, and on the same day **my phone broke** because I dropped it.\n\n**At first** I felt strange. I usually check my messages every hour, and now I **didn't know what to do**. I **got bored** very quickly, and I walked around the house for an hour.\n\nThen my father brought out some old **board games**, and **instead** of watching videos we played together. We played chess and a card game, and my little brother won three times! In the afternoon I **went outside** and visited my friend next door. We **talked face to face** for a long time, not in a chat.\n\nIn the evening I read a book which I started months ago. I **noticed** that I was calmer than usual. The **time went slowly**, but in a good way.\n\nWhen the internet came back, I was happy, of course. But I understood that we **depend on** our phones too much. **It was a nice change**. Now I try to have a day without my phone **from time to time**, usually on Sundays.",
+  "task": "Internet yoki telefonsiz o'tgan kuningiz haqida gapiring: nima bo'ldi, o'rniga nima qildingiz, qanday his qildingiz.",
+  "topic": 58,
+  "day": 58,
+  "minSeconds": 120
+ },
+ {
+  "title": "Me Then and Now",
+  "uzTitle": "Men avval va hozir",
+  "grammar": "used to; Present Perfect; comparatives",
+  "questions": [
+   "Describe how you have changed in the last few years. You should say: what you were like before; what you are like now; what made you change — and explain what you want to change in the future."
+  ],
+  "vocab": [
+   {
+    "en": "a few years ago",
+    "uz": "bir necha yil oldin"
+   },
+   {
+    "en": "I used to be",
+    "uz": "men ... edim (avval)"
+   },
+   {
+    "en": "shy",
+    "uz": "uyatchan"
+   },
+   {
+    "en": "these days",
+    "uz": "hozirgi kunda"
+   },
+   {
+    "en": "more confident",
+    "uz": "o'ziga ko'proq ishongan"
+   },
+   {
+    "en": "I have changed a lot",
+    "uz": "men ancha o'zgardim"
+   },
+   {
+    "en": "grow up",
+    "uz": "ulg'aymoq"
+   },
+   {
+    "en": "take responsibility",
+    "uz": "mas'uliyatni o'z zimmasiga olmoq"
+   },
+   {
+    "en": "make new friends",
+    "uz": "yangi do'stlar orttirmoq"
+   },
+   {
+    "en": "thanks to",
+    "uz": "...sharofati bilan"
+   },
+   {
+    "en": "I still",
+    "uz": "men hali ham"
+   },
+   {
+    "en": "I'd like to become",
+    "uz": "men ... bo'lishni xohlardim"
+   },
+   {
+    "en": "step by step",
+    "uz": "qadam-baqadam"
+   },
+   {
+    "en": "I believe in myself",
+    "uz": "o'zimga ishonaman"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to talk about how I have changed.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "A few years ago I used to be shy...",
+    "uz": "2. Avval qanday edim"
+   },
+   {
+    "en": "These days I am more confident...",
+    "uz": "3. Hozir qanday"
+   },
+   {
+    "en": "Thanks to... I grew up and took responsibility.",
+    "uz": "4. Nima o'zgartirdi"
+   },
+   {
+    "en": "I'd like to become... step by step. I believe in myself.",
+    "uz": "5. Kelajak va yakun"
+   }
+  ],
+  "sample": "I'd like to talk about how **I have changed a lot** in the last few years.\n\n**A few years ago** I was a very different person. **I used to be** very **shy**. In class I never raised my hand, even when I knew the answer. I didn't like meeting new people, and I spent most of my free time alone with my phone. My English was very weak too.\n\n**These days** I am much **more confident**. I answer questions in class, and last month I gave a presentation in English in front of thirty students. I also **make new friends** easily now.\n\nWhat made me change? First, I **grew up**. When my father started working in another city, I had to **take responsibility** at home and help my mother. Second, **thanks to** my English teacher and this speaking practice, I am not afraid to speak any more. Every day I recorded my voice, and slowly it became easier.\n\nOf course, **I still** have problems. Sometimes I am lazy, and I want to manage my time better. In the future **I'd like to become** a doctor, and I know it will be hard. But I will go **step by step**. Now **I believe in myself**, and that is the biggest change.",
+  "task": "So'nggi yillarda qanday o'zgarganingiz haqida gapiring: avval qanday edingiz, hozir qandaysiz, kelajakda nimani o'zgartirmoqchisiz.",
+  "topic": 59,
+  "day": 59,
+  "minSeconds": 120
+ },
+ {
+  "title": "A Photo I Like",
+  "uzTitle": "Yoqtirgan suratim",
+  "grammar": "Present Continuous for describing pictures; Past Simple",
+  "questions": [
+   "Describe a photo you like. You should say: what is in the photo; when and where it was taken; who took it — and explain why this photo is special to you."
+  ],
+  "vocab": [
+   {
+    "en": "a photo",
+    "uz": "surat, rasm"
+   },
+   {
+    "en": "it was taken",
+    "uz": "u olingan (suratga)"
+   },
+   {
+    "en": "in the background",
+    "uz": "orqa fonda"
+   },
+   {
+    "en": "in the front",
+    "uz": "old tomonda"
+   },
+   {
+    "en": "on the left",
+    "uz": "chap tomonda"
+   },
+   {
+    "en": "on the right",
+    "uz": "o'ng tomonda"
+   },
+   {
+    "en": "smile",
+    "uz": "jilmaymoq"
+   },
+   {
+    "en": "look happy",
+    "uz": "baxtli ko'rinmoq"
+   },
+   {
+    "en": "frame",
+    "uz": "ramka"
+   },
+   {
+    "en": "hang it on the wall",
+    "uz": "devorga osmoq"
+   },
+   {
+    "en": "bring back memories",
+    "uz": "xotiralarni qaytarmoq"
+   },
+   {
+    "en": "whenever I look at it",
+    "uz": "har safar qaraganimda"
+   },
+   {
+    "en": "the whole family",
+    "uz": "butun oila"
+   },
+   {
+    "en": "priceless",
+    "uz": "bebaho"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to describe a photo I really like.",
+    "uz": "1. Kirish"
+   },
+   {
+    "en": "It was taken... at...",
+    "uz": "2. Qachon, qayerda"
+   },
+   {
+    "en": "In the front... on the left... in the background...",
+    "uz": "3. Suratda nima bor"
+   },
+   {
+    "en": "It is in a frame. We hung it on the wall.",
+    "uz": "4. Qayerda turadi"
+   },
+   {
+    "en": "It brings back memories. It is priceless.",
+    "uz": "5. Yakun: nega qadrli"
+   }
+  ],
+  "sample": "I'd like to describe **a photo** I really like. **It was taken** three years ago at my grandparents' house in the village, on the first day of Navruz.\n\nIn the photo you can see **the whole family**: my grandparents, my parents, my uncles, my aunts and all the cousins. There are twenty-two people! My grandparents are sitting **in the front** on two chairs. My grandmother is wearing a colourful scarf. I am standing **on the left**, next to my older brother, and my little cousins are sitting on the ground **on the right**. **In the background** you can see our old house and a big apricot tree with white flowers.\n\nMy uncle took the photo with his camera. Before he pressed the button, he told a joke, so everybody started to **smile**. We all **look happy** and relaxed.\n\nLater my mother printed the photo, put it in a wooden **frame**, and we **hung it on the wall** in our living room.\n\nThis photo is special because my grandfather died a year later. **Whenever I look at it**, I remember his kind voice and his stories. It **brings back memories** of a warm, happy day. For me, this photo is **priceless**.",
+  "task": "Sizga yoqadigan bir surat haqida gapiring: unda nima bor, qachon olingan, nega qadrli.",
+  "topic": 60,
+  "day": 60,
+  "minSeconds": 120
+ }
+]

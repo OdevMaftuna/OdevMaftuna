@@ -7,7 +7,7 @@
  *
  * Papkada: speaking.json (har biri: topic, title, uzTitle, grammar, questions, vocab, phrases, sample).
  * Kurs bo'lmasa — yaratiladi. Har bir mavzu — bitta kunlik dars: faqat Speaking bo'limi
- * (20 ta ovozli javob, har biri kamida 1 daqiqa) + mavzu so'zlari bilan 4 ta gap.
+ * (20 ta ovozli javob, har biri kamida minSeconds — standart 60 soniya) + mavzu so'zlari bilan 4 ta gap.
  * Ochilish: har kuni 07:00, muddat: ertasi kuni 03:00 (Toshkent vaqti) — Beginner darslari bilan bir xil.
  */
 import fs from "node:fs";
@@ -75,7 +75,7 @@ const base = Date.parse(`${start}T02:00:00Z`); // 07:00 Toshkent
 const rows = topics.map((t, i) => ({
   course_id: course.id,
   title: undated ? `Speaking ${i + 1}: ${t.title}` : `${i + 1}-kun · Speaking: ${t.title}`,
-  instructions: `${undated ? "Mavzu" : "Bugungi dars"}. Speaking: “${t.title}” (${t.uzTitle}) — 20 ta ovozli javob, har biri kamida 1 daqiqa. Mavzu so'zlari bilan 4 ta gap.`,
+  instructions: `${undated ? "Mavzu" : "Bugungi dars"}. Speaking: “${t.title}” (${t.uzTitle}) — 20 ta ovozli javob, har biri kamida ${Math.round((t.minSeconds ?? 60) / 60)} daqiqa. Mavzu so'zlari bilan 4 ta gap.`,
   submission_type: "text",
   rubric: "",
   max_score: 100,
@@ -100,7 +100,7 @@ const rows = topics.map((t, i) => ({
       sampleAudio: null,
       sentenceWords: [0, 2, 4, 6].map((j) => t.vocab[j]).filter(Boolean),
       required: 20,
-      minSeconds: 60,
+      minSeconds: t.minSeconds ?? 60,
     },
   },
 }));
