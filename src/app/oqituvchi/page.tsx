@@ -49,6 +49,11 @@ export default async function TeacherDashboard() {
   const onRoad = trips.filter((t) => t.count > 0);
   const todayN = trips.filter((t) => t.today).length;
   const atRisk = trips.filter((t) => t.count > 0 && !t.today).length;
+  // Bir oilaga mansub kurslar (masalan, "Logistika Beginner", "Logistika Elementary") — bitta kartada, ichida darajalar.
+  const FAMILIES = ["Logistika"];
+  const familyOf = (name: string) => FAMILIES.find((f) => name.startsWith(`${f} `)) ?? null;
+  const families = FAMILIES.map((name) => ({ name, items: courses.filter((c) => familyOf(c.name) === name) })).filter((f) => f.items.length);
+  const single = courses.filter((c) => !familyOf(c.name));
   const n = <T extends { course_id: string | null }>(rows: T[] | null, id: string) => (rows ?? []).filter((r) => r.course_id === id).length;
 
   return (
@@ -138,14 +143,54 @@ export default async function TeacherDashboard() {
       ) : null}
 
       <ul className="grid gap-3 sm:grid-cols-2">
-        {courses.map((c) => {
+        {families.map((f) => {
+          const stat = (id: string) => ({
+            a: n(assignments as { course_id: string }[] | null, id),
+            s: n(students as { course_id: string | null }[] | null, id),
+          });
+          const total = f.items.reduce((t, c) => ({ a: t.a + stat(c.id).a, s: t.s + stat(c.id).s }), { a: 0, s: 0 });
+          return (
+            <li key={f.name} className="stagger order-last">
+              <div className={`${card} flex h-full flex-col gap-3 p-4`}>
+                <div className="flex items-start justify-between gap-2">
+                  <div>
+                    <p className="text-lg font-semibold tracking-tight">🚚 {f.name}</p>
+                    <p className="text-xs text-neutral-500">
+                      {f.items.length} ta daraja · {total.a} ta vazifa · {total.s} o‘quvchi
+                    </p>
+                  </div>
+                  <Badge tone="brand">Speaking</Badge>
+                </div>
+                <ul className="mt-auto space-y-1.5">
+                  {f.items.map((c) => {
+                    const st = stat(c.id);
+                    return (
+                      <li key={c.id}>
+                        <Link
+                          href={`/oqituvchi/kurs/${c.id}`}
+                          className="flex items-center justify-between gap-2 rounded-lg bg-neutral-50 px-3 py-2 text-sm transition hover:bg-brand-50"
+                        >
+                          <b>{c.name.slice(f.name.length + 1)}</b>
+                          <span className="text-xs tabular-nums text-neutral-500">
+                            {st.a} vazifa · {st.s} o‘quvchi →
+                          </span>
+                        </Link>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            </li>
+          );
+        })}
+        {single.map((c) => {
           const info = LEVEL_INFO[c.name];
           const g = topics.filter((t) => t.course_id === c.id && t.kind === "grammar").length;
           const v = topics.filter((t) => t.course_id === c.id && t.kind === "vocab").length;
           const a = n(assignments as { course_id: string }[] | null, c.id);
           const s = n(students as { course_id: string | null }[] | null, c.id);
           return (
-            <li key={c.id} className="stagger" style={{ "--i": courses.indexOf(c) } as React.CSSProperties}>
+            <li key={c.id} className="stagger" style={{ "--i": single.indexOf(c) } as React.CSSProperties}>
               <TiltCard>
               <Link
                 href={`/oqituvchi/kurs/${c.id}`}
