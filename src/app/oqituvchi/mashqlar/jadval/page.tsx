@@ -195,11 +195,13 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
           ) : !students.length ? (
             <p className="text-sm text-neutral-500">Guruhda saytda hisobi bor o‘quvchi yo‘q.</p>
           ) : (
-            <div className="overflow-x-auto rounded-2xl border border-white/[0.08] bg-[#121a17]">
-              <table className="w-full border-collapse text-[12px]">
-                <thead>
-                  <tr className="bg-white/[0.03]">
-                    <th rowSpan={2} className="sticky left-0 z-10 min-w-[150px] bg-[#16201c] px-2 py-2 text-left align-bottom font-black">
+            /* Jadval sahifa kengligidan chiqib, butun ekran bo'ylab yoyiladi — hamma ustun bir qarashda ko'rinsin. */
+            <div className="relative left-1/2 w-[calc(100vw-24px)] -translate-x-1/2">
+            <div className="max-h-[calc(100vh-120px)] overflow-auto rounded-2xl border border-white/[0.08] bg-[#121a17]">
+              <table className="w-full border-collapse text-[13px]">
+                <thead className="sticky top-0 z-20 bg-[#16201c] shadow-[0_1px_0_rgba(255,255,255,.08)]">
+                  <tr className="bg-[#16201c]">
+                    <th rowSpan={2} className="sticky left-0 z-30 min-w-[190px] bg-[#16201c] px-3 py-2 text-left align-bottom font-black">
                       O‘quvchi
                     </th>
                     {units.map((u) => (
@@ -214,11 +216,11 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
                       O‘rtacha
                     </th>
                   </tr>
-                  <tr className="bg-white/[0.03]">
+                  <tr className="bg-[#16201c]">
                     {topics.map((t, i) => {
                       const first = i === 0 || topics[i - 1].unit !== t.unit;
                       return (
-                        <th key={t.id} title={`${t.title} — ${t.title_uz}`} className={`min-w-[52px] px-1 py-1 text-center font-bold ${first ? "border-l border-white/[0.08]" : ""}`}>
+                        <th key={t.id} title={`${t.title} — ${t.title_uz}`} className={`min-w-[60px] px-1.5 py-1.5 text-center font-bold ${first ? "border-l border-white/[0.08]" : ""}`}>
                           {isWriting ? (
                             <span className="block whitespace-nowrap">{t.code}</span>
                           ) : (
@@ -242,8 +244,8 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
                     const cov = Math.round((done.length / topics.length) * 100);
                     return (
                       <tr key={s.id} className="border-t border-white/[0.05]">
-                        <td className="sticky left-0 z-10 bg-[#121a17] px-2 py-1.5">
-                          <Link href={`/oqituvchi/chat/${s.id}`} className="block max-w-[180px] truncate font-bold hover:text-[#7ddc5a]">
+                        <td className="sticky left-0 z-10 bg-[#121a17] px-3 py-2">
+                          <Link href={`/oqituvchi/chat/${s.id}`} className="block max-w-[220px] truncate font-bold hover:text-[#7ddc5a]">
                             {s.name}
                           </Link>
                         </td>
@@ -254,7 +256,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
                           return (
                             <td key={t.id} className={`px-0.5 py-1 text-center ${first ? "border-l border-white/[0.06]" : ""}`}>
                               {c?.pct != null ? (
-                                <span title={tip} className={`inline-block min-w-[40px] rounded-md px-1 py-0.5 font-black tabular-nums ${bg(c.pct)}`} style={{ color: tone(c.pct) }}>
+                                <span title={tip} className={`inline-block min-w-[48px] rounded-md px-1.5 py-1 font-black tabular-nums ${bg(c.pct)}`} style={{ color: tone(c.pct) }}>
                                   {c.pct}%
                                 </span>
                               ) : c?.started ? (
@@ -280,6 +282,7 @@ export default async function PracticeTablePage({ searchParams }: { searchParams
                   })}
                 </tbody>
               </table>
+            </div>
             </div>
           )}
           <p className="text-[11px] text-neutral-500">

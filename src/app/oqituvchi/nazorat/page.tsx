@@ -27,6 +27,7 @@ function GroupTable({ g }: { g: HistoryGroup }) {
   const missedTotal = g.students.reduce((t, s) => t + s.missed, 0);
   const lateTotal = g.students.reduce((t, s) => t + s.late, 0);
   return (
+    <div className="relative left-1/2 w-[calc(100vw-24px)] -translate-x-1/2">
     <section id={g.groupId} className="scroll-mt-24 rounded-[22px] border border-white/[0.08] bg-[#121a17] p-4">
       <div className="flex flex-wrap items-start justify-between gap-2">
         <div className="min-w-0">
@@ -52,11 +53,11 @@ function GroupTable({ g }: { g: HistoryGroup }) {
       ) : !g.students.length ? (
         <p className="mt-3 text-xs text-neutral-500">Guruhda saytda hisobi bor o‘quvchi yo‘q.</p>
       ) : (
-        <div className="mt-3 overflow-x-auto rounded-xl border border-white/[0.06]">
-          <table className="w-full border-collapse text-[12px]">
-            <thead>
-              <tr className="bg-white/[0.03]">
-                <th className="sticky left-0 z-10 min-w-[150px] bg-[#16201c] px-2 py-2 text-left font-black">O‘quvchi</th>
+        <div className="mt-3 max-h-[calc(100vh-120px)] overflow-auto rounded-xl border border-white/[0.06]">
+          <table className="w-full border-collapse text-[13px]">
+            <thead className="sticky top-0 z-20 bg-[#16201c] shadow-[0_1px_0_rgba(255,255,255,.08)]">
+              <tr className="bg-[#16201c]">
+                <th className="sticky left-0 z-30 min-w-[150px] bg-[#16201c] px-2 py-2 text-left font-black">O‘quvchi</th>
                 {g.days.map((d) => {
                   const l = dayLabel(d.date);
                   const dp = pctOf(d.done + d.late, d.total);
@@ -120,6 +121,7 @@ function GroupTable({ g }: { g: HistoryGroup }) {
       )}
       {g.noAccount.length ? <p className="mt-2 text-[11px] text-[#ff9a9a]/80">⛔ Saytda hisobi yo‘q: {g.noAccount.join(", ")}</p> : null}
     </section>
+    </div>
   );
 }
 
