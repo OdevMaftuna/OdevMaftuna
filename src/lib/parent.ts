@@ -46,6 +46,20 @@ export type ParentDay = {
 
 export type ParentCourse = { name: string; level: string | null; text: string | null; lessons: number; levels?: string[] };
 
+export type ParentWeek = { start: string; total: number; done: number; avg: number | null; acc: number | null };
+export type SkillGrowth = { label: string; items: number; first: number | null; best: number | null };
+
+export type ParentProgress = {
+  /** Oxirgi 8 hafta (eskisi birinchi): bajarilgan vazifalar, o'rtacha baho, test aniqligi. */
+  weeks: ParentWeek[];
+  /** Oxirgi 14 kun va undan oldingi 14 kun o'rtacha bahosi. */
+  trend: { prev: number | null; cur: number | null };
+  /** Mashqlar va writing: birinchi urinish → eng yaxshi natija (foizda). */
+  skills: SkillGrowth[];
+  /** Kurs bo'yicha yo'l: topshirilgan darslar / kursdagi hamma darslar. */
+  path: { course: string; level: string | null; done: number; total: number }[];
+};
+
 export type ParentReport = {
   name: string;
   groups: { name: string; teacher: string | null }[];
@@ -57,6 +71,7 @@ export type ParentReport = {
   /** O'z tezligida ishlanadigan (sanasiz) darslar, masalan speaking: topshirilgan / jami. */
   selfPaced: { done: number; total: number } | null;
   lastActive: string | null;
+  progress: ParentProgress;
   /** Hisoblangan payt (sahifa shu vaqtga nisbatan "… oldin" deb yozadi). */
   now: number;
 };
@@ -95,7 +110,7 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
         .from("assignments")
         .select("id, title, course_id, publish_at, due_at, max_score")
         .in("course_id", courseIds)
-        .gte("due_at", new Date(now - 32 * DAY - maxShift).toISOString())
+        .gte("due_at", new Date(now - 58 * DAY - maxShift).toISOString())
         .order("due_at")
         .limit(2000)
     : { data: [] };
@@ -195,6 +210,78 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
   const times = [u?.user?.last_sign_in_at, lastSub?.submitted_at, lastPrac?.updated_at].filter((x): x is string => Boolean(x));
   const lastActive = times.length ? times.reduce((a, b) => (Date.parse(a) > Date.parse(b) ? a : b)) : null;
 
+  // ---------- O'SISH: haftalar, trend, ko'nikmalar, kurs yo'li ----------
+  const avg = (xs: number[]) => (xs.length ? Math.round(xs.reduce((t, x) => t + x, 0) / xs.length) : null);
+  const weeks: ParentWeek[] = [];
+  for (let i = 7; i >= 0; i--) {
+    const to = now - i * 7 * DAY;
+    const from = to - 7 * DAY;
+    const list = closed.filter((a) => Date.parse(a.due_at) > from && Date.parse(a.due_at) <= to);
+    const p = list.map(pctOf).filter((x): x is number => x != null);
+    const c = list.map(counts).filter((x) => x.total);
+    const ct = c.reduce((t, x) => t + (x.total ?? 0), 0);
+    weeks.push({
+      start: tashkentDate(from + DAY),
+      total: list.length,
+      done: list.filter((a) => statusOf(a) !== "missed").length,
+      avg: p.length ? Math.round(p.reduce((t, x) => t + x, 0) / p.length) : null,
+      acc: ct ? Math.round((c.reduce((t, x) => t + (x.correct ?? 0), 0) / ct) * 100) : null,
+    });
+  }
+  const avgIn = (from: number, to: number) => {
+    // Bajarilmagan vazifa 0% hisoblanadi — o'sish halol ko'rinsin.
+    const vals = closed
+      .filter((a) => Date.parse(a.due_at) > from && Date.parse(a.due_at) <= to)
+      .map((a) => (statusOf(a) === "missed" ? 0 : pctOf(a)))
+      .filter((x): x is number => x != null);
+    return avg(vals);
+  };
+  const trend = { prev: avgIn(now - 28 * DAY, now - 14 * DAY), cur: avgIn(now - 14 * DAY, now) };
+
+  const [{ data: pRaw }, { data: wRaw }, { data: allSubs }] = await Promise.all([
+    admin.from("practice_attempts").select("history, best_score, total, checked_count, practice_topics(kind)").eq("student_id", studentId).gt("checked_count", 0),
+    admin.from("writing_attempts").select("history, score, checked_count").eq("student_id", studentId).gt("checked_count", 0),
+    admin.from("submissions").select("assignment_id, assignments!inner(course_id)").eq("student_id", studentId).limit(5000),
+  ]);
+  const KIND: Record<string, string> = { grammar: "Grammatika", vocab: "Lug‘at", phrasal: "Phrasal verbs", reading: "Reading" };
+  const skills: SkillGrowth[] = [];
+  type PA = { history: { score?: number; total?: number }[] | null; best_score: number | null; total: number | null; practice_topics: { kind: string } | null };
+  const byKind = new Map<string, { first: number[]; best: number[] }>();
+  for (const a of (pRaw ?? []) as unknown as PA[]) {
+    const kind = a.practice_topics?.kind ?? "grammar";
+    const h = Array.isArray(a.history) ? a.history : [];
+    const tot = h[0]?.total || a.total || 0;
+    if (!tot) continue;
+    const b = byKind.get(kind) ?? { first: [], best: [] };
+    b.first.push(((h[0]?.score ?? a.best_score ?? 0) / tot) * 100);
+    b.best.push(((a.best_score ?? h[0]?.score ?? 0) / (a.total || tot)) * 100);
+    byKind.set(kind, b);
+  }
+  for (const k of ["grammar", "vocab", "phrasal", "reading"]) {
+    const b = byKind.get(k);
+    if (b) skills.push({ label: KIND[k], items: b.first.length, first: avg(b.first), best: avg(b.best) });
+  }
+  type WA = { history: { score?: number }[] | null; score: number | null };
+  const wl = (wRaw ?? []) as WA[];
+  if (wl.length) {
+    const first = wl.map((w) => (Array.isArray(w.history) && w.history[0]?.score != null ? Number(w.history[0].score) : Number(w.score ?? 0)) * 10);
+    const best = wl.map((w) => Math.max(Number(w.score ?? 0), ...(Array.isArray(w.history) ? w.history.map((x) => Number(x.score ?? 0)) : [])) * 10);
+    skills.push({ label: "Writing (xat yozish)", items: wl.length, first: avg(first), best: avg(best) });
+  }
+
+  const doneByCourse = new Map<string, number>();
+  for (const s of (allSubs ?? []) as unknown as { assignments: { course_id: string } | null }[]) {
+    const c = s.assignments?.course_id;
+    if (c) doneByCourse.set(c, (doneByCourse.get(c) ?? 0) + 1);
+  }
+  const cName = new Map(cList.map((c) => [c.id, c.name]));
+  const path = courseIds
+    .filter((id) => cName.has(id) && (lessonsOf.get(id) ?? 0) > 0)
+    .map((id) => {
+      const name = cName.get(id)!;
+      return { course: name, level: LEVEL_INFO[name]?.level ?? null, done: Math.min(doneByCourse.get(id) ?? 0, lessonsOf.get(id) ?? 0), total: lessonsOf.get(id) ?? 0 };
+    });
+
   return {
     name: (profile.full_name as string) || "O‘quvchi",
     groups: groups.map((g) => ({ name: g.name, teacher: g.teacher_id ? (tName.get(g.teacher_id) ?? null) : null })),
@@ -204,6 +291,7 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
     month,
     selfPaced: selfPacedList.length ? { done: selfPacedList.filter((a) => subBy.has(a.id)).length, total: selfPacedList.length } : null,
     lastActive,
+    progress: { weeks, trend, skills, path },
     now,
   };
 }
