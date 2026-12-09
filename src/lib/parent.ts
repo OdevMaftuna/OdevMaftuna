@@ -228,6 +228,8 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
       acc: ct ? Math.round((c.reduce((t, x) => t + (x.correct ?? 0), 0) / ct) * 100) : null,
     });
   }
+  // Guruh boshlanishidan oldingi bo'sh haftalarni grafikka chiqarmaymiz.
+  while (weeks.length > 1 && !weeks[0].total) weeks.shift();
   const avgIn = (from: number, to: number) => {
     // Bajarilmagan vazifa 0% hisoblanadi — o'sish halol ko'rinsin.
     const vals = closed
