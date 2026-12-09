@@ -1,6 +1,7 @@
 import "server-only";
 import { randomBytes } from "node:crypto";
 import { tashkentDate } from "@/lib/daily-history";
+import { LEVEL_INFO } from "@/lib/practice/data";
 import { loadGroupShifts, shiftDates } from "@/lib/schedule";
 import { createAdminClient } from "@/lib/supabase/admin";
 
@@ -38,13 +39,20 @@ export type ParentDay = {
   title: string;
   status: "done" | "late" | "missed" | "open";
   pct: number | null;
+  /** Avtomatik tekshiriladigan savollar: to'g'ri / jami (xatolar = jami − to'g'ri). */
+  correct: number | null;
+  total: number | null;
 };
+
+export type ParentCourse = { name: string; level: string | null; text: string | null; lessons: number; levels?: string[] };
 
 export type ParentReport = {
   name: string;
   groups: { name: string; teacher: string | null }[];
-  today: { title: string; status: "done" | "late" | "waiting" | "missed"; pct: number | null; dueAt: string } | null;
+  today: { title: string; status: "done" | "late" | "waiting" | "missed"; pct: number | null; dueAt: string; correct: number | null; total: number | null } | null;
+  /** Oxirgi 30 kundagi hamma kunlik vazifalar (yangisi birinchi). */
   week: ParentDay[];
+  courses: ParentCourse[];
   month: { total: number; done: number; late: number; missed: number; avg: number | null };
   /** O'z tezligida ishlanadigan (sanasiz) darslar, masalan speaking: topshirilgan / jami. */
   selfPaced: { done: number; total: number } | null;
@@ -97,12 +105,13 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
   const selfPacedList = ((aRaw ?? []) as A[]).filter((a) => !isDaily(a));
 
   const ids = [...new Set([...daily.map((a) => a.id), ...selfPacedList.map((a) => a.id)])];
-  type S = { assignment_id: string; submitted_at: string | null; ai_score: number | null; teacher_score: number | null };
+  type Part = { correct?: number; total?: number } | undefined;
+  type S = { assignment_id: string; submitted_at: string | null; ai_score: number | null; teacher_score: number | null; lesson_result: { auto?: Part; listening?: Part } | null };
   const subs: S[] = [];
   for (let i = 0; i < ids.length; i += 200) {
     const { data } = await admin
       .from("submissions")
-      .select("assignment_id, submitted_at, ai_score, teacher_score")
+      .select("assignment_id, submitted_at, ai_score, teacher_score, lesson_result")
       .eq("student_id", studentId)
       .in("assignment_id", ids.slice(i, i + 200));
     subs.push(...((data ?? []) as S[]));
@@ -112,6 +121,13 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
     const s = subBy.get(a.id);
     const v = s ? (s.teacher_score ?? s.ai_score) : null;
     return v == null ? null : Math.round((Number(v) / (a.max_score || 100)) * 100);
+  };
+  /** Test savollari: to'g'ri / jami (reading/takrorlash testi + listening). */
+  const counts = (a: A): { correct: number | null; total: number | null } => {
+    const r = subBy.get(a.id)?.lesson_result;
+    const parts = [r?.auto, r?.listening].filter((x): x is { correct?: number; total?: number } => Boolean(x && x.total));
+    if (!parts.length) return { correct: null, total: null };
+    return { correct: parts.reduce((t, x) => t + (x.correct ?? 0), 0), total: parts.reduce((t, x) => t + (x.total ?? 0), 0) };
   };
   const statusOf = (a: A): ParentDay["status"] => {
     const s = subBy.get(a.id);
@@ -125,16 +141,42 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
   const todayInfo = cur
     ? (() => {
         const st = statusOf(cur);
-        return { title: cur.title, status: st === "open" ? ("waiting" as const) : st, pct: pctOf(cur), dueAt: cur.due_at };
+        return { title: cur.title, status: st === "open" ? ("waiting" as const) : st, pct: pctOf(cur), dueAt: cur.due_at, ...counts(cur) };
       })()
     : null;
 
   const closed = daily.filter((a) => Date.parse(a.due_at) <= now);
-  const weekFrom = tashkentDate(now - 7 * DAY);
   const week = closed
-    .filter((a) => tashkentDate(Date.parse(a.due_at)) >= weekFrom)
-    .map((a) => ({ date: tashkentDate(Date.parse(a.due_at)), title: a.title, status: statusOf(a), pct: pctOf(a) }))
+    .filter((a) => Date.parse(a.due_at) >= now - 30 * DAY)
+    .map((a) => ({ date: tashkentDate(Date.parse(a.due_at)), title: a.title, status: statusOf(a), pct: pctOf(a), ...counts(a) }))
     .reverse();
+
+  // Markaz kurslari (ota-onalarga namoyish): yashirin bo'lmaganlari, Logistika darajalari bitta qatorda.
+  const { data: cRaw } = await admin.from("courses").select("id, name, is_hidden").eq("is_hidden", false).order("sort_order");
+  const cList = (cRaw ?? []) as { id: string; name: string }[];
+  const lessonsOf = new Map<string, number>(
+    await Promise.all(
+      cList.map(async (c) => {
+        const { count } = await admin.from("assignments").select("id", { count: "exact", head: true }).eq("course_id", c.id);
+        return [c.id, count ?? 0] as const;
+      }),
+    ),
+  );
+  const courses: ParentCourse[] = [];
+  for (const c of cList) {
+    const fam = c.name.startsWith("Logistika ") ? "Logistika" : null;
+    if (fam) {
+      const ex = courses.find((x) => x.name === "Logistika (speaking)");
+      const lvl = c.name.slice(fam.length + 1);
+      if (ex) {
+        ex.levels!.push(lvl);
+        ex.lessons += lessonsOf.get(c.id) ?? 0;
+      } else courses.push({ name: "Logistika (speaking)", level: null, text: "Ish uchun ingliz tilida gapirish: har kuni mavzu, ovozli javoblar, namuna javob", lessons: lessonsOf.get(c.id) ?? 0, levels: [lvl] });
+      continue;
+    }
+    const info = LEVEL_INFO[c.name];
+    courses.push({ name: c.name, level: info?.level ?? null, text: info?.text ?? null, lessons: lessonsOf.get(c.id) ?? 0 });
+  }
   const monthList = closed.filter((a) => Date.parse(a.due_at) >= now - 30 * DAY);
   const mPcts = monthList.map(pctOf).filter((x): x is number => x != null);
   const month = {
@@ -158,6 +200,7 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
     groups: groups.map((g) => ({ name: g.name, teacher: g.teacher_id ? (tName.get(g.teacher_id) ?? null) : null })),
     today: todayInfo,
     week,
+    courses,
     month,
     selfPaced: selfPacedList.length ? { done: selfPacedList.filter((a) => subBy.has(a.id)).length, total: selfPacedList.length } : null,
     lastActive,

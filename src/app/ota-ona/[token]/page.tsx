@@ -69,6 +69,12 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             ) : (
               <p className="mt-1 text-sm text-neutral-400">Baho tez orada chiqadi.</p>
             )}
+            {t.total ? (
+              <p className="mt-1 text-sm text-neutral-300">
+                Test savollari: <b className="text-white">{t.total}</b> tadan <b className="text-[#7ddc5a]">{t.correct}</b> tasi to‘g‘ri ·{" "}
+                <b className={t.total - (t.correct ?? 0) ? "text-[#ff8a8a]" : "text-[#7ddc5a]"}>{t.total - (t.correct ?? 0)} ta xato</b>
+              </p>
+            ) : null}
           </div>
         ) : t.status === "waiting" ? (
           <div className="mt-2">
@@ -92,16 +98,27 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
 
       {/* OXIRGI 7 KUN */}
       <section className="rounded-2xl border border-white/[0.08] bg-[#121a17] p-5">
-        <p className="text-xs font-bold text-neutral-500">OXIRGI 7 KUN</p>
+        <p className="text-xs font-bold text-neutral-500">VAZIFALAR — OXIRGI 30 KUN</p>
+        {r.week.some((d) => d.status === "missed") ? (
+          <p className="mt-2 rounded-xl bg-[#D03B3B]/15 px-3 py-2 text-sm text-[#ff9a9a]">
+            ❌ Bajarilmagan: <b>{r.week.filter((d) => d.status === "missed").length} ta vazifa</b> — ro‘yxatda qizil bilan belgilangan.
+          </p>
+        ) : null}
         {r.week.length ? (
           <ul className="mt-3 space-y-2">
             {r.week.map((d, i) => {
               const s = STATUS[d.status];
               return (
-                <li key={i} className="flex items-center justify-between gap-3 rounded-xl bg-white/[0.04] px-3 py-2.5">
+                <li key={i} className={`flex items-center justify-between gap-3 rounded-xl px-3 py-2.5 ${d.status === "missed" ? "bg-[#D03B3B]/10" : "bg-white/[0.04]"}`}>
                   <div className="min-w-0">
                     <p className="text-sm font-bold">{dayLabel(d.date)}</p>
                     <p className="truncate text-[11px] text-neutral-500">{d.title}</p>
+                    {d.total ? (
+                      <p className="text-[11px] text-neutral-400">
+                        {d.total} ta savoldan {d.correct} tasi to‘g‘ri ·{" "}
+                        <span className={d.total - (d.correct ?? 0) ? "text-[#ff9a9a]" : "text-[#7ddc5a]"}>{d.total - (d.correct ?? 0)} ta xato</span>
+                      </p>
+                    ) : null}
                   </div>
                   <div className="shrink-0 text-right">
                     <p className="text-sm font-black" style={{ color: s.color }}>
@@ -118,7 +135,7 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             })}
           </ul>
         ) : (
-          <p className="mt-2 text-sm text-neutral-400">Oxirgi 7 kunda kunlik vazifa bo‘lmagan.</p>
+          <p className="mt-2 text-sm text-neutral-400">Oxirgi 30 kunda kunlik vazifa bo‘lmagan.</p>
         )}
       </section>
 
@@ -149,6 +166,28 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
             🎙 Speaking mavzulari: <b>{r.selfPaced.done}</b> / {r.selfPaced.total} tasi topshirilgan
           </p>
         ) : null}
+      </section>
+
+      {/* KURSLARIMIZ */}
+      <section className="rounded-2xl border border-[#7ddc5a]/25 bg-gradient-to-br from-[#14231b] to-[#121a17] p-5">
+        <p className="text-xs font-bold text-[#7ddc5a]">📚 NSP LANGUAGE CENTER KURSLARI</p>
+        <p className="mt-1 text-sm text-neutral-300">Ingliz tili, kimyo, biologiya va turk tili. Saytimizdagi ingliz tili kurslari:</p>
+        <ul className="mt-3 space-y-2">
+          {r.courses.map((c) => (
+            <li key={c.name} className="rounded-xl bg-white/[0.04] px-3 py-2.5">
+              <div className="flex items-center justify-between gap-2">
+                <b className="text-sm">{c.name}</b>
+                {c.level ? <span className="rounded-full bg-[#7ddc5a]/15 px-2 py-0.5 text-[11px] font-black text-[#7ddc5a]">{c.level}</span> : null}
+              </div>
+              {c.text ? <p className="text-xs text-neutral-400">{c.text}</p> : null}
+              <p className="mt-0.5 text-[11px] text-neutral-500">
+                {c.levels ? `Darajalar: ${c.levels.join(", ")} · ` : ""}
+                {c.lessons ? `${c.lessons} ta dars` : "Tez orada"} · AI tekshiruvi, ovozli speaking, kunlik nazorat
+              </p>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-3 text-xs text-neutral-400">Boshqa farzandingizni ham yozdirmoqchimisiz? O‘qituvchiga murojaat qiling.</p>
       </section>
 
       <p className="pb-4 text-center text-[11px] text-neutral-600">
