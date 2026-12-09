@@ -25,3 +25,6 @@ export function pickCourse(courses: Course[], value: string | string[] | undefin
   if (!id || !z.uuid().safeParse(id).success) return null;
   return courses.find((c) => c.id === id) ?? null;
 }
+
+/** Faqat speaking kurslari (Logistika darajalari): kurs sahifasida faqat "Speaking" bo'limi ko'rinadi. */
+export const isSpeakingCourse = (name: string) => name.startsWith("Logistika ");

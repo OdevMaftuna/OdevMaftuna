@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { z } from "zod";
 import { Badge, card } from "@/components/ui";
 import { requireStudent } from "@/lib/auth";
-import { loadCourses } from "@/lib/courses";
+import { loadCourses, isSpeakingCourse } from "@/lib/courses";
 import { COURSE_ACCESS_PRICE, loadMyCourseAccess } from "@/lib/course-access";
 import { formatSom, loadPaymentSettings } from "@/lib/paid-tests";
 import { LEVEL_INFO, loadMyProgress, loadTopics } from "@/lib/practice/data";
@@ -88,6 +88,7 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
   const ph = count("phrasal");
   const rd = count("reading");
   const info = LEVEL_INFO[course.name];
+  const speakingOnly = isSpeakingCourse(course.name);
   const writingDone =
     course.name === WRITING_COURSE ? [...(await loadMyWriting(profile.id)).values()].filter((a) => a.status === "checked").length : 0;
 
@@ -131,9 +132,9 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         {canHomework ? (
           <SectionCard
             href={`/oquvchi/vazifalar?kurs=${id}`}
-            icon="📅"
-            title="Homework"
-            text="A daily lesson: reading, listening, speaking. Has a deadline."
+            icon={speakingOnly ? "🎙" : "📅"}
+            title={speakingOnly ? "Speaking" : "Homework"}
+            text={speakingOnly ? "Topic cards: read the card, learn the phrases, listen to the sample answer and record your voice 20 times. No deadline." : "A daily lesson: reading, listening, speaking. Has a deadline."}
             meta={todo > 0 ? `${todo} task(s) waiting` : "All submitted"}
           />
         ) : (
@@ -150,13 +151,15 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
         {lock ? (
           <SectionCard
             href={`/oquvchi/kurs/${id}#ochish`}
-            icon="📅"
-            title="Homework 🔒"
-            text="A daily lesson: reading, listening, speaking — opens after you unlock the course."
+            icon={speakingOnly ? "🎙" : "📅"}
+            title={speakingOnly ? "Speaking 🔒" : "Homework 🔒"}
+            text={speakingOnly ? "Topic cards with voice recordings — open after you unlock the course." : "A daily lesson: reading, listening, speaking — opens after you unlock the course."}
             meta="Locked"
             disabled
           />
         ) : null}
+        {speakingOnly ? null : (
+        <>
         <SectionCard
           href={`/oquvchi/kurs/${id}/lugat`}
           icon="📚"
@@ -173,6 +176,8 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
           meta={g.total ? (lock ? `${g.total} topics · 🔒 preview` : `${g.total} topics · ${g.done} done`) : "Coming soon"}
           disabled={!g.total}
         />
+        </>
+        )}
         {course.name === WRITING_COURSE ? (
           <SectionCard
             href="/oquvchi/writing"

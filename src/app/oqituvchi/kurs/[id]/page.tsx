@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { z } from "zod";
 import { Badge, card } from "@/components/ui";
 import { requireTeacher } from "@/lib/auth";
-import { loadCourses } from "@/lib/courses";
+import { loadCourses, isSpeakingCourse } from "@/lib/courses";
 import { LEVEL_INFO, loadTopics } from "@/lib/practice/data";
 import { createClient } from "@/lib/supabase/server";
 import { PaidTestsCard } from "@/components/paid-tests-card";
@@ -80,6 +80,17 @@ export default async function TeacherCoursePage({ params }: { params: Promise<{ 
           course="Pre-Intermediate"
         />
       ) : null}
+      {isSpeakingCourse(course.name) ? (
+        <div className="space-y-3">
+          <SectionCard
+            href={`/oqituvchi/vazifalar?kurs=${id}`}
+            icon="🎙"
+            title="Speaking"
+            text="Har bir mavzu: topic card, iboralar va namuna javob. O‘quvchi 20 ta ovozli javob yozadi. “Ko‘rish” bilan mavzuni ko‘rasiz."
+            meta={assignments ? `${assignments} ta mavzu · ${open ?? 0} tasi ochilgan` : "Hali mavzu yo‘q"}
+          />
+        </div>
+      ) : (
       <div className="space-y-3">
         <SectionCard
           href={`/oqituvchi/vazifalar?kurs=${id}`}
@@ -110,6 +121,7 @@ export default async function TeacherCoursePage({ params }: { params: Promise<{ 
           meta={ph ? `${ph} ta to‘plam` : "Hali yo‘q"}
         />
       </div>
+      )}
     </section>
   );
 }
