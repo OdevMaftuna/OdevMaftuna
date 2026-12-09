@@ -8,6 +8,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { isSupportTeacher } from "@/lib/support";
 import { GroupGrid } from "../group-grid";
 import { StartDateCard } from "./start-date";
+import { ParentLinks } from "./parent-links";
 
 export const metadata: Metadata = { title: "Guruh checklisti" };
 
@@ -60,6 +61,7 @@ export default async function GroupPage({ params }: { params: Promise<{ id: stri
       {group.course_id ? (
         <StartDateCard groupId={group.id} startDate={group.start_date} scheduleStart={scheduleStart} canEdit={me.isAdmin} preview={preview} />
       ) : null}
+      <ParentLinks groupId={group.id} />
       <GroupGrid groupId={group.id} title={group.name} units={group.units} testUnits={testUnits} current={group.current_unit} members={members} accounts={accounts} canManage={me.isAdmin || (await isSupportTeacher(me.id))} />
     </section>
   );
