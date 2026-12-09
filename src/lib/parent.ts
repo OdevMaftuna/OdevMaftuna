@@ -1,0 +1,166 @@
+import "server-only";
+import { randomBytes } from "node:crypto";
+import { tashkentDate } from "@/lib/daily-history";
+import { loadGroupShifts, shiftDates } from "@/lib/schedule";
+import { createAdminClient } from "@/lib/supabase/admin";
+
+/**
+ * OTA-ONA SAHIFASI (0026). Har bir o'quvchiga bitta maxsus havola: /ota-ona/<token>.
+ * Ota-ona parolsiz kiradi va farzandining bugungi vazifasi, oxirgi 7 kun, oylik natija
+ * va saytga oxirgi kirishini ko'radi. Ma'lumot faqat server orqali (service role) o'qiladi.
+ */
+
+const DAY = 86_400_000;
+
+/** O'quvchining ota-ona havolasi tokeni: bo'lsa — o'sha, bo'lmasa yangisi yaratiladi. */
+export async function ensureParentToken(studentId: string, createdBy: string): Promise<string | null> {
+  const admin = createAdminClient();
+  const { data: cur } = await admin.from("parent_links").select("token").eq("student_id", studentId).maybeSingle();
+  if (cur?.token) return cur.token as string;
+  const token = randomBytes(18).toString("base64url");
+  const { error } = await admin.from("parent_links").insert({ token, student_id: studentId, created_by: createdBy });
+  if (error) {
+    // Bir vaqtda ikki marta bosilgan bo'lsa — birinchisini qaytaramiz.
+    const { data: again } = await admin.from("parent_links").select("token").eq("student_id", studentId).maybeSingle();
+    return (again?.token as string | undefined) ?? null;
+  }
+  return token;
+}
+
+/** Eski havolani bekor qilib, yangisini beradi (havola begona qo'lga tushsa). */
+export async function renewParentToken(studentId: string, createdBy: string): Promise<string | null> {
+  await createAdminClient().from("parent_links").delete().eq("student_id", studentId);
+  return ensureParentToken(studentId, createdBy);
+}
+
+export type ParentDay = {
+  date: string;
+  title: string;
+  status: "done" | "late" | "missed" | "open";
+  pct: number | null;
+};
+
+export type ParentReport = {
+  name: string;
+  groups: { name: string; teacher: string | null }[];
+  today: { title: string; status: "done" | "late" | "waiting" | "missed"; pct: number | null; dueAt: string } | null;
+  week: ParentDay[];
+  month: { total: number; done: number; late: number; missed: number; avg: number | null };
+  /** O'z tezligida ishlanadigan (sanasiz) darslar, masalan speaking: topshirilgan / jami. */
+  selfPaced: { done: number; total: number } | null;
+  lastActive: string | null;
+  /** Hisoblangan payt (sahifa shu vaqtga nisbatan "… oldin" deb yozadi). */
+  now: number;
+};
+
+export async function loadParentReport(token: string): Promise<ParentReport | null> {
+  if (!/^[A-Za-z0-9_-]{16,64}$/.test(token)) return null;
+  const admin = createAdminClient();
+  const { data: link } = await admin.from("parent_links").select("student_id").eq("token", token).maybeSingle();
+  if (!link) return null;
+  const studentId = link.student_id as string;
+  const now = Date.now();
+
+  const [{ data: profile }, { data: members }, shifts, { data: u }] = await Promise.all([
+    admin.from("profiles").select("full_name, course_id").eq("id", studentId).maybeSingle(),
+    admin.from("group_members").select("group_id, class_groups(id, name, course_id, teacher_id)").eq("student_id", studentId).eq("status", "approved"),
+    loadGroupShifts(),
+    admin.auth.admin.getUserById(studentId),
+  ]);
+  if (!profile) return null;
+  type G = { id: string; name: string; course_id: string | null; teacher_id: string | null };
+  const groups = ((members ?? []) as unknown as { class_groups: G | null }[]).map((m) => m.class_groups).filter((g): g is G => Boolean(g));
+  const teacherIds = [...new Set(groups.map((g) => g.teacher_id).filter((x): x is string => Boolean(x)))];
+  const { data: teachers } = teacherIds.length ? await admin.from("profiles").select("id, full_name").in("id", teacherIds) : { data: [] };
+  const tName = new Map(((teachers ?? []) as { id: string; full_name: string }[]).map((t) => [t.id, t.full_name]));
+
+  // Kurs → siljish (guruh boshlanish sanasi). Guruh bo'lmasa — profildagi kurs, siljishsiz.
+  const courseShift = new Map<string, number>();
+  for (const g of groups) if (g.course_id && !courseShift.has(g.course_id)) courseShift.set(g.course_id, shifts.get(g.id) ?? 0);
+  if (!courseShift.size && profile.course_id) courseShift.set(profile.course_id as string, 0);
+  const courseIds = [...courseShift.keys()];
+
+  type A = { id: string; title: string; course_id: string; publish_at: string; due_at: string; max_score: number | null };
+  const maxShift = Math.max(0, ...courseShift.values());
+  const { data: aRaw } = courseIds.length
+    ? await admin
+        .from("assignments")
+        .select("id, title, course_id, publish_at, due_at, max_score")
+        .in("course_id", courseIds)
+        .gte("due_at", new Date(now - 32 * DAY - maxShift).toISOString())
+        .order("due_at")
+        .limit(2000)
+    : { data: [] };
+  const all = ((aRaw ?? []) as A[]).map((a) => shiftDates(a, courseShift.get(a.course_id) ?? 0)).filter((a) => Date.parse(a.publish_at) <= now);
+  const isDaily = (a: A) => Date.parse(a.due_at) - Date.parse(a.publish_at) <= 3 * DAY;
+  const daily = all.filter(isDaily);
+  const selfPacedList = ((aRaw ?? []) as A[]).filter((a) => !isDaily(a));
+
+  const ids = [...new Set([...daily.map((a) => a.id), ...selfPacedList.map((a) => a.id)])];
+  type S = { assignment_id: string; submitted_at: string | null; ai_score: number | null; teacher_score: number | null };
+  const subs: S[] = [];
+  for (let i = 0; i < ids.length; i += 200) {
+    const { data } = await admin
+      .from("submissions")
+      .select("assignment_id, submitted_at, ai_score, teacher_score")
+      .eq("student_id", studentId)
+      .in("assignment_id", ids.slice(i, i + 200));
+    subs.push(...((data ?? []) as S[]));
+  }
+  const subBy = new Map(subs.map((s) => [s.assignment_id, s]));
+  const pctOf = (a: A) => {
+    const s = subBy.get(a.id);
+    const v = s ? (s.teacher_score ?? s.ai_score) : null;
+    return v == null ? null : Math.round((Number(v) / (a.max_score || 100)) * 100);
+  };
+  const statusOf = (a: A): ParentDay["status"] => {
+    const s = subBy.get(a.id);
+    if (s) return s.submitted_at && Date.parse(s.submitted_at) > Date.parse(a.due_at) ? "late" : "done";
+    return Date.parse(a.due_at) > now ? "open" : "missed";
+  };
+
+  // Bugun: hozir ochiq vazifa, bo'lmasa muddati bugun tugagani.
+  const today = tashkentDate(now);
+  const cur = daily.find((a) => Date.parse(a.due_at) > now) ?? [...daily].reverse().find((a) => tashkentDate(Date.parse(a.due_at)) === today) ?? null;
+  const todayInfo = cur
+    ? (() => {
+        const st = statusOf(cur);
+        return { title: cur.title, status: st === "open" ? ("waiting" as const) : st, pct: pctOf(cur), dueAt: cur.due_at };
+      })()
+    : null;
+
+  const closed = daily.filter((a) => Date.parse(a.due_at) <= now);
+  const weekFrom = tashkentDate(now - 7 * DAY);
+  const week = closed
+    .filter((a) => tashkentDate(Date.parse(a.due_at)) >= weekFrom)
+    .map((a) => ({ date: tashkentDate(Date.parse(a.due_at)), title: a.title, status: statusOf(a), pct: pctOf(a) }))
+    .reverse();
+  const monthList = closed.filter((a) => Date.parse(a.due_at) >= now - 30 * DAY);
+  const mPcts = monthList.map(pctOf).filter((x): x is number => x != null);
+  const month = {
+    total: monthList.length,
+    done: monthList.filter((a) => statusOf(a) === "done").length,
+    late: monthList.filter((a) => statusOf(a) === "late").length,
+    missed: monthList.filter((a) => statusOf(a) === "missed").length,
+    avg: mPcts.length ? Math.round(mPcts.reduce((t, x) => t + x, 0) / mPcts.length) : null,
+  };
+
+  // Oxirgi faollik: kirish, topshiriq yoki mashq — eng kechi.
+  const [{ data: lastSub }, { data: lastPrac }] = await Promise.all([
+    admin.from("submissions").select("submitted_at").eq("student_id", studentId).order("submitted_at", { ascending: false }).limit(1).maybeSingle(),
+    admin.from("practice_attempts").select("updated_at").eq("student_id", studentId).order("updated_at", { ascending: false }).limit(1).maybeSingle(),
+  ]);
+  const times = [u?.user?.last_sign_in_at, lastSub?.submitted_at, lastPrac?.updated_at].filter((x): x is string => Boolean(x));
+  const lastActive = times.length ? times.reduce((a, b) => (Date.parse(a) > Date.parse(b) ? a : b)) : null;
+
+  return {
+    name: (profile.full_name as string) || "O‘quvchi",
+    groups: groups.map((g) => ({ name: g.name, teacher: g.teacher_id ? (tName.get(g.teacher_id) ?? null) : null })),
+    today: todayInfo,
+    week,
+    month,
+    selfPaced: selfPacedList.length ? { done: selfPacedList.filter((a) => subBy.has(a.id)).length, total: selfPacedList.length } : null,
+    lastActive,
+    now,
+  };
+}

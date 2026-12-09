@@ -50,6 +50,8 @@ export async function updateSession(request: NextRequest) {
   };
 
   const path = request.nextUrl.pathname;
+  // Ota-ona sahifasi hammaga ochiq: kirish maxsus havoladagi token bilan tekshiriladi.
+  if (isUnder(path, ROUTES.parent)) return response;
 
   // getClaims() tokenning imzosini tekshiradi (cookie'ga ko'r-ko'rona ishonmaydi) va kerak bo'lsa
   // sessiyani yangilaydi. Imzo kalitlari keshlangani uchun odatda tarmoqqa chiqmaydi — getUser()dan ancha tez.

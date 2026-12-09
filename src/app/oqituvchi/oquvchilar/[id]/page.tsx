@@ -10,6 +10,7 @@ import { loadPracticeInsights, loadTestInsights } from "@/lib/student-insights";
 import { finalScore, loadStudentProgress } from "@/lib/teacher-data";
 import { PracticeInsights, TestInsights } from "./insights";
 import { StudentActions } from "../student-actions";
+import { ParentLinkButton } from "../parent-link";
 
 export const metadata: Metadata = { title: "O‘quvchi rivoji" };
 
@@ -70,6 +71,7 @@ export default async function StudentProgressPage({
               isActive={student.is_active}
               canDeactivate={me.isAdmin}
             />
+            <ParentLinkButton studentId={id} name={student.full_name || "Farzandingiz"} />
             <Link href="/oqituvchi/oquvchilar" className={btn.secondary}>
               O‘quvchilarga qaytish
             </Link>

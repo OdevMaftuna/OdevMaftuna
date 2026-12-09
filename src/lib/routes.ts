@@ -5,6 +5,8 @@ export const ROUTES = {
   changePassword: "/parol",
   teacher: "/oqituvchi",
   student: "/oquvchi",
+  /** Ota-ona sahifasi: /ota-ona/<token> — parolsiz, maxsus havola orqali. */
+  parent: "/ota-ona",
 } as const;
 
 export type Role = "teacher" | "student";
