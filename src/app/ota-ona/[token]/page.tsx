@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { formatDateTime } from "@/lib/datetime";
 import { loadParentReport, type ParentDay, type ParentProgress } from "@/lib/parent";
+import { AccuracyStrip, Gauge, PeriodChart, PeriodSummary, PracticeChart, UnitsBoard, monthLabel, tone, weekLabel } from "./dashboard";
+import { PeriodTabs } from "./tabs";
 
 export const metadata: Metadata = { title: "Farzandim natijalari" };
 // Har safar yangi ma'lumot: ota-ona sahifani ochganda bugungi holat ko'rinsin.
@@ -13,7 +15,6 @@ const dayLabel = (iso: string) => {
   const d = new Date(`${iso}T12:00:00Z`);
   return `${d.getUTCDate()}-${MONTHS[d.getUTCMonth()]}, ${WEEK[d.getUTCDay()].toLowerCase()}`;
 };
-const tone = (p: number) => (p >= 80 ? "#7ddc5a" : p >= 50 ? "#FAB219" : "#ff8a8a");
 
 const STATUS: Record<ParentDay["status"], { icon: string; text: string; color: string }> = {
   done: { icon: "✅", text: "Bajardi", color: "#7ddc5a" },
@@ -26,63 +27,6 @@ const short = (iso: string) => {
   const d = new Date(`${iso}T12:00:00Z`);
   return `${d.getUTCDate()}-${MONTHS[d.getUTCMonth()].slice(0, 3)}`;
 };
-
-/** Haftama-hafta: ustun — o'rtacha baho, nuqtali chiziq — bajarilgan vazifalar foizi. */
-function WeeklyChart({ weeks }: { weeks: ParentProgress["weeks"] }) {
-  const W = 320, H = 175, L = 26, R = 8, T = 16, B = 132;
-  const slot = (W - L - R) / weeks.length;
-  const y = (v: number) => B - ((B - T) * v) / 100;
-  const done = weeks.map((w, i) => (w.total ? { x: L + slot * i + slot / 2, y: y((w.done / w.total) * 100) } : null));
-  const line = done.filter((p): p is { x: number; y: number } => Boolean(p));
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} className="w-full" role="img" aria-label="Haftalik natijalar grafigi">
-      {[0, 50, 100].map((v) => (
-        <g key={v}>
-          <line x1={L} x2={W - R} y1={y(v)} y2={y(v)} stroke="#ffffff" strokeOpacity={v ? 0.08 : 0.2} />
-          <text x={L - 4} y={y(v) + 3} fontSize="8" fill="#737373" textAnchor="end">
-            {v}%
-          </text>
-        </g>
-      ))}
-      {weeks.map((w, i) => {
-        const x = L + slot * i + slot * 0.2;
-        const bw = slot * 0.6;
-        return (
-          <g key={i}>
-            {w.avg != null ? (
-              <>
-                <rect x={x} y={y(w.avg)} width={bw} height={Math.max(1, B - y(w.avg))} rx="3" fill={tone(w.avg)} fillOpacity="0.85" />
-                <text x={x + bw / 2} y={y(w.avg) - 3} fontSize="8.5" fontWeight="800" fill={tone(w.avg)} textAnchor="middle">
-                  {w.avg}
-                </text>
-              </>
-            ) : (
-              <text x={x + bw / 2} y={B - 4} fontSize="8" fill="#525252" textAnchor="middle">
-                —
-              </text>
-            )}
-            <text x={x + bw / 2} y={B + 12} fontSize="7.5" fill="#a3a3a3" textAnchor="middle">
-              {short(w.start)}
-            </text>
-            <text x={x + bw / 2} y={B + 22} fontSize="7" fill="#737373" textAnchor="middle">
-              {w.total ? `${w.done}/${w.total}` : ""}
-            </text>
-          </g>
-        );
-      })}
-      {line.length > 1 ? <polyline points={line.map((p) => `${p.x},${p.y}`).join(" ")} fill="none" stroke="#ffffff" strokeOpacity="0.7" strokeWidth="1.5" strokeDasharray="3 3" /> : null}
-      {line.map((p, i) => (
-        <circle key={i} cx={p.x} cy={p.y} r="2.6" fill="#ffffff" />
-      ))}
-      <g fontSize="8" fill="#a3a3a3">
-        <rect x={L} y={H - 12} width="8" height="8" rx="2" fill="#7ddc5a" />
-        <text x={L + 12} y={H - 5}>o‘rtacha baho</text>
-        <circle cx={L + 92} cy={H - 8} r="3" fill="#ffffff" />
-        <text x={L + 99} y={H - 5}>bajarilgan vazifalar %</text>
-      </g>
-    </svg>
-  );
-}
 
 /** Kunma-kun natija chizig'i + yo'nalish (trend) chizig'i. Bajarilmagan kun = 0%, qizil nuqta. */
 function DailyChart({ days }: { days: ParentDay[] }) {
@@ -154,6 +98,36 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
   const first = r.name.split(" ")[0];
   const t = r.today;
   const idleDays = r.lastActive ? Math.floor((r.now - Date.parse(r.lastActive)) / 86_400_000) : null;
+  const p = r.progress;
+
+  // Shkalalar uchun: oxirgi 30 kun + guruh kursidagi mavzular.
+  const sumKind = (k: "grammar" | "vocab") =>
+    p.units.reduce((a, u) => ({ done: a.done + u.totals[k].done, mastered: a.mastered + u.totals[k].mastered, total: a.total + u.totals[k].total }), { done: 0, mastered: 0, total: 0 });
+  const gram = sumKind("grammar");
+  const vocab = sumKind("vocab");
+  const doneRate = r.month.total ? Math.round(((r.month.done + r.month.late) / r.month.total) * 100) : null;
+
+  const periodPanel = (data: typeof p.weeks, label: (s: string) => string, unit: string, name: string) => (
+    <>
+      <PeriodSummary data={data} name={name} />
+      <div>
+        <p className="text-sm font-bold">Vazifalar: o‘rtacha baho va bajarilish</p>
+        <p className="text-[11px] text-neutral-500">Ustun — o‘rtacha baho, oq nuqta — vazifalarning necha foizi bajarilgani, ostida — bajarilgan / jami.</p>
+        <PeriodChart data={data} label={label} unit={unit} />
+      </div>
+      <div>
+        <p className="text-sm font-bold">Ishlangan grammatika va lug‘at mavzulari</p>
+        <p className="text-[11px] text-neutral-500">Har {unit === "w" ? "hafta" : "oy"} nechta mavzu bo‘yicha mashq tekshirtirgani.</p>
+        <PracticeChart data={data} label={label} />
+      </div>
+      {data.some((w) => w.acc != null) ? (
+        <div>
+          <p className="text-sm font-bold">Test savollarida to‘g‘ri javoblar</p>
+          <AccuracyStrip data={data} label={label} />
+        </div>
+      ) : null}
+    </>
+  );
 
   return (
     <main className="mx-auto w-full max-w-xl space-y-4 px-4 py-6 text-white">
@@ -211,11 +185,45 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
         <span className="text-2xl">{idleDays == null || idleDays >= 3 ? "⚠️" : "🟢"}</span>
       </section>
 
+      {/* DASHBOARD: SHKALALAR + HAFTALIK / OYLIK */}
+      <section className="space-y-4 rounded-3xl border border-white/[0.08] bg-gradient-to-b from-[#15201b] to-[#121a17] p-5">
+        <div>
+          <p className="text-xs font-bold text-neutral-500">📊 {first.toUpperCase()}NING KO‘RSATKICHLARI</p>
+          <p className="text-[11px] text-neutral-500">Strelka yashil zonada bo‘lsa — juda yaxshi, sariqda — o‘rtacha, qizilda — e’tibor kerak.</p>
+        </div>
+        <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+          <Gauge value={doneRate} label="Vazifa bajarish" sub={r.month.total ? `30 kunda ${r.month.done + r.month.late}/${r.month.total}` : "30 kunda vazifa yo‘q"} />
+          <Gauge value={r.month.avg} label="O‘rtacha baho" sub="oxirgi 30 kun" />
+          <Gauge value={r.month.acc} label="Test aniqligi" sub="to‘g‘ri javoblar ulushi" />
+          {gram.total ? <Gauge value={Math.round((gram.done / gram.total) * 100)} color="#60a5fa" label="Grammatika" sub={`${gram.done}/${gram.total} mavzu ishlangan`} /> : null}
+          {vocab.total ? <Gauge value={Math.round((vocab.done / vocab.total) * 100)} color="#c084fc" label="Lug‘at" sub={`${vocab.done}/${vocab.total} mavzu ishlangan`} /> : null}
+          {p.trend.cur != null ? <Gauge value={p.trend.cur} label="Oxirgi 2 hafta" sub={p.trend.prev != null ? `oldin: ${p.trend.prev}%` : "bajarilmagan = 0%"} /> : null}
+        </div>
+
+        <PeriodTabs
+          tabs={[
+            { key: "w", label: "📅 Haftalik", content: periodPanel(p.weeks, weekLabel, "w", "shu hafta") },
+            { key: "m", label: "🗓 Oylik", content: periodPanel(p.months, monthLabel, "m", "shu oy") },
+          ]}
+        />
+      </section>
+
+      {/* UNITLAR: GRAMMATIKA VA LUG'AT */}
+      {p.units.length ? (
+        <section className="space-y-5 rounded-3xl border border-white/[0.08] bg-[#121a17] p-5">
+          <div>
+            <p className="text-xs font-bold text-neutral-500">📘 UNITLAR: GRAMMATIKA VA LUG‘AT</p>
+            <p className="text-[11px] text-neutral-500">Guruh kursidagi har bir mavzu: qaysilarini ishlagan, qaysilarini o‘zlashtirgan (80%+) va qaysilari hali ishlanmagan. Unitni bosib ochsangiz, mavzular ro‘yxati chiqadi.</p>
+          </div>
+          {p.units.map((u) => (
+            <UnitsBoard key={u.course} data={u} />
+          ))}
+        </section>
+      ) : null}
+
       {/* O'SISH VA PROGRESS */}
       {(() => {
-        const p = r.progress;
         const v = verdict(p, first);
-        const hasWeeks = p.weeks.some((w) => w.total);
         return (
           <section className="space-y-4 rounded-3xl border border-white/[0.08] bg-[#121a17] p-5">
             <p className="text-xs font-bold text-neutral-500">📈 {first.toUpperCase()}NING O‘SISHI</p>
@@ -226,38 +234,11 @@ export default async function ParentPage({ params }: { params: Promise<{ token: 
               <p className="mt-0.5 text-sm text-neutral-300">{v.text}</p>
             </div>
 
-            {hasWeeks ? (
-              <div>
-                <p className="text-sm font-bold">Haftama-hafta natija (8 hafta)</p>
-                <p className="text-[11px] text-neutral-500">Ustun — o‘sha haftadagi o‘rtacha baho, oq nuqta — vazifalarning necha foizi bajarilgani.</p>
-                <WeeklyChart weeks={p.weeks} />
-              </div>
-            ) : null}
-
             {r.week.filter((d) => d.status === "missed" || d.pct != null).length >= 2 ? (
               <div>
                 <p className="text-sm font-bold">Kunma-kun natija (30 kun)</p>
                 <p className="text-[11px] text-neutral-500">Uzuq chiziq — umumiy yo‘nalish: yashil bo‘lsa o‘smoqda, qizil bo‘lsa pasaymoqda. Qizil nuqta — bajarilmagan kun.</p>
                 <DailyChart days={r.week} />
-              </div>
-            ) : null}
-
-            {p.weeks.some((w) => w.acc != null) ? (
-              <div>
-                <p className="text-sm font-bold">Test savollarida to‘g‘ri javoblar ulushi</p>
-                <div className="mt-2 flex items-end gap-1.5">
-                  {p.weeks.map((w, i) => (
-                    <div key={i} className="flex flex-1 flex-col items-center gap-1">
-                      <span className="text-[10px] font-black tabular-nums" style={{ color: w.acc == null ? "#525252" : tone(w.acc) }}>
-                        {w.acc == null ? "—" : `${w.acc}%`}
-                      </span>
-                      <div className="h-1.5 w-full rounded-full bg-white/[0.06]">
-                        <div className="h-1.5 rounded-full" style={{ width: `${w.acc ?? 0}%`, background: w.acc == null ? "transparent" : tone(w.acc) }} />
-                      </div>
-                      <span className="text-[9px] text-neutral-500">{short(w.start)}</span>
-                    </div>
-                  ))}
-                </div>
               </div>
             ) : null}
 

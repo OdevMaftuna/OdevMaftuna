@@ -46,12 +46,30 @@ export type ParentDay = {
 
 export type ParentCourse = { name: string; level: string | null; text: string | null; lessons: number; levels?: string[] };
 
-export type ParentWeek = { start: string; total: number; done: number; avg: number | null; acc: number | null };
+/** Davr (hafta yoki oy): vazifalar + shu davrda ishlangan mashq mavzulari soni. */
+export type ParentWeek = { start: string; total: number; done: number; avg: number | null; acc: number | null; gram: number; vocab: number; other: number };
 export type SkillGrowth = { label: string; items: number; first: number | null; best: number | null };
+
+export type UnitTopic = { code: string; title: string; titleUz: string; status: "mastered" | "done" | "started" | "todo"; pct: number | null; tries: number };
+export type UnitKind = "grammar" | "vocab" | "phrasal" | "reading";
+export type UnitRow = { unit: number } & Record<UnitKind, UnitTopic[]>;
+/** Guruh kursidagi unitlar: har bir grammatika / lug'at mavzusi bo'yicha holat. */
+export type GroupUnits = {
+  groups: string[];
+  course: string;
+  level: string | null;
+  /** Kunlik vazifalar hozir qaysi unitda (sarlavhadagi "Unit N" dan). */
+  currentUnit: number | null;
+  units: UnitRow[];
+  totals: Record<UnitKind, { done: number; mastered: number; total: number }>;
+};
 
 export type ParentProgress = {
   /** Oxirgi 8 hafta (eskisi birinchi): bajarilgan vazifalar, o'rtacha baho, test aniqligi. */
   weeks: ParentWeek[];
+  /** Oxirgi 6 oy (kalendar oylari, eskisi birinchi). start = "YYYY-MM". */
+  months: ParentWeek[];
+  units: GroupUnits[];
   /** Oxirgi 14 kun va undan oldingi 14 kun o'rtacha bahosi. */
   trend: { prev: number | null; cur: number | null };
   /** Mashqlar va writing: birinchi urinish → eng yaxshi natija (foizda). */
@@ -67,7 +85,7 @@ export type ParentReport = {
   /** Oxirgi 30 kundagi hamma kunlik vazifalar (yangisi birinchi). */
   week: ParentDay[];
   courses: ParentCourse[];
-  month: { total: number; done: number; late: number; missed: number; avg: number | null };
+  month: { total: number; done: number; late: number; missed: number; avg: number | null; acc: number | null };
   /** O'z tezligida ishlanadigan (sanasiz) darslar, masalan speaking: topshirilgan / jami. */
   selfPaced: { done: number; total: number } | null;
   lastActive: string | null;
@@ -110,7 +128,7 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
         .from("assignments")
         .select("id, title, course_id, publish_at, due_at, max_score")
         .in("course_id", courseIds)
-        .gte("due_at", new Date(now - 58 * DAY - maxShift).toISOString())
+        .gte("due_at", new Date(now - 190 * DAY - maxShift).toISOString())
         .order("due_at")
         .limit(2000)
     : { data: [] };
@@ -200,6 +218,11 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
     late: monthList.filter((a) => statusOf(a) === "late").length,
     missed: monthList.filter((a) => statusOf(a) === "missed").length,
     avg: mPcts.length ? Math.round(mPcts.reduce((t, x) => t + x, 0) / mPcts.length) : null,
+    acc: (() => {
+      const c = monthList.map(counts).filter((x) => x.total);
+      const ct = c.reduce((t, x) => t + (x.total ?? 0), 0);
+      return ct ? Math.round((c.reduce((t, x) => t + (x.correct ?? 0), 0) / ct) * 100) : null;
+    })(),
   };
 
   // Oxirgi faollik: kirish, topshiriq yoki mashq — eng kechi.
@@ -212,24 +235,120 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
 
   // ---------- O'SISH: haftalar, trend, ko'nikmalar, kurs yo'li ----------
   const avg = (xs: number[]) => (xs.length ? Math.round(xs.reduce((t, x) => t + x, 0) / xs.length) : null);
-  const weeks: ParentWeek[] = [];
-  for (let i = 7; i >= 0; i--) {
-    const to = now - i * 7 * DAY;
-    const from = to - 7 * DAY;
-    const list = closed.filter((a) => Date.parse(a.due_at) > from && Date.parse(a.due_at) <= to);
+
+  // Mashq urinishlari (grammatika / lug'at / phrasal / reading) va guruh kursidagi mavzular.
+  type AT = { topic_id: string; best_score: number | null; total: number | null; checked_count: number; history: { at?: string }[] | null; practice_topics: { kind: string } | null };
+  type TP = { id: string; course_id: string; kind: string; unit: number; code: string; title: string; title_uz: string };
+  const [{ data: atRaw }, { data: tRaw }, { data: cnRaw }] = await Promise.all([
+    admin.from("practice_attempts").select("topic_id, best_score, total, checked_count, history, practice_topics(kind)").eq("student_id", studentId).limit(5000),
+    courseIds.length
+      ? admin.from("practice_topics").select("id, course_id, kind, unit, code, title, title_uz").in("course_id", courseIds).eq("published", true).order("sort_order").limit(3000)
+      : Promise.resolve({ data: [] as TP[] }),
+    courseIds.length ? admin.from("courses").select("id, name").in("id", courseIds) : Promise.resolve({ data: [] as { id: string; name: string }[] }),
+  ]);
+  const atList = (atRaw ?? []) as unknown as AT[];
+  /** Shu vaqt oralig'ida tekshirilgan mavzular soni (har mavzu bir marta). */
+  const practiceWhere = (inside: (t: number) => boolean) => {
+    const seen = { gram: new Set<string>(), vocab: new Set<string>(), other: new Set<string>() };
+    for (const a of atList) {
+      const k = a.practice_topics?.kind ?? "grammar";
+      const bucket = k === "grammar" ? seen.gram : k === "vocab" ? seen.vocab : seen.other;
+      for (const h of Array.isArray(a.history) ? a.history : []) {
+        const t = h?.at ? Date.parse(h.at) : NaN;
+        if (Number.isFinite(t) && inside(t)) bucket.add(a.topic_id);
+      }
+    }
+    return { gram: seen.gram.size, vocab: seen.vocab.size, other: seen.other.size };
+  };
+  const periodStat = (list: A[], start: string, inside: (t: number) => boolean): ParentWeek => {
     const p = list.map(pctOf).filter((x): x is number => x != null);
     const c = list.map(counts).filter((x) => x.total);
     const ct = c.reduce((t, x) => t + (x.total ?? 0), 0);
-    weeks.push({
-      start: tashkentDate(from + DAY),
+    return {
+      start,
       total: list.length,
       done: list.filter((a) => statusOf(a) !== "missed").length,
       avg: p.length ? Math.round(p.reduce((t, x) => t + x, 0) / p.length) : null,
       acc: ct ? Math.round((c.reduce((t, x) => t + (x.correct ?? 0), 0) / ct) * 100) : null,
-    });
+      ...practiceWhere(inside),
+    };
+  };
+  const empty = (w: ParentWeek) => !w.total && !w.gram && !w.vocab && !w.other;
+
+  const weeks: ParentWeek[] = [];
+  for (let i = 7; i >= 0; i--) {
+    const to = now - i * 7 * DAY;
+    const from = to - 7 * DAY;
+    const inside = (t: number) => t > from && t <= to;
+    weeks.push(periodStat(closed.filter((a) => inside(Date.parse(a.due_at))), tashkentDate(from + DAY), inside));
   }
   // Guruh boshlanishidan oldingi bo'sh haftalarni grafikka chiqarmaymiz.
-  while (weeks.length > 1 && !weeks[0].total) weeks.shift();
+  while (weeks.length > 1 && empty(weeks[0])) weeks.shift();
+
+  // Oylar: Toshkent vaqti bo'yicha kalendar oylari, oxirgi 6 tasi.
+  const ym = (t: number) => tashkentDate(t).slice(0, 7);
+  const monthKeys: string[] = [];
+  {
+    let [yy, mm] = ym(now).split("-").map(Number);
+    for (let i = 0; i < 6; i++) {
+      monthKeys.unshift(`${yy}-${String(mm).padStart(2, "0")}`);
+      mm -= 1;
+      if (!mm) {
+        mm = 12;
+        yy -= 1;
+      }
+    }
+  }
+  const months = monthKeys.map((k) => periodStat(closed.filter((a) => ym(Date.parse(a.due_at)) === k), k, (t) => t <= now && ym(t) === k));
+  while (months.length > 1 && empty(months[0])) months.shift();
+
+  // Unitlar: har bir guruh kursi bo'yicha grammatika va lug'at mavzulari holati.
+  const byTopic = new Map<string, { best: number; total: number; tries: number }>();
+  for (const a of atList) {
+    const t = byTopic.get(a.topic_id) ?? { best: 0, total: 0, tries: 0 };
+    if (a.checked_count > 0 && a.total) {
+      t.best += Math.min(a.best_score ?? 0, a.total);
+      t.total += a.total;
+      t.tries += a.checked_count;
+    }
+    byTopic.set(a.topic_id, t);
+  }
+  const unitOf = (title: string) => {
+    const m = /Unit\s*(\d+)/i.exec(title);
+    return m ? Number(m[1]) : null;
+  };
+  const courseNames = new Map(((cnRaw ?? []) as { id: string; name: string }[]).map((c) => [c.id, c.name]));
+  const topicList = (tRaw ?? []) as TP[];
+  const KINDS: UnitKind[] = ["grammar", "vocab", "phrasal", "reading"];
+  const units: GroupUnits[] = courseIds
+    .filter((id) => topicList.some((t) => t.course_id === id))
+    .map((id) => {
+      const rows = new Map<number, UnitRow>();
+      const totals = Object.fromEntries(KINDS.map((k) => [k, { done: 0, mastered: 0, total: 0 }])) as GroupUnits["totals"];
+      for (const t of topicList) {
+        if (t.course_id !== id || !KINDS.includes(t.kind as UnitKind)) continue;
+        const kind = t.kind as UnitKind;
+        const s = byTopic.get(t.id);
+        const pct = s?.total ? Math.round((s.best / s.total) * 100) : null;
+        const status: UnitTopic["status"] = pct == null ? (s ? "started" : "todo") : pct >= 80 ? "mastered" : "done";
+        const row = rows.get(t.unit) ?? { unit: t.unit, grammar: [], vocab: [], phrasal: [], reading: [] };
+        row[kind].push({ code: t.code, title: t.title, titleUz: t.title_uz, status, pct, tries: s?.tries ?? 0 });
+        rows.set(t.unit, row);
+        totals[kind].total += 1;
+        if (pct != null) totals[kind].done += 1;
+        if (status === "mastered") totals[kind].mastered += 1;
+      }
+      const lastWithUnit = [...daily].reverse().find((a) => a.course_id === id && unitOf(a.title) != null);
+      const name = courseNames.get(id) ?? "Kurs";
+      return {
+        groups: groups.filter((g) => g.course_id === id).map((g) => g.name),
+        course: name,
+        level: LEVEL_INFO[name]?.level ?? null,
+        currentUnit: lastWithUnit ? unitOf(lastWithUnit.title) : null,
+        units: [...rows.values()].sort((a, b) => a.unit - b.unit),
+        totals,
+      };
+    });
   const avgIn = (from: number, to: number) => {
     // Bajarilmagan vazifa 0% hisoblanadi — o'sish halol ko'rinsin.
     const vals = closed
@@ -293,7 +412,7 @@ export async function loadParentReport(token: string): Promise<ParentReport | nu
     month,
     selfPaced: selfPacedList.length ? { done: selfPacedList.filter((a) => subBy.has(a.id)).length, total: selfPacedList.length } : null,
     lastActive,
-    progress: { weeks, trend, skills, path },
+    progress: { weeks, months, units, trend, skills, path },
     now,
   };
 }
