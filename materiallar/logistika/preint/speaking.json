@@ -1,0 +1,4202 @@
+[
+ {
+  "topic": 1,
+  "day": 1,
+  "title": "Hometown · Home & Accommodation",
+  "uzTitle": "Tug'ilgan shahar · Uy-joy",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "Describe your hometown. (where it is, how big it is, what it is famous for)",
+   "What do you like most about your hometown? (people, places, food — give reasons)",
+   "What don't you like about your hometown? (traffic, weather, prices — explain why)",
+   "Describe your favourite place in your hometown. (where, what you do there, who you go with)",
+   "How has your hometown changed in the last 10 years? (new buildings, roads, shops)",
+   "Tell me about the people in your hometown. (friendly, hospitable, traditions)",
+   "Imagine a tourist visits your hometown for one day. Where should they go and what should they eat?",
+   "Compare your hometown with Tashkent. (size, life, prices, people)",
+   "Would you like to live in your hometown in the future? Why or why not?",
+   "What would you change in your hometown if you were the mayor? (3 things and why)",
+   "Describe the house or flat where you live. (rooms, floor, size, neighbours)",
+   "Talk about your favourite room. (what is in it, what you do there, why you like it)",
+   "Describe your bedroom in detail. (furniture, colours, what you would change)",
+   "Do you prefer living in a house or a flat? Give advantages and disadvantages.",
+   "Tell me about a home you lived in as a child. (where, what it looked like, memories)",
+   "What do you do at home in the evenings and at weekends?",
+   "Describe your dream home. (where, how many rooms, garden, view)",
+   "Who does the housework in your family? Talk about cleaning, cooking and shopping.",
+   "Talk about your neighbourhood. (shops, parks, transport, is it quiet or noisy?)",
+   "Is it better to live with your family or alone? Explain your opinion with examples."
+  ],
+  "vocab": [
+   {
+    "en": "bustling",
+    "uz": "gavjum, hayotga to'la"
+   },
+   {
+    "en": "picturesque",
+    "uz": "manzarali, chiroyli"
+   },
+   {
+    "en": "vibrant",
+    "uz": "jo'shqin, jonli"
+   },
+   {
+    "en": "well-connected",
+    "uz": "transport bilan yaxshi bog'langan"
+   },
+   {
+    "en": "undergo a transformation",
+    "uz": "katta o'zgarishga uchramoq"
+   },
+   {
+    "en": "infrastructure",
+    "uz": "infratuzilma"
+   },
+   {
+    "en": "close-knit community",
+    "uz": "bir-biriga yaqin jamoa"
+   },
+   {
+    "en": "hospitable",
+    "uz": "mehmondo'st"
+   },
+   {
+    "en": "spacious",
+    "uz": "keng, bemalol"
+   },
+   {
+    "en": "cosy",
+    "uz": "shinam, qulay"
+   },
+   {
+    "en": "cramped",
+    "uz": "tor, siqiq"
+   },
+   {
+    "en": "furnished",
+    "uz": "mebellangan"
+   },
+   {
+    "en": "natural light",
+    "uz": "tabiiy yorug'lik"
+   },
+   {
+    "en": "neighbourhood",
+    "uz": "mahalla, atrof-hudud"
+   },
+   {
+    "en": "renovate",
+    "uz": "ta'mirlamoq"
+   },
+   {
+    "en": "get away from it all",
+    "uz": "hamma narsadan uzoqlashmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I was born and raised in...",
+    "uz": "Tug'ilgan shahar"
+   },
+   {
+    "en": "What I like most about it is...",
+    "uz": "Tug'ilgan shahar"
+   },
+   {
+    "en": "It has changed beyond recognition.",
+    "uz": "Tug'ilgan shahar"
+   },
+   {
+    "en": "It's the kind of place where...",
+    "uz": "Tug'ilgan shahar"
+   },
+   {
+    "en": "On the downside, ...",
+    "uz": "Tug'ilgan shahar"
+   },
+   {
+    "en": "I currently live in...",
+    "uz": "Uy-joy"
+   },
+   {
+    "en": "My favourite spot is...",
+    "uz": "Uy-joy"
+   },
+   {
+    "en": "It's where I can unwind after a long day.",
+    "uz": "Uy-joy"
+   },
+   {
+    "en": "If I could change one thing, I would...",
+    "uz": "Uy-joy"
+   },
+   {
+    "en": "Ideally, I'd like to...",
+    "uz": "Uy-joy"
+   }
+  ],
+  "sample": "I was born and raised in Samarkand, which is one of the oldest cities in Central Asia. It's quite a bustling place, especially in the centre, but it also has a lot of picturesque old streets. What I like most about it is the people: it's a close-knit community, and everyone is incredibly hospitable. Over the last ten years the city has undergone a transformation: the infrastructure has improved, there are new roads and modern cafés. On the downside, it's become more crowded with tourists, but honestly, I'd still love to settle there in the future.\n\nAt the moment I live in a three-room apartment with my family on the fourth floor. It's not very spacious, but it's really cosy. My favourite spot is my bedroom, because it gets a lot of natural light in the morning and it's where I can unwind after a long day. We renovated it last year, so it feels fresh and modern. If I could change one thing, I'd add a small balcony with plants. Ideally, in the future I'd like to live in a house with a garden, somewhere I can get away from it all at the weekend.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Tug'ilgan shahar va Uy-joy.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 2,
+  "day": 2,
+  "title": "Family · Friends",
+  "uzTitle": "Oila · Do'stlar",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "Tell me about your family. (how many people, who they are, what they do)",
+   "Who are you closest to in your family and why?",
+   "Who do you look like or take after in your family? (appearance and character)",
+   "What do you usually do together as a family? (meals, holidays, weekends)",
+   "Describe a family celebration you remember. (when, where, what happened)",
+   "Talk about your grandparents. (where they live, what they are like, what they taught you)",
+   "Is it better to have a big family or a small family? Give reasons.",
+   "What is the most important thing parents can teach their children?",
+   "How are families in Uzbekistan different from families in other countries?",
+   "Describe a family member you admire. (who, what they do, why you look up to them)",
+   "Tell me about your best friend. (name, how you met, what they are like)",
+   "What do you usually do with your friends? (places, activities, how often)",
+   "What makes someone a good friend? Name 3 qualities and explain them.",
+   "Describe a time when a friend helped you. (what happened, how you felt)",
+   "Do you have more friends from school, university or work? Why?",
+   "Tell me about a friend you don't see anymore. (why you drifted apart)",
+   "Is it easy to make new friends as an adult? Why or why not?",
+   "Can people be real friends online? Give your opinion.",
+   "Describe a fun day you spent with friends.",
+   "Do you prefer one close friend or a big group of friends? Explain."
+  ],
+  "vocab": [
+   {
+    "en": "extended family",
+    "uz": "katta oila (qarindoshlar bilan)"
+   },
+   {
+    "en": "get along with",
+    "uz": "chiqishib ketmoq"
+   },
+   {
+    "en": "take after",
+    "uz": "o'xshamoq (fe'l-atvorda)"
+   },
+   {
+    "en": "look up to",
+    "uz": "hurmat qilmoq, ibrat olmoq"
+   },
+   {
+    "en": "supportive",
+    "uz": "qo'llab-quvvatlovchi"
+   },
+   {
+    "en": "bond",
+    "uz": "rishta, yaqinlik"
+   },
+   {
+    "en": "quality time",
+    "uz": "mazmunli vaqt"
+   },
+   {
+    "en": "upbringing",
+    "uz": "tarbiya"
+   },
+   {
+    "en": "acquaintance",
+    "uz": "tanish"
+   },
+   {
+    "en": "trustworthy",
+    "uz": "ishonchli"
+   },
+   {
+    "en": "hang out",
+    "uz": "vaqt o'tkazmoq (birga)"
+   },
+   {
+    "en": "have a lot in common",
+    "uz": "umumiy jihatlari ko'p bo'lmoq"
+   },
+   {
+    "en": "drift apart",
+    "uz": "uzoqlashib qolmoq"
+   },
+   {
+    "en": "lifelong friend",
+    "uz": "umrbod do'st"
+   },
+   {
+    "en": "through thick and thin",
+    "uz": "yaxshi-yomon kunda"
+   },
+   {
+    "en": "loyal",
+    "uz": "sodiq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I come from a fairly big family.",
+    "uz": "Oila"
+   },
+   {
+    "en": "I'm closest to... because...",
+    "uz": "Oila"
+   },
+   {
+    "en": "We have a lot in common.",
+    "uz": "Oila"
+   },
+   {
+    "en": "Whenever I need advice, I turn to...",
+    "uz": "Oila"
+   },
+   {
+    "en": "Family means a lot to me.",
+    "uz": "Oila"
+   },
+   {
+    "en": "I'd say I have a small circle of close friends.",
+    "uz": "Do'stlar"
+   },
+   {
+    "en": "We've known each other since...",
+    "uz": "Do'stlar"
+   },
+   {
+    "en": "We usually end up...",
+    "uz": "Do'stlar"
+   },
+   {
+    "en": "For me, the most important quality is...",
+    "uz": "Do'stlar"
+   },
+   {
+    "en": "Quality matters more than quantity.",
+    "uz": "Do'stlar"
+   }
+  ],
+  "sample": "I come from a fairly big family: my parents, two brothers and my grandmother live with us, and our extended family visits almost every weekend. I'm closest to my older brother because we have a lot in common, and to be honest I really look up to him. People say I take after my father, since we're both quite calm and patient. My parents have always been very supportive, and whenever I need advice, I turn to them. Even though everyone is busy, we try to spend quality time together over dinner, which really strengthens our bond.\n\nI'd say I have a small circle of close friends rather than lots of them, because for me quality matters more than quantity. I have plenty of acquaintances at university, but only three people I can call real friends. We've known each other since primary school, so they're probably lifelong friends. When we hang out, we usually end up walking around the city or playing football. For me, the most important quality in a friend is being trustworthy and loyal, someone who stays with you through thick and thin. Sadly, I've drifted apart from some old classmates, but that's just life.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Oila va Do'stlar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 3,
+  "day": 3,
+  "title": "Work or Studies · Daily Routine",
+  "uzTitle": "Ish yoki o'qish · Kun tartibi",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "Do you work or study? Describe what you do. (where, how long, what kind)",
+   "Why did you choose this job or subject?",
+   "What do you like most about your work or studies?",
+   "What is the most difficult part of your work or studies?",
+   "Describe a typical day at work, school or university.",
+   "Tell me about your workplace or classroom. (what it looks like, the people there)",
+   "Describe a project or task you were proud of.",
+   "What skills are important for your job or subject? Give examples.",
+   "Would you like to change your job or subject in the future? Why?",
+   "Talk about your plans after you finish your studies or in your career.",
+   "Describe your typical morning from the moment you wake up.",
+   "Are you an early bird or a night owl? Give examples from your life.",
+   "How is your weekday different from your weekend?",
+   "Describe your evening routine. (dinner, free time, bedtime)",
+   "What is the busiest part of your day and why?",
+   "Talk about a day when your routine went wrong. (what happened)",
+   "Is it good to have the same routine every day? Give advantages and disadvantages.",
+   "How did your daily routine change from childhood to now?",
+   "What would you like to add to or remove from your routine?",
+   "Describe your perfect day off from morning to night."
+  ],
+  "vocab": [
+   {
+    "en": "major in",
+    "uz": "mutaxassislik bo'yicha o'qimoq"
+   },
+   {
+    "en": "demanding",
+    "uz": "talabchan, og'ir"
+   },
+   {
+    "en": "rewarding",
+    "uz": "qoniqish beradigan"
+   },
+   {
+    "en": "deadline",
+    "uz": "muddat"
+   },
+   {
+    "en": "workload",
+    "uz": "ish/o'qish yuki"
+   },
+   {
+    "en": "hands-on experience",
+    "uz": "amaliy tajriba"
+   },
+   {
+    "en": "meet the requirements",
+    "uz": "talablarga javob bermoq"
+   },
+   {
+    "en": "pursue a career",
+    "uz": "kasb yo'lidan bormoq"
+   },
+   {
+    "en": "early bird",
+    "uz": "erta turuvchi odam"
+   },
+   {
+    "en": "night owl",
+    "uz": "kech yotuvchi odam"
+   },
+   {
+    "en": "hectic",
+    "uz": "juda band, tartibsiz"
+   },
+   {
+    "en": "stick to",
+    "uz": "amal qilmoq, rioya qilmoq"
+   },
+   {
+    "en": "productive",
+    "uz": "samarali"
+   },
+   {
+    "en": "run errands",
+    "uz": "mayda ishlarni bitirmoq"
+   },
+   {
+    "en": "unwind",
+    "uz": "dam olmoq, bo'shashmoq"
+   },
+   {
+    "en": "monotonous",
+    "uz": "bir xil, zerikarli"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm currently in my... year at...",
+    "uz": "Ish yoki o'qish"
+   },
+   {
+    "en": "The thing I enjoy most is...",
+    "uz": "Ish yoki o'qish"
+   },
+   {
+    "en": "It can be quite challenging at times.",
+    "uz": "Ish yoki o'qish"
+   },
+   {
+    "en": "To be honest, the hardest part is...",
+    "uz": "Ish yoki o'qish"
+   },
+   {
+    "en": "In the long run, I hope to...",
+    "uz": "Ish yoki o'qish"
+   },
+   {
+    "en": "My day usually kicks off at...",
+    "uz": "Kun tartibi"
+   },
+   {
+    "en": "On weekdays, things are pretty hectic.",
+    "uz": "Kun tartibi"
+   },
+   {
+    "en": "I try to stick to a routine, but...",
+    "uz": "Kun tartibi"
+   },
+   {
+    "en": "By the evening, I'm completely exhausted.",
+    "uz": "Kun tartibi"
+   },
+   {
+    "en": "I'd really like to...",
+    "uz": "Kun tartibi"
+   }
+  ],
+  "sample": "I'm currently a second-year student, and I'm majoring in economics. The course is quite demanding, especially in exam period when the workload becomes huge and we have several deadlines at the same time. But at the same time it's really rewarding, because I can see my progress. The thing I enjoy most is our practical classes, where we get hands-on experience with real company data. To be honest, the hardest part is getting up early for morning lectures. In the long run, I hope to pursue a career in banking or international business.\n\nI'm definitely an early bird, so my day usually kicks off at around six. I do some light exercise, have breakfast and then head to university. On weekdays things are pretty hectic: classes, then the library, and in the afternoon I often run errands for my family. By the evening I'm completely exhausted, so I unwind by watching a series or chatting with friends. Weekends are much more relaxed. I try to stick to a routine because it makes me more productive, but sometimes it feels a bit monotonous. I'd really like to add more reading time to my day.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Ish yoki o'qish va Kun tartibi.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 4,
+  "day": 4,
+  "title": "Food & Cooking · Weather & Seasons",
+  "uzTitle": "Ovqat va pazandalik · Ob-havo va fasllar",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "What is your favourite food? Describe it and say why you like it.",
+   "Describe a traditional Uzbek dish. (ingredients, how it is cooked, when people eat it)",
+   "Can you cook? Talk about a dish you can make, step by step.",
+   "Do you prefer eating at home or in a restaurant? Explain.",
+   "Describe your favourite café or restaurant. (where, the food, the atmosphere)",
+   "What do you usually eat for breakfast, lunch and dinner?",
+   "Do you have a sweet tooth? Talk about sweets and desserts you like.",
+   "Is fast food bad for people? Give your opinion with reasons.",
+   "Describe a special meal you had. (where, with whom, what you ate)",
+   "Who is the best cook in your family? What do they cook?",
+   "Describe the weather in your region in each season.",
+   "What is your favourite season and why?",
+   "What season don't you like? Explain why.",
+   "What do you usually do on a hot summer day?",
+   "What do you do on a cold, rainy day?",
+   "Does the weather change your mood? Give examples.",
+   "Describe a day when the weather was very bad. (what happened)",
+   "Is the weather in your country changing? How?",
+   "Which country's weather would you like to try? Why?",
+   "Describe spring in Uzbekistan. (nature, holidays, what people do)"
+  ],
+  "vocab": [
+   {
+    "en": "mouth-watering",
+    "uz": "og'izni suvga keltiradigan"
+   },
+   {
+    "en": "home-cooked meal",
+    "uz": "uyda pishirilgan ovqat"
+   },
+   {
+    "en": "savoury",
+    "uz": "sho'r, mazali (shirin bo'lmagan)"
+   },
+   {
+    "en": "have a sweet tooth",
+    "uz": "shirinlikni yaxshi ko'rmoq"
+   },
+   {
+    "en": "ingredients",
+    "uz": "masalliqlar"
+   },
+   {
+    "en": "recipe",
+    "uz": "retsept"
+   },
+   {
+    "en": "balanced diet",
+    "uz": "muvozanatli ovqatlanish"
+   },
+   {
+    "en": "takeaway",
+    "uz": "olib ketiladigan ovqat"
+   },
+   {
+    "en": "scorching",
+    "uz": "jazirama issiq"
+   },
+   {
+    "en": "chilly",
+    "uz": "salqin, sovuqroq"
+   },
+   {
+    "en": "mild",
+    "uz": "mo'tadil"
+   },
+   {
+    "en": "unpredictable",
+    "uz": "oldindan aytib bo'lmaydigan"
+   },
+   {
+    "en": "pouring with rain",
+    "uz": "sharillab yomg'ir yog'moq"
+   },
+   {
+    "en": "in full bloom",
+    "uz": "gullab-yashnagan"
+   },
+   {
+    "en": "affect my mood",
+    "uz": "kayfiyatimga ta'sir qilmoq"
+   },
+   {
+    "en": "feel under the weather",
+    "uz": "o'zini yomon his qilmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm a big fan of...",
+    "uz": "Ovqat va pazandalik"
+   },
+   {
+    "en": "I can't resist...",
+    "uz": "Ovqat va pazandalik"
+   },
+   {
+    "en": "I'm not much of a cook, but...",
+    "uz": "Ovqat va pazandalik"
+   },
+   {
+    "en": "Nothing beats...",
+    "uz": "Ovqat va pazandalik"
+   },
+   {
+    "en": "It depends on the situation.",
+    "uz": "Ovqat va pazandalik"
+   },
+   {
+    "en": "We have four distinct seasons.",
+    "uz": "Ob-havo va fasllar"
+   },
+   {
+    "en": "My favourite season has to be...",
+    "uz": "Ob-havo va fasllar"
+   },
+   {
+    "en": "I can't stand...",
+    "uz": "Ob-havo va fasllar"
+   },
+   {
+    "en": "It definitely has an impact on...",
+    "uz": "Ob-havo va fasllar"
+   },
+   {
+    "en": "When it's..., I tend to...",
+    "uz": "Ob-havo va fasllar"
+   }
+  ],
+  "sample": "I'm a big fan of traditional Uzbek food, especially plov and manti; they're absolutely mouth-watering. I also have a sweet tooth, so I can't resist cakes or halva. I'm not much of a cook, but I can make a few simple dishes like scrambled eggs or pasta if I follow a recipe. My mum is the real chef in our family. As for eating out, it depends on the situation. With friends I love going to cafés, but honestly, nothing beats a home-cooked meal, because you know exactly which ingredients are used, and it's healthier than takeaway.\n\nIn Uzbekistan we have four distinct seasons. Summers are scorching, sometimes over forty degrees, while winters can be quite chilly. My favourite season has to be spring, because the weather is mild and all the trees are in full bloom; the whole city looks amazing. I can't stand the extreme heat in July, because it makes me feel tired and lazy. And yes, the weather definitely affects my mood. When it's sunny, I tend to feel more energetic and go outside, but when it's pouring with rain, I prefer staying at home with a cup of tea.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Ovqat va pazandalik va Ob-havo va fasllar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 5,
+  "day": 5,
+  "title": "Hobbies · Sports & Fitness",
+  "uzTitle": "Qiziqishlar (hobbi) · Sport va jismoniy tarbiya",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "What do you do in your free time? Describe your main hobby.",
+   "How did you start your hobby? (when, who helped you)",
+   "Why do you enjoy your hobby? Give at least 3 reasons.",
+   "How much time and money does your hobby need?",
+   "What hobbies did you have as a child?",
+   "Describe a new hobby you would like to try. Why?",
+   "Is it better to have a hobby alone or with other people?",
+   "What hobbies are popular among young people in your country?",
+   "Can a hobby become a job? Give examples.",
+   "Describe a person you know who has an interesting hobby.",
+   "Do you do any sports? Describe what you do and how often.",
+   "What is the most popular sport in Uzbekistan? Why is it popular?",
+   "Describe a sports event you watched or took part in.",
+   "Talk about a famous sportsperson you like. (who, what they did)",
+   "What do you do to keep fit?",
+   "Should children do sports at school every day? Why?",
+   "Do you prefer team sports or individual sports? Explain.",
+   "Describe a gym or sports place in your city.",
+   "Why do many people stop doing sport? How can they start again?",
+   "Describe a new sport you would like to try."
+  ],
+  "vocab": [
+   {
+    "en": "pastime",
+    "uz": "mashg'ulot, ermak"
+   },
+   {
+    "en": "take up",
+    "uz": "boshlamoq (yangi hobbi)"
+   },
+   {
+    "en": "be into",
+    "uz": "qiziqmoq"
+   },
+   {
+    "en": "passionate about",
+    "uz": "ishqiboz, berilgan"
+   },
+   {
+    "en": "time-consuming",
+    "uz": "ko'p vaqt oladigan"
+   },
+   {
+    "en": "therapeutic",
+    "uz": "tinchlantiruvchi, davolovchi"
+   },
+   {
+    "en": "switch off",
+    "uz": "fikrni bo'shatmoq"
+   },
+   {
+    "en": "pick up a skill",
+    "uz": "ko'nikma orttirmoq"
+   },
+   {
+    "en": "work out",
+    "uz": "mashq qilmoq"
+   },
+   {
+    "en": "keep fit",
+    "uz": "sog'lom bo'lib yurmoq"
+   },
+   {
+    "en": "stamina",
+    "uz": "chidamlilik"
+   },
+   {
+    "en": "sedentary lifestyle",
+    "uz": "kam harakatli hayot"
+   },
+   {
+    "en": "team spirit",
+    "uz": "jamoaviy ruh"
+   },
+   {
+    "en": "competitive",
+    "uz": "raqobatbardosh, g'olib bo'lishni istovchi"
+   },
+   {
+    "en": "get into shape",
+    "uz": "formaga kelmoq"
+   },
+   {
+    "en": "build discipline",
+    "uz": "intizomni shakllantirmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "In my spare time, I'm really into...",
+    "uz": "Qiziqishlar (hobbi)"
+   },
+   {
+    "en": "I got hooked on it when...",
+    "uz": "Qiziqishlar (hobbi)"
+   },
+   {
+    "en": "It helps me to switch off.",
+    "uz": "Qiziqishlar (hobbi)"
+   },
+   {
+    "en": "It's not just a hobby, it's...",
+    "uz": "Qiziqishlar (hobbi)"
+   },
+   {
+    "en": "When I was a kid, I used to...",
+    "uz": "Qiziqishlar (hobbi)"
+   },
+   {
+    "en": "I try to work out at least...",
+    "uz": "Sport va jismoniy tarbiya"
+   },
+   {
+    "en": "By far the most popular sport is...",
+    "uz": "Sport va jismoniy tarbiya"
+   },
+   {
+    "en": "It's a great way to...",
+    "uz": "Sport va jismoniy tarbiya"
+   },
+   {
+    "en": "Apart from the physical benefits, ...",
+    "uz": "Sport va jismoniy tarbiya"
+   },
+   {
+    "en": "I'm absolutely convinced that...",
+    "uz": "Sport va jismoniy tarbiya"
+   }
+  ],
+  "sample": "In my spare time I'm really into drawing, especially digital art. I took it up about two years ago after watching some tutorials online, and I got hooked on it almost immediately. It can be quite time-consuming, because one picture can take several hours, but I find it really therapeutic; it helps me switch off from studying. I'd say I'm passionate about it, and I've picked up a lot of new skills. My hobbies have definitely changed: when I was a kid, I used to collect stickers and play outside all day, but now I prefer creative pastimes.\n\nYes, I try to work out at least three times a week, mostly at the gym or by jogging in the park. It helps me keep fit and improves my stamina. In Uzbekistan, by far the most popular sport is football, but boxing and wrestling are also big because our athletes win a lot of international medals. I'm absolutely convinced that sport is essential for children. Apart from the physical benefits, it builds discipline and team spirit. Nowadays many kids have a sedentary lifestyle because of phones, so sport is a great way to balance that.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Qiziqishlar (hobbi) va Sport va jismoniy tarbiya.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 6,
+  "day": 6,
+  "title": "Music · Reading & Books",
+  "uzTitle": "Musiqa · Kitob o'qish",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "What kind of music do you like? Why?",
+   "Describe your favourite singer or band.",
+   "When and where do you usually listen to music?",
+   "Describe a song that is special to you. (when you first heard it, how it makes you feel)",
+   "Can you play a musical instrument? Would you like to learn one?",
+   "Describe a concert or live performance you went to or want to go to.",
+   "What music is popular in Uzbekistan? Talk about traditional and modern music.",
+   "Does music help you study or work? Explain.",
+   "How has your music taste changed since you were a child?",
+   "Should music be taught at school? Give reasons.",
+   "Do you like reading? What do you usually read?",
+   "Describe the last book you read. (what it was about, did you like it)",
+   "Describe a book you read as a child.",
+   "Do you prefer paper books or e-books? Explain.",
+   "Why do some people not like reading?",
+   "Describe a library or bookshop you have been to.",
+   "Do you prefer reading a book or watching the film? Give an example.",
+   "Which book would you recommend to a friend? Why?",
+   "How can parents help children to love reading?",
+   "Describe a writer you like or know about."
+  ],
+  "vocab": [
+   {
+    "en": "catchy",
+    "uz": "tez yodda qoladigan"
+   },
+   {
+    "en": "lyrics",
+    "uz": "qo'shiq so'zlari"
+   },
+   {
+    "en": "soothing",
+    "uz": "tinchlantiruvchi"
+   },
+   {
+    "en": "upbeat",
+    "uz": "quvnoq, sho'x"
+   },
+   {
+    "en": "have an ear for music",
+    "uz": "musiqa qobiliyati bor"
+   },
+   {
+    "en": "live performance",
+    "uz": "jonli ijro"
+   },
+   {
+    "en": "genre",
+    "uz": "janr"
+   },
+   {
+    "en": "on repeat",
+    "uz": "qayta-qayta tinglamoq"
+   },
+   {
+    "en": "bookworm",
+    "uz": "kitobxon"
+   },
+   {
+    "en": "page-turner",
+    "uz": "qo'ldan qo'ymay o'qiladigan kitob"
+   },
+   {
+    "en": "broaden your horizons",
+    "uz": "dunyoqarashni kengaytirmoq"
+   },
+   {
+    "en": "fiction / non-fiction",
+    "uz": "badiiy / ilmiy-ommabop adabiyot"
+   },
+   {
+    "en": "plot",
+    "uz": "syujet"
+   },
+   {
+    "en": "gripping",
+    "uz": "hayajonli, o'ziga tortuvchi"
+   },
+   {
+    "en": "thought-provoking",
+    "uz": "o'ylantiruvchi"
+   },
+   {
+    "en": "convenient",
+    "uz": "qulay"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm into all sorts of music, but...",
+    "uz": "Musiqa"
+   },
+   {
+    "en": "It really depends on my mood.",
+    "uz": "Musiqa"
+   },
+   {
+    "en": "These days I've got... on repeat.",
+    "uz": "Musiqa"
+   },
+   {
+    "en": "I've always regretted not...",
+    "uz": "Musiqa"
+   },
+   {
+    "en": "There's something special about...",
+    "uz": "Musiqa"
+   },
+   {
+    "en": "I wouldn't call myself a bookworm, but...",
+    "uz": "Kitob o'qish"
+   },
+   {
+    "en": "I tend to go for...",
+    "uz": "Kitob o'qish"
+   },
+   {
+    "en": "The last book I read was...",
+    "uz": "Kitob o'qish"
+   },
+   {
+    "en": "It really made me think about...",
+    "uz": "Kitob o'qish"
+   },
+   {
+    "en": "When it comes to..., I prefer...",
+    "uz": "Kitob o'qish"
+   }
+  ],
+  "sample": "I'm into all sorts of music, but my favourite genre is probably pop because the songs are so catchy. It really depends on my mood, though: when I'm studying, I listen to something soothing like piano music, and when I'm at the gym I need upbeat songs. These days I've got a few Uzbek songs on repeat because the lyrics are really meaningful. Unfortunately, I never learnt to play an instrument, and I've always regretted not taking guitar lessons. I don't think I have an ear for music, but there's something special about live performances; I love concerts.\n\nI wouldn't call myself a bookworm, but I try to read at least one book a month. I tend to go for non-fiction, especially books about psychology and self-development, because they broaden my horizons. The last book I read was \"Atomic Habits\", and it was really thought-provoking; it made me think about my daily routine. Sometimes I read fiction too, if the plot is gripping enough, a real page-turner. When it comes to format, I prefer paper books because I like the feel of the pages, although e-books are definitely more convenient when travelling.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Musiqa va Kitob o'qish.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 7,
+  "day": 7,
+  "title": "Shopping · Clothes & Fashion",
+  "uzTitle": "Xarid · Kiyim va moda",
+  "grammar": "Present Simple, Past Simple",
+  "questions": [
+   "Do you like shopping? Why or why not?",
+   "Describe your favourite shop or market.",
+   "Do you prefer shopping online or in shops? Give reasons.",
+   "Describe something you bought recently. (what, where, how much, are you happy with it)",
+   "Describe a time you bought something you didn't need.",
+   "How do you save money when you shop?",
+   "Describe a bazaar in your city. (what people buy, prices, atmosphere)",
+   "Do people buy too many things nowadays? Explain.",
+   "Who does the shopping in your family?",
+   "Describe the best present you bought for someone.",
+   "What kind of clothes do you usually wear?",
+   "Describe your favourite piece of clothing.",
+   "What do people wear at weddings in Uzbekistan?",
+   "Do you follow fashion? Why or why not?",
+   "Do clothes tell us about a person? Give examples.",
+   "Should students wear a school uniform? Give advantages and disadvantages.",
+   "Describe the clothes you wore for a special day.",
+   "Where do you usually buy clothes? Why?",
+   "How has fashion changed since your parents were young?",
+   "What would you wear for a job interview? Why?"
+  ],
+  "vocab": [
+   {
+    "en": "shopaholic",
+    "uz": "xaridga ruju qo'ygan odam"
+   },
+   {
+    "en": "bargain",
+    "uz": "arzon, foydali xarid"
+   },
+   {
+    "en": "impulse buying",
+    "uz": "o'ylamasdan xarid qilish"
+   },
+   {
+    "en": "shop around",
+    "uz": "narxlarni solishtirmoq"
+   },
+   {
+    "en": "overpriced",
+    "uz": "juda qimmat"
+   },
+   {
+    "en": "consumerism",
+    "uz": "iste'molchilik"
+   },
+   {
+    "en": "window shopping",
+    "uz": "faqat tomosha qilib yurish"
+   },
+   {
+    "en": "hassle-free",
+    "uz": "muammosiz"
+   },
+   {
+    "en": "casual",
+    "uz": "oddiy, kundalik (kiyim)"
+   },
+   {
+    "en": "dress up",
+    "uz": "yasanmoq"
+   },
+   {
+    "en": "fashionable",
+    "uz": "zamonaviy, moda"
+   },
+   {
+    "en": "trendy",
+    "uz": "urfdagi"
+   },
+   {
+    "en": "comfortable",
+    "uz": "qulay"
+   },
+   {
+    "en": "go out of fashion",
+    "uz": "modadan chiqmoq"
+   },
+   {
+    "en": "first impression",
+    "uz": "birinchi taassurot"
+   },
+   {
+    "en": "express yourself",
+    "uz": "o'zini ifodalamoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm not a big fan of shopping, to be honest.",
+    "uz": "Xarid"
+   },
+   {
+    "en": "I only buy what I really need.",
+    "uz": "Xarid"
+   },
+   {
+    "en": "The main advantage is that...",
+    "uz": "Xarid"
+   },
+   {
+    "en": "I've been guilty of... myself.",
+    "uz": "Xarid"
+   },
+   {
+    "en": "It's a double-edged sword.",
+    "uz": "Xarid"
+   },
+   {
+    "en": "I'm more of a... person.",
+    "uz": "Kiyim va moda"
+   },
+   {
+    "en": "I don't really keep up with trends.",
+    "uz": "Kiyim va moda"
+   },
+   {
+    "en": "Comfort comes first for me.",
+    "uz": "Kiyim va moda"
+   },
+   {
+    "en": "On special occasions, I...",
+    "uz": "Kiyim va moda"
+   },
+   {
+    "en": "In a way, yes, because...",
+    "uz": "Kiyim va moda"
+   }
+  ],
+  "sample": "To be honest, I'm not a big fan of shopping; I'm definitely not a shopaholic. I usually only buy what I really need, and I like to shop around to find a bargain, because a lot of things in big malls are overpriced. Lately I've been shopping online more, and the main advantage is that it's hassle-free: you can compare prices and get things delivered to your door. However, I think online shopping is a double-edged sword, because it encourages impulse buying, and I've been guilty of that myself. In general, I think consumerism is becoming a real problem.\n\nI'm more of a casual person; my usual outfit is jeans, a T-shirt and trainers, because comfort comes first for me. I don't really keep up with fashion trends, since they change so fast and things go out of fashion in a few months. On special occasions, like weddings, I do like to dress up in a suit. As for whether clothes say something about a person, in a way, yes. They create a first impression and they help people express themselves. But I don't think we should judge someone just because their clothes aren't trendy.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Xarid va Kiyim va moda.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 8,
+  "day": 8,
+  "title": "Travel & Holidays · Transport",
+  "uzTitle": "Sayohat va ta'til · Transport",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "Do you like travelling? Why or why not?",
+   "Describe your last holiday. (where, who with, what you did)",
+   "Describe the most beautiful place you have visited.",
+   "Do you prefer travelling alone or with others? Explain.",
+   "Describe a city or country you want to visit. Why?",
+   "Talk about a trip that went wrong. (what happened, how you solved it)",
+   "What do you always take with you when you travel?",
+   "Do you prefer holidays in the mountains or by the sea?",
+   "How do you plan a trip? (tickets, hotel, money, plan)",
+   "Is it important for young people to travel? Give reasons.",
+   "How do you usually get to work or school? Describe your journey.",
+   "Describe public transport in your city. (bus, metro, taxi — good and bad points)",
+   "Do you prefer a car or public transport? Why?",
+   "Describe a long journey you made. (by train, bus or plane)",
+   "Talk about traffic jams in your city. Why do they happen?",
+   "What is the safest way to travel? Explain.",
+   "Should people ride bicycles more? Why?",
+   "Describe a time you were late because of transport.",
+   "How will transport change in the future?",
+   "What can the government do to improve transport in your city?"
+  ],
+  "vocab": [
+   {
+    "en": "itinerary",
+    "uz": "sayohat rejasi"
+   },
+   {
+    "en": "off the beaten track",
+    "uz": "kam odam boradigan joy"
+   },
+   {
+    "en": "breathtaking",
+    "uz": "nafasni to'xtatadigan darajada go'zal"
+   },
+   {
+    "en": "get away",
+    "uz": "dam olishga ketmoq"
+   },
+   {
+    "en": "sightseeing",
+    "uz": "diqqatga sazovor joylarni ko'rish"
+   },
+   {
+    "en": "local cuisine",
+    "uz": "mahalliy oshxona"
+   },
+   {
+    "en": "wanderlust",
+    "uz": "sayohatga ishtiyoq"
+   },
+   {
+    "en": "once-in-a-lifetime",
+    "uz": "umrda bir marta bo'ladigan"
+   },
+   {
+    "en": "commute",
+    "uz": "ishga/o'qishga qatnamoq"
+   },
+   {
+    "en": "rush hour",
+    "uz": "tig'iz vaqt (ish boshlanish-tugash)"
+   },
+   {
+    "en": "traffic jam",
+    "uz": "tirbandlik"
+   },
+   {
+    "en": "reliable",
+    "uz": "ishonchli"
+   },
+   {
+    "en": "affordable",
+    "uz": "hamyonbop"
+   },
+   {
+    "en": "eco-friendly",
+    "uz": "ekologik toza"
+   },
+   {
+    "en": "get stuck in traffic",
+    "uz": "tirbandlikda qolib ketmoq"
+   },
+   {
+    "en": "congestion",
+    "uz": "tiqilinch"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I absolutely love travelling because...",
+    "uz": "Sayohat va ta'til"
+   },
+   {
+    "en": "The last trip I went on was...",
+    "uz": "Sayohat va ta'til"
+   },
+   {
+    "en": "What struck me most was...",
+    "uz": "Sayohat va ta'til"
+   },
+   {
+    "en": "I'd much rather... than...",
+    "uz": "Sayohat va ta'til"
+   },
+   {
+    "en": "It was an unforgettable experience.",
+    "uz": "Sayohat va ta'til"
+   },
+   {
+    "en": "I usually get around by...",
+    "uz": "Transport"
+   },
+   {
+    "en": "It takes me about... to get to...",
+    "uz": "Transport"
+   },
+   {
+    "en": "The biggest problem is...",
+    "uz": "Transport"
+   },
+   {
+    "en": "In my view, the government should...",
+    "uz": "Transport"
+   },
+   {
+    "en": "I can imagine that in the future...",
+    "uz": "Transport"
+   }
+  ],
+  "sample": "I absolutely love travelling because it lets me escape my routine and discover new cultures. The last trip I went on was to Turkey with my family. We did a lot of sightseeing in Istanbul, and the views of the Bosphorus were breathtaking. What struck me most was the local cuisine; I've never tasted such amazing street food. Next time I'd like to go somewhere off the beaten track, maybe the mountains in Kyrgyzstan. As for company, I'd much rather travel with friends than alone, because sharing experiences makes them more memorable.\n\nI usually get around by metro, because it's fast, reliable and very affordable. My daily commute takes me about thirty minutes. Public transport in Tashkent has improved a lot recently, with new buses and metro lines, but the biggest problem is still traffic jams during rush hour. If you take a taxi at eight a.m., you can easily get stuck in traffic for an hour. In my view, the government should invest more in eco-friendly transport like electric buses to reduce congestion. I can imagine that in the future, most cars will be electric and maybe even self-driving.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Sayohat va ta'til va Transport.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 9,
+  "day": 9,
+  "title": "Technology & Smartphones · Internet & Social Media",
+  "uzTitle": "Texnologiya va smartfonlar · Internet va ijtimoiy tarmoqlar",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "How often do you use your phone? What for?",
+   "Describe the apps you use most every day.",
+   "Could you live one week without your phone? Explain.",
+   "Describe the first phone or computer you had.",
+   "What are the good and bad things about smartphones?",
+   "Describe a piece of technology that helps you in your studies or work.",
+   "At what age should children get a phone? Why?",
+   "How do older people in your family use technology?",
+   "Describe a time technology didn't work when you needed it.",
+   "What new gadget would you like to buy? Why?",
+   "Which social media do you use? What do you do there?",
+   "How much time do you spend online every day?",
+   "What are the advantages of social media?",
+   "What are the dangers of social media for teenagers?",
+   "Describe a useful website or channel you follow.",
+   "Do you believe everything you read online? Why?",
+   "Describe something interesting you learned on the internet.",
+   "Should people post photos of their private life online?",
+   "How did people communicate before the internet?",
+   "What would happen if the internet stopped working for one day?"
+  ],
+  "vocab": [
+   {
+    "en": "addicted to",
+    "uz": "ruju qo'ygan, qaram"
+   },
+   {
+    "en": "indispensable",
+    "uz": "ajralmas, zarur"
+   },
+   {
+    "en": "screen time",
+    "uz": "ekran oldida o'tkazilgan vaqt"
+   },
+   {
+    "en": "user-friendly",
+    "uz": "foydalanishga qulay"
+   },
+   {
+    "en": "keep in touch",
+    "uz": "aloqada bo'lmoq"
+   },
+   {
+    "en": "cutting-edge",
+    "uz": "eng ilg'or"
+   },
+   {
+    "en": "distraction",
+    "uz": "chalg'ituvchi narsa"
+   },
+   {
+    "en": "up to date",
+    "uz": "xabardor, zamonaviy"
+   },
+   {
+    "en": "platform",
+    "uz": "platforma"
+   },
+   {
+    "en": "go viral",
+    "uz": "tez tarqalib ketmoq"
+   },
+   {
+    "en": "follower",
+    "uz": "obunachi"
+   },
+   {
+    "en": "misinformation",
+    "uz": "noto'g'ri ma'lumot"
+   },
+   {
+    "en": "cyberbullying",
+    "uz": "internetdagi ta'qib"
+   },
+   {
+    "en": "content creator",
+    "uz": "kontent yaratuvchi"
+   },
+   {
+    "en": "endless scrolling",
+    "uz": "tinimsiz varaqlash"
+   },
+   {
+    "en": "mental well-being",
+    "uz": "ruhiy salomatlik"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I have to admit that...",
+    "uz": "Texnologiya va smartfonlar"
+   },
+   {
+    "en": "I use it for pretty much everything.",
+    "uz": "Texnologiya va smartfonlar"
+   },
+   {
+    "en": "I'd be lost without it.",
+    "uz": "Texnologiya va smartfonlar"
+   },
+   {
+    "en": "The downside is that...",
+    "uz": "Texnologiya va smartfonlar"
+   },
+   {
+    "en": "I've been trying to cut down on...",
+    "uz": "Texnologiya va smartfonlar"
+   },
+   {
+    "en": "I mainly use... to...",
+    "uz": "Internet va ijtimoiy tarmoqlar"
+   },
+   {
+    "en": "On the bright side, ...",
+    "uz": "Internet va ijtimoiy tarmoqlar"
+   },
+   {
+    "en": "On the other hand, there's a darker side.",
+    "uz": "Internet va ijtimoiy tarmoqlar"
+   },
+   {
+    "en": "It's a great tool, but...",
+    "uz": "Internet va ijtimoiy tarmoqlar"
+   },
+   {
+    "en": "It all comes down to how you use it.",
+    "uz": "Internet va ijtimoiy tarmoqlar"
+   }
+  ],
+  "sample": "I have to admit that I use my phone constantly; it's become indispensable for me. I use it for pretty much everything: studying, banking, keeping in touch with friends and staying up to date with the news. The apps I use most are Telegram and YouTube, because they're user-friendly and useful. Honestly, I'd be lost without it. The downside is that it's a huge distraction, and sometimes I feel almost addicted to it. My screen time is around six hours a day, which is crazy, so I've been trying to cut down on social media.\n\nI mainly use Instagram and Telegram, mostly to follow my friends and some educational content creators. On the bright side, social media helps people connect, learn and even build businesses; a small video can go viral and change someone's life. On the other hand, there's a darker side. There's a lot of misinformation, and cyberbullying is a serious problem among teenagers. Also, endless scrolling can really damage your mental well-being, because people start comparing themselves to others. So it's a great tool, but in the end it all comes down to how you use it.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Texnologiya va smartfonlar va Internet va ijtimoiy tarmoqlar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 10,
+  "day": 10,
+  "title": "Films & TV · Photography",
+  "uzTitle": "Filmlar va TV · Fotografiya",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "What kind of films do you like? Why?",
+   "Describe a film you watched recently. (story, actors, your opinion)",
+   "Describe your favourite film of all time.",
+   "Do you prefer watching films at home or in the cinema?",
+   "Describe a TV series you enjoy.",
+   "Talk about your favourite actor or actress.",
+   "Do you watch films in English? Does it help you learn?",
+   "What TV programmes are popular in Uzbekistan?",
+   "Are there too many violent films today? Give your opinion.",
+   "Describe a film you would recommend to your family.",
+   "Do you like taking photos? What do you take photos of?",
+   "Describe your favourite photo. (when, where, who is in it)",
+   "Do you prefer taking photos or being in photos? Why?",
+   "Describe an old family photo.",
+   "Do you print your photos or keep them on your phone?",
+   "Why do people take so many selfies?",
+   "Describe a place where you love taking photos.",
+   "Should people take photos at concerts and events or just enjoy them?",
+   "Would you like to be a professional photographer? Why?",
+   "How has photography changed in the last 20 years?"
+  ],
+  "vocab": [
+   {
+    "en": "blockbuster",
+    "uz": "ommabop yirik film"
+   },
+   {
+    "en": "storyline",
+    "uz": "voqealar rivoji"
+   },
+   {
+    "en": "binge-watch",
+    "uz": "ketma-ket ko'p qism ko'rmoq"
+   },
+   {
+    "en": "special effects",
+    "uz": "maxsus effektlar"
+   },
+   {
+    "en": "plot twist",
+    "uz": "kutilmagan burilish"
+   },
+   {
+    "en": "cast",
+    "uz": "aktyorlar tarkibi"
+   },
+   {
+    "en": "thrilling",
+    "uz": "hayajonli"
+   },
+   {
+    "en": "overrated",
+    "uz": "ortiqcha maqtalgan"
+   },
+   {
+    "en": "capture the moment",
+    "uz": "lahzani muhrlamoq"
+   },
+   {
+    "en": "snap",
+    "uz": "tez surat olmoq"
+   },
+   {
+    "en": "selfie",
+    "uz": "selfi"
+   },
+   {
+    "en": "edit",
+    "uz": "tahrirlamoq"
+   },
+   {
+    "en": "scenery",
+    "uz": "manzara"
+   },
+   {
+    "en": "keep memories",
+    "uz": "xotiralarni saqlamoq"
+   },
+   {
+    "en": "camera-shy",
+    "uz": "suratga tushishdan uyaladigan"
+   },
+   {
+    "en": "print out",
+    "uz": "chop etmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm a huge fan of...",
+    "uz": "Filmlar va TV"
+   },
+   {
+    "en": "I'm not really into...",
+    "uz": "Filmlar va TV"
+   },
+   {
+    "en": "What I loved about it was...",
+    "uz": "Filmlar va TV"
+   },
+   {
+    "en": "It kept me on the edge of my seat.",
+    "uz": "Filmlar va TV"
+   },
+   {
+    "en": "I'd highly recommend it.",
+    "uz": "Filmlar va TV"
+   },
+   {
+    "en": "I take loads of photos, mostly of...",
+    "uz": "Fotografiya"
+   },
+   {
+    "en": "For me, photos are a way to...",
+    "uz": "Fotografiya"
+   },
+   {
+    "en": "I'm a bit camera-shy, so...",
+    "uz": "Fotografiya"
+   },
+   {
+    "en": "Back in the day, people used to...",
+    "uz": "Fotografiya"
+   },
+   {
+    "en": "Nowadays, everyone...",
+    "uz": "Fotografiya"
+   }
+  ],
+  "sample": "I'm a huge fan of science-fiction and thriller films, but I'm not really into romantic comedies. I usually watch films at home because I can binge-watch a series on the weekend, but for big blockbusters I prefer the cinema because the special effects look much better on a big screen. Recently I watched \"Interstellar\" again. What I loved about it was the storyline; it's so thrilling and the plot twist at the end kept me on the edge of my seat. The cast was brilliant too. Some people say it's overrated, but I'd highly recommend it.\n\nI take loads of photos, mostly of scenery and food when I travel. For me, photos are a way to capture the moment and keep memories, so when I look at them years later I remember how I felt. I usually snap pictures on my phone and then edit them a little. To be honest, I'm a bit camera-shy, so I prefer being behind the camera rather than in front of it, and I'm not a big selfie person. Back in the day, people used to print out photos and keep albums; nowadays everyone just stores thousands of pictures they never look at again.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Filmlar va TV va Fotografiya.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 11,
+  "day": 11,
+  "title": "Health & Healthy Lifestyle · Sleep",
+  "uzTitle": "Sog'liq va sog'lom turmush · Uyqu",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "What do you do to stay healthy?",
+   "Describe a healthy meal you like.",
+   "What unhealthy habits do people have? How can they stop them?",
+   "Is it easy to live healthily today? Why?",
+   "Describe a time you were ill. (what happened, how you got better)",
+   "How much water do you drink? Do you think it is enough?",
+   "What do you do when you feel stressed or tired?",
+   "Should junk food be banned in schools?",
+   "Describe a person you know who lives a very healthy life.",
+   "How was people's health different 50 years ago?",
+   "How many hours do you usually sleep? Is it enough?",
+   "Describe your bedtime routine.",
+   "What do you do when you can't fall asleep?",
+   "Do you take naps during the day? Why?",
+   "Describe a dream you remember.",
+   "Why do young people stay up late?",
+   "How do you feel when you don't sleep enough?",
+   "Is it better to wake up early or late? Explain.",
+   "Should phones be kept out of the bedroom?",
+   "How much sleep do children need? Give your opinion."
+  ],
+  "vocab": [
+   {
+    "en": "well-being",
+    "uz": "farovonlik, salomatlik"
+   },
+   {
+    "en": "junk food",
+    "uz": "zararli tez tayyor ovqat"
+   },
+   {
+    "en": "work-life balance",
+    "uz": "ish va hayot muvozanati"
+   },
+   {
+    "en": "cut down on",
+    "uz": "kamaytirmoq"
+   },
+   {
+    "en": "in good shape",
+    "uz": "sog'lom, formada"
+   },
+   {
+    "en": "preventive",
+    "uz": "oldini oluvchi"
+   },
+   {
+    "en": "check-up",
+    "uz": "tibbiy ko'rik"
+   },
+   {
+    "en": "give up",
+    "uz": "tashlamoq (odatni)"
+   },
+   {
+    "en": "sound sleeper",
+    "uz": "qattiq uxlaydigan odam"
+   },
+   {
+    "en": "stay up late",
+    "uz": "kech yotmoq"
+   },
+   {
+    "en": "power nap",
+    "uz": "qisqa tetiklashtiruvchi uyqu"
+   },
+   {
+    "en": "sleep-deprived",
+    "uz": "uyqusiz qolgan"
+   },
+   {
+    "en": "toss and turn",
+    "uz": "u yoqdan bu yoqqa ag'darilmoq"
+   },
+   {
+    "en": "well-rested",
+    "uz": "yaxshi dam olgan"
+   },
+   {
+    "en": "drift off",
+    "uz": "uxlab qolmoq"
+   },
+   {
+    "en": "insomnia",
+    "uz": "uyqusizlik"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I try to look after my health by...",
+    "uz": "Sog'liq va sog'lom turmush"
+   },
+   {
+    "en": "It's easier said than done.",
+    "uz": "Sog'liq va sog'lom turmush"
+   },
+   {
+    "en": "One of the worst habits is...",
+    "uz": "Sog'liq va sog'lom turmush"
+   },
+   {
+    "en": "People tend to underestimate...",
+    "uz": "Sog'liq va sog'lom turmush"
+   },
+   {
+    "en": "Prevention is better than cure.",
+    "uz": "Sog'liq va sog'lom turmush"
+   },
+   {
+    "en": "I'd say I get around... hours.",
+    "uz": "Uyqu"
+   },
+   {
+    "en": "Ideally, I'd like to get more, but...",
+    "uz": "Uyqu"
+   },
+   {
+    "en": "When I can't sleep, I...",
+    "uz": "Uyqu"
+   },
+   {
+    "en": "It makes a huge difference to...",
+    "uz": "Uyqu"
+   },
+   {
+    "en": "I've noticed that...",
+    "uz": "Uyqu"
+   }
+  ],
+  "sample": "I try to look after my health by eating more vegetables, drinking enough water and walking at least ten thousand steps a day. I've also cut down on sugar recently. But to be honest, living healthily is easier said than done, because junk food is cheap and everywhere, and many people don't have a good work-life balance. One of the worst habits is spending the whole day sitting. People also tend to underestimate stress. I think regular check-ups are important too, because prevention is better than cure, and they help you stay in good shape.\n\nOn weekdays, I'd say I get around six hours of sleep, which isn't enough. Ideally I'd like to get eight, but I often stay up late studying or scrolling on my phone. As a result, I'm sometimes sleep-deprived in the morning. I've noticed that a twenty-minute power nap in the afternoon makes a huge difference to my concentration. Luckily I'm usually a sound sleeper, but before exams I sometimes toss and turn for hours. When that happens, I put my phone away and read a book, and I usually drift off quite quickly.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Sog'liq va sog'lom turmush va Uyqu.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 12,
+  "day": 12,
+  "title": "Education & School · Teachers",
+  "uzTitle": "Ta'lim va maktab · O'qituvchilar",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "Describe the school you went to.",
+   "What was your favourite subject at school? Why?",
+   "What subject was difficult for you? How did you deal with it?",
+   "Describe a happy day at school.",
+   "Talk about after-school activities you did or wanted to do.",
+   "Should school start later in the morning? Why?",
+   "What subjects should be added to school? Explain.",
+   "Is homework useful? Give your opinion.",
+   "How are schools now different from when your parents studied?",
+   "How could schools in your city be better?",
+   "Describe your favourite teacher.",
+   "What makes a good teacher? Name 3 qualities.",
+   "Describe a teacher who helped you a lot.",
+   "Would you like to be a teacher? Why or why not?",
+   "Should teachers be strict or friendly? Explain.",
+   "Describe a funny moment with a teacher.",
+   "Is a teacher's job easy or difficult? Why?",
+   "Can AI or the internet replace teachers?",
+   "Should teachers get higher salaries? Give reasons.",
+   "What did you learn from your teachers besides the subject?"
+  ],
+  "vocab": [
+   {
+    "en": "curriculum",
+    "uz": "o'quv dasturi"
+   },
+   {
+    "en": "rote learning",
+    "uz": "yodlab o'rganish"
+   },
+   {
+    "en": "critical thinking",
+    "uz": "tanqidiy fikrlash"
+   },
+   {
+    "en": "extracurricular activities",
+    "uz": "darsdan tashqari mashg'ulotlar"
+   },
+   {
+    "en": "strict",
+    "uz": "qattiqqo'l"
+   },
+   {
+    "en": "excel at",
+    "uz": "juda yaxshi bo'lmoq (bir narsada)"
+   },
+   {
+    "en": "fall behind",
+    "uz": "ortda qolmoq"
+   },
+   {
+    "en": "practical skills",
+    "uz": "amaliy ko'nikmalar"
+   },
+   {
+    "en": "inspiring",
+    "uz": "ilhomlantiruvchi"
+   },
+   {
+    "en": "patient",
+    "uz": "sabrli"
+   },
+   {
+    "en": "encourage",
+    "uz": "rag'batlantirmoq"
+   },
+   {
+    "en": "approachable",
+    "uz": "muloqotga ochiq"
+   },
+   {
+    "en": "make a difference",
+    "uz": "o'zgarish yasamoq"
+   },
+   {
+    "en": "motivate",
+    "uz": "motivatsiya bermoq"
+   },
+   {
+    "en": "knowledgeable",
+    "uz": "bilimdon"
+   },
+   {
+    "en": "underpaid",
+    "uz": "kam maosh oladigan"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Looking back, I'd say...",
+    "uz": "Ta'lim va maktab"
+   },
+   {
+    "en": "I really excelled at...",
+    "uz": "Ta'lim va maktab"
+   },
+   {
+    "en": "I struggled with...",
+    "uz": "Ta'lim va maktab"
+   },
+   {
+    "en": "One thing I'd change is...",
+    "uz": "Ta'lim va maktab"
+   },
+   {
+    "en": "Schools should focus more on...",
+    "uz": "Ta'lim va maktab"
+   },
+   {
+    "en": "The teacher who influenced me most was...",
+    "uz": "O'qituvchilar"
+   },
+   {
+    "en": "What made her special was...",
+    "uz": "O'qituvchilar"
+   },
+   {
+    "en": "A good teacher should be able to...",
+    "uz": "O'qituvchilar"
+   },
+   {
+    "en": "I don't think I'd have the patience.",
+    "uz": "O'qituvchilar"
+   },
+   {
+    "en": "Teachers really make a difference.",
+    "uz": "O'qituvchilar"
+   }
+  ],
+  "sample": "Looking back, I have mostly good memories of my school. My favourite subject was history, and I really excelled at it thanks to a brilliant teacher. I struggled with maths, though, and sometimes fell behind. The teachers were quite strict, and the curriculum was based too much on rote learning; we memorised a lot but rarely discussed ideas. One thing I'd change is that schools should focus more on critical thinking and practical skills, like financial literacy. I'd also add more extracurricular activities, such as debate clubs and coding courses.\n\nThe teacher who influenced me most was my English teacher in high school. What made her special was that she was incredibly inspiring and approachable; we were never afraid to make mistakes in her lessons. She always encouraged us to speak, even when our English was terrible. In my opinion, a good teacher should be knowledgeable, but more importantly patient and able to motivate students. Would I be a teacher? Probably not, because I don't think I'd have the patience, and sadly teachers are often underpaid. But I truly believe teachers can make a difference in children's lives.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Ta'lim va maktab va O'qituvchilar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 13,
+  "day": 13,
+  "title": "Learning Languages · Childhood Memories",
+  "uzTitle": "Til o'rganish · Bolalik xotiralari",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "What languages can you speak? How well?",
+   "Why are you learning English?",
+   "What is the most difficult part of learning English for you?",
+   "Describe how you learn new words.",
+   "Describe your first English lesson.",
+   "Which language would you like to learn next? Why?",
+   "Is it better to learn a language in a class or by yourself?",
+   "How can films and music help you learn English?",
+   "Describe a time you had to speak English in real life.",
+   "At what age should children start learning a foreign language?",
+   "What did you enjoy doing as a child?",
+   "Describe your best childhood memory.",
+   "Describe a toy or game you loved as a child.",
+   "Where did you spend your summer holidays as a child?",
+   "Describe your childhood best friend.",
+   "Tell me about a time you got into trouble as a child.",
+   "What did you want to be when you grew up? Why?",
+   "Is childhood today better or worse than in the past?",
+   "Describe a place from your childhood you would like to visit again.",
+   "What lessons from your childhood help you now?"
+  ],
+  "vocab": [
+   {
+    "en": "fluent",
+    "uz": "ravon"
+   },
+   {
+    "en": "native speaker",
+    "uz": "ona tili sohibi"
+   },
+   {
+    "en": "mother tongue",
+    "uz": "ona tili"
+   },
+   {
+    "en": "pick up",
+    "uz": "o'rganib olmoq (tabiiy ravishda)"
+   },
+   {
+    "en": "brush up on",
+    "uz": "qayta tiklamoq, mustahkamlamoq"
+   },
+   {
+    "en": "get the hang of",
+    "uz": "ko'nikib olmoq"
+   },
+   {
+    "en": "immerse yourself",
+    "uz": "to'liq sho'ng'imoq"
+   },
+   {
+    "en": "open doors",
+    "uz": "imkoniyat eshiklarini ochmoq"
+   },
+   {
+    "en": "carefree",
+    "uz": "tashvishsiz"
+   },
+   {
+    "en": "vivid memory",
+    "uz": "yorqin xotira"
+   },
+   {
+    "en": "mischievous",
+    "uz": "sho'x, shumtaka"
+   },
+   {
+    "en": "nostalgic",
+    "uz": "sog'inchli"
+   },
+   {
+    "en": "grow up",
+    "uz": "ulg'aymoq"
+   },
+   {
+    "en": "spend hours",
+    "uz": "soatlab vaqt o'tkazmoq"
+   },
+   {
+    "en": "look back on",
+    "uz": "eslamoq, ortga qaramoq"
+   },
+   {
+    "en": "cherish",
+    "uz": "qadrlamoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Apart from my mother tongue, I can speak...",
+    "uz": "Til o'rganish"
+   },
+   {
+    "en": "The main reason is that...",
+    "uz": "Til o'rganish"
+   },
+   {
+    "en": "The hardest part for me is...",
+    "uz": "Til o'rganish"
+   },
+   {
+    "en": "I've picked up a lot from...",
+    "uz": "Til o'rganish"
+   },
+   {
+    "en": "Practice makes perfect.",
+    "uz": "Til o'rganish"
+   },
+   {
+    "en": "When I was little, I used to...",
+    "uz": "Bolalik xotiralari"
+   },
+   {
+    "en": "One of my most vivid memories is...",
+    "uz": "Bolalik xotiralari"
+   },
+   {
+    "en": "I still remember...",
+    "uz": "Bolalik xotiralari"
+   },
+   {
+    "en": "Kids these days...",
+    "uz": "Bolalik xotiralari"
+   },
+   {
+    "en": "I look back on it with...",
+    "uz": "Bolalik xotiralari"
+   }
+  ],
+  "sample": "Apart from my mother tongue, Uzbek, I can speak Russian quite fluently, and I'm learning English. The main reason is that English opens doors: it's essential for studying abroad and getting a good job. The hardest part for me is speaking, because I know the grammar but I panic when I have to talk to a native speaker. I've picked up a lot of vocabulary from films and YouTube, and I'm slowly getting the hang of listening. I think the best way to learn is to immerse yourself in the language, and of course practice makes perfect.\n\nWhen I was little, I used to spend hours playing outside with the neighbours' kids; we were pretty mischievous and always getting into trouble. One of my most vivid memories is going to my grandparents' village every summer. I still remember picking apricots straight from the tree and swimming in the river. It was such a carefree time, and I look back on it with real nostalgia. I think childhood today is very different. Kids these days grow up with tablets and spend more time indoors. I really cherish my memories, and I hope children today still get to play outside.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Til o'rganish va Bolalik xotiralari.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 14,
+  "day": 14,
+  "title": "Celebrations & Festivals · Gifts",
+  "uzTitle": "Bayramlar · Sovg'alar",
+  "grammar": "Past Simple, Present Perfect",
+  "questions": [
+   "What is the most important holiday in your country? Describe it.",
+   "Describe how your family celebrates Navruz.",
+   "Describe a wedding you went to.",
+   "How do you celebrate your birthday?",
+   "Describe New Year in your family.",
+   "What special food do people cook for holidays?",
+   "Are traditional holidays still important for young people?",
+   "Describe a festival from another country you know about.",
+   "Do you prefer big or small celebrations? Why?",
+   "Describe the best party you have been to.",
+   "Do you like giving gifts or getting gifts more? Why?",
+   "Describe the best gift you have ever received.",
+   "Describe a gift you gave someone.",
+   "Are expensive gifts better than cheap ones?",
+   "Is money a good gift? Give your opinion.",
+   "Describe a handmade gift.",
+   "What gifts do people give at weddings in Uzbekistan?",
+   "How do you choose a gift for a friend?",
+   "Describe a gift you didn't like. What did you do?",
+   "What gift would you give your teacher? Why?"
+  ],
+  "vocab": [
+   {
+    "en": "festive atmosphere",
+    "uz": "bayramona muhit"
+   },
+   {
+    "en": "get together",
+    "uz": "yig'ilmoq"
+   },
+   {
+    "en": "traditional dish",
+    "uz": "milliy taom"
+   },
+   {
+    "en": "preserve traditions",
+    "uz": "an'analarni saqlamoq"
+   },
+   {
+    "en": "look forward to",
+    "uz": "intiqlik bilan kutmoq"
+   },
+   {
+    "en": "commercialised",
+    "uz": "tijoratlashgan"
+   },
+   {
+    "en": "celebrate",
+    "uz": "nishonlamoq"
+   },
+   {
+    "en": "symbolise",
+    "uz": "ramzi bo'lmoq"
+   },
+   {
+    "en": "thoughtful",
+    "uz": "o'ylab qilingan, e'tiborli"
+   },
+   {
+    "en": "sentimental value",
+    "uz": "ma'naviy qiymat"
+   },
+   {
+    "en": "handmade",
+    "uz": "qo'lda yasalgan"
+   },
+   {
+    "en": "it's the thought that counts",
+    "uz": "e'tibor muhim"
+   },
+   {
+    "en": "wrap",
+    "uz": "o'ramoq"
+   },
+   {
+    "en": "surprise",
+    "uz": "kutilmagan sovg'a"
+   },
+   {
+    "en": "practical",
+    "uz": "amaliy, foydali"
+   },
+   {
+    "en": "pricey",
+    "uz": "qimmat"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "One of the biggest celebrations is...",
+    "uz": "Bayramlar"
+   },
+   {
+    "en": "It symbolises...",
+    "uz": "Bayramlar"
+   },
+   {
+    "en": "What I love most is...",
+    "uz": "Bayramlar"
+   },
+   {
+    "en": "Everyone looks forward to it.",
+    "uz": "Bayramlar"
+   },
+   {
+    "en": "Although things have changed, ...",
+    "uz": "Bayramlar"
+   },
+   {
+    "en": "I enjoy giving gifts more than receiving them.",
+    "uz": "Sovg'alar"
+   },
+   {
+    "en": "The best gift I've ever got was...",
+    "uz": "Sovg'alar"
+   },
+   {
+    "en": "It meant a lot to me because...",
+    "uz": "Sovg'alar"
+   },
+   {
+    "en": "Personally, I don't think price matters.",
+    "uz": "Sovg'alar"
+   },
+   {
+    "en": "As the saying goes, ...",
+    "uz": "Sovg'alar"
+   }
+  ],
+  "sample": "One of the biggest celebrations in Uzbekistan is Navruz, which we celebrate on the twenty-first of March. It symbolises the beginning of spring and new life. Families get together, visit relatives and cook sumalak, a traditional dish that takes the whole night to prepare. What I love most is the festive atmosphere: there are concerts, fairs and everybody is in a good mood, so everyone looks forward to it. Although some festivals have become a bit commercialised, I think it's important to preserve traditions like Navruz, because they connect us with our history.\n\nHonestly, I enjoy giving gifts more than receiving them, because I love seeing people's reactions. The best gift I've ever got was a handmade photo album from my best friend for my eighteenth birthday. It meant a lot to me because it had sentimental value: it was full of our photos and little notes. Personally, I don't think price matters. A pricey present can feel empty, while a cheap but thoughtful one can be unforgettable. As the saying goes, it's the thought that counts. That said, I do like practical gifts, like books or headphones.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Bayramlar va Sovg'alar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 15,
+  "day": 15,
+  "title": "Environment & Pollution · Nature & Parks",
+  "uzTitle": "Atrof-muhit va ifloslanish · Tabiat va bog'lar",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "What environmental problems are there in your city or region?",
+   "Describe the problem of the Aral Sea. What happened and why?",
+   "What do you do to protect the environment?",
+   "Should plastic bags be banned? Give reasons.",
+   "Is air pollution a problem in your city? Describe it.",
+   "Who is more responsible for the environment: people or the government?",
+   "Describe a clean place and a dirty place you know.",
+   "How can schools teach children to protect nature?",
+   "Do you recycle? Why or why not?",
+   "What will happen if people don't protect the environment?",
+   "Do you like spending time in nature? What do you do there?",
+   "Describe your favourite park.",
+   "Describe a trip to the mountains or countryside.",
+   "Why are parks important in cities?",
+   "Do you prefer the mountains, the desert or the sea? Why?",
+   "Describe a beautiful natural place in Uzbekistan.",
+   "Should children spend more time outdoors?",
+   "Describe a picnic you had.",
+   "What animals and plants can you see near your home?",
+   "Should cities plant more trees? Explain."
+  ],
+  "vocab": [
+   {
+    "en": "air pollution",
+    "uz": "havo ifloslanishi"
+   },
+   {
+    "en": "carbon footprint",
+    "uz": "uglerod izi"
+   },
+   {
+    "en": "recycle",
+    "uz": "qayta ishlamoq"
+   },
+   {
+    "en": "single-use plastic",
+    "uz": "bir martalik plastik"
+   },
+   {
+    "en": "water shortage",
+    "uz": "suv tanqisligi"
+   },
+   {
+    "en": "sustainable",
+    "uz": "barqaror"
+   },
+   {
+    "en": "raise awareness",
+    "uz": "xabardorlikni oshirmoq"
+   },
+   {
+    "en": "tackle a problem",
+    "uz": "muammoni hal qilmoq"
+   },
+   {
+    "en": "green space",
+    "uz": "yashil hudud"
+   },
+   {
+    "en": "fresh air",
+    "uz": "toza havo"
+   },
+   {
+    "en": "recharge your batteries",
+    "uz": "kuch to'plamoq"
+   },
+   {
+    "en": "scenic",
+    "uz": "manzarali"
+   },
+   {
+    "en": "hiking",
+    "uz": "piyoda sayr (tog'da)"
+   },
+   {
+    "en": "peaceful",
+    "uz": "osoyishta"
+   },
+   {
+    "en": "urban",
+    "uz": "shahar (sifat)"
+   },
+   {
+    "en": "escape the hustle and bustle",
+    "uz": "shahar shovqinidan qochmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "One of the most serious issues is...",
+    "uz": "Atrof-muhit va ifloslanish"
+   },
+   {
+    "en": "Even small actions can...",
+    "uz": "Atrof-muhit va ifloslanish"
+   },
+   {
+    "en": "It's a shared responsibility.",
+    "uz": "Atrof-muhit va ifloslanish"
+   },
+   {
+    "en": "Governments need to take the lead.",
+    "uz": "Atrof-muhit va ifloslanish"
+   },
+   {
+    "en": "If nothing is done, ...",
+    "uz": "Atrof-muhit va ifloslanish"
+   },
+   {
+    "en": "I'm definitely an outdoor person.",
+    "uz": "Tabiat va bog'lar"
+   },
+   {
+    "en": "Whenever I get the chance, I...",
+    "uz": "Tabiat va bog'lar"
+   },
+   {
+    "en": "There's nothing like...",
+    "uz": "Tabiat va bog'lar"
+   },
+   {
+    "en": "It's essential for...",
+    "uz": "Tabiat va bog'lar"
+   },
+   {
+    "en": "Cities need more...",
+    "uz": "Tabiat va bog'lar"
+   }
+  ],
+  "sample": "One of the most serious issues in Uzbekistan is air pollution, especially in Tashkent in winter, and also water shortage, because of the Aral Sea disaster. I think even small actions can make a difference: we can recycle, avoid single-use plastic and use public transport to reduce our carbon footprint. But in my view, it's a shared responsibility. Individuals should change their habits, but governments need to take the lead by introducing strict laws and investing in sustainable energy. Schools should also raise awareness. If nothing is done to tackle these problems, the next generation will pay the price.\n\nI'm definitely an outdoor person. Whenever I get the chance, I go hiking in the Chimgan mountains, which are very scenic and only two hours from Tashkent. There's nothing like breathing fresh air after a busy week; it really helps me recharge my batteries. In the city there are some nice parks, like Magic City and the botanical garden, but I think we need more. Green spaces are essential for urban life, because they give people a peaceful place to escape the hustle and bustle, and they also reduce pollution and heat in summer.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Atrof-muhit va ifloslanish va Tabiat va bog'lar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 16,
+  "day": 16,
+  "title": "City vs Countryside · Neighbours",
+  "uzTitle": "Shahar va qishloq · Qo'shnilar",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "Do you live in a city or in the countryside? Describe it.",
+   "What are the advantages of living in a city?",
+   "What are the advantages of living in a village?",
+   "Where would you prefer to live? Why?",
+   "Why do young people move from villages to cities?",
+   "Describe a village you know.",
+   "Is life more expensive in the city? Give examples.",
+   "Where is it better to raise children? Explain.",
+   "How has village life changed in Uzbekistan?",
+   "Where would you like to live when you are old? Why?",
+   "Do you know your neighbours well? Describe them.",
+   "How do neighbours help each other in your mahalla?",
+   "Describe a time a neighbour helped you or your family.",
+   "What makes a good neighbour?",
+   "Describe a problem with neighbours. How was it solved?",
+   "Are neighbours closer in villages or in cities? Why?",
+   "Is the mahalla important in Uzbek life? Explain.",
+   "Do people know their neighbours less today than before?",
+   "Describe events your neighbours celebrate together.",
+   "Would you like to live next to your friends? Why?"
+  ],
+  "vocab": [
+   {
+    "en": "job opportunities",
+    "uz": "ish imkoniyatlari"
+   },
+   {
+    "en": "cost of living",
+    "uz": "yashash narxi"
+   },
+   {
+    "en": "amenities",
+    "uz": "qulayliklar (do'kon, shifoxona...)"
+   },
+   {
+    "en": "fast-paced",
+    "uz": "tez sur'atli"
+   },
+   {
+    "en": "tranquil",
+    "uz": "sokin"
+   },
+   {
+    "en": "overcrowded",
+    "uz": "haddan tashqari gavjum"
+   },
+   {
+    "en": "rural",
+    "uz": "qishloq (sifat)"
+   },
+   {
+    "en": "migrate",
+    "uz": "ko'chmoq"
+   },
+   {
+    "en": "mahalla",
+    "uz": "mahalla (o'zbek jamoasi)"
+   },
+   {
+    "en": "lend a hand",
+    "uz": "yordam qo'lini cho'zmoq"
+   },
+   {
+    "en": "on good terms",
+    "uz": "yaxshi munosabatda"
+   },
+   {
+    "en": "keep to themselves",
+    "uz": "o'z holicha yashamoq"
+   },
+   {
+    "en": "anonymous",
+    "uz": "notanish, begona"
+   },
+   {
+    "en": "sense of community",
+    "uz": "jamoa hissi"
+   },
+   {
+    "en": "rely on",
+    "uz": "ishonmoq, suyanmoq"
+   },
+   {
+    "en": "noisy",
+    "uz": "shovqinli"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "If I had to choose, I'd go for...",
+    "uz": "Shahar va qishloq"
+   },
+   {
+    "en": "The main draw of city life is...",
+    "uz": "Shahar va qishloq"
+   },
+   {
+    "en": "That said, ...",
+    "uz": "Shahar va qishloq"
+   },
+   {
+    "en": "It's no surprise that...",
+    "uz": "Shahar va qishloq"
+   },
+   {
+    "en": "In the long term, ...",
+    "uz": "Shahar va qishloq"
+   },
+   {
+    "en": "We're on good terms with...",
+    "uz": "Qo'shnilar"
+   },
+   {
+    "en": "In our culture, neighbours...",
+    "uz": "Qo'shnilar"
+   },
+   {
+    "en": "Whenever someone needs help, ...",
+    "uz": "Qo'shnilar"
+   },
+   {
+    "en": "Sadly, in big apartment blocks...",
+    "uz": "Qo'shnilar"
+   },
+   {
+    "en": "It's a pity that...",
+    "uz": "Qo'shnilar"
+   }
+  ],
+  "sample": "If I had to choose, I'd go for the city, at least while I'm young. The main draw of city life is the job opportunities, as well as amenities like universities, hospitals and entertainment. It's fast-paced and exciting. That said, cities can be overcrowded and noisy, and the cost of living is much higher. The countryside, by contrast, is tranquil and the air is clean, but there are fewer opportunities. So it's no surprise that young people migrate from rural areas to big cities. In the long term, though, I might move to the countryside when I retire.\n\nYes, we're on good terms with most of our neighbours. In Uzbek culture, the mahalla is very important, and neighbours are almost like family. Whenever someone has a wedding or a funeral, everyone lends a hand with cooking and organising. You can always rely on your neighbours. Sadly, things are changing in big apartment blocks, where people tend to keep to themselves and life feels a bit anonymous; some people don't even know who lives next door. It's a pity, because that sense of community is one of the best things about our culture.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Shahar va qishloq va Qo'shnilar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 17,
+  "day": 17,
+  "title": "Money & Saving · Advertising",
+  "uzTitle": "Pul va tejash · Reklama",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "Are you good at saving money? Explain.",
+   "What do you usually spend your money on?",
+   "Describe something you saved money for.",
+   "Should children get pocket money? Why?",
+   "Is it better to pay by card or in cash?",
+   "Describe a time you spent too much money.",
+   "Should schools teach children about money?",
+   "Can money make people happy? Give your opinion.",
+   "Is it a good idea to borrow money from friends?",
+   "What would you do if you had 10,000 dollars?",
+   "Where do you usually see adverts?",
+   "Describe an advert you remember. Why do you remember it?",
+   "Do adverts make you buy things? Give examples.",
+   "Are there too many adverts on the internet and TV?",
+   "Should adverts for children be controlled?",
+   "Describe a famous brand. Why is it popular?",
+   "Do bloggers' adverts influence people? How?",
+   "How would you advertise your learning centre or business?",
+   "Are adverts always honest? Give examples.",
+   "Describe a good slogan or logo."
+  ],
+  "vocab": [
+   {
+    "en": "budget",
+    "uz": "byudjet"
+   },
+   {
+    "en": "make ends meet",
+    "uz": "kun ko'rmoq"
+   },
+   {
+    "en": "spend on",
+    "uz": "sarflamoq"
+   },
+   {
+    "en": "save up for",
+    "uz": "... uchun pul yig'moq"
+   },
+   {
+    "en": "financially independent",
+    "uz": "moliyaviy mustaqil"
+   },
+   {
+    "en": "tight on money",
+    "uz": "puli kam, qiynalgan"
+   },
+   {
+    "en": "splash out",
+    "uz": "ko'p pul sarflamoq"
+   },
+   {
+    "en": "financial literacy",
+    "uz": "moliyaviy savodxonlik"
+   },
+   {
+    "en": "commercial",
+    "uz": "reklama roligi"
+   },
+   {
+    "en": "target audience",
+    "uz": "maqsadli auditoriya"
+   },
+   {
+    "en": "persuasive",
+    "uz": "ishontiruvchi"
+   },
+   {
+    "en": "misleading",
+    "uz": "chalg'ituvchi"
+   },
+   {
+    "en": "brand",
+    "uz": "brend"
+   },
+   {
+    "en": "endorse",
+    "uz": "reklama qilmoq (yulduzlar)"
+   },
+   {
+    "en": "catchy slogan",
+    "uz": "esda qoladigan shior"
+   },
+   {
+    "en": "manipulate",
+    "uz": "manipulyatsiya qilmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'd like to say I'm good at saving, but...",
+    "uz": "Pul va tejash"
+   },
+   {
+    "en": "Most of my money goes on...",
+    "uz": "Pul va tejash"
+   },
+   {
+    "en": "At the moment I'm saving up for...",
+    "uz": "Pul va tejash"
+   },
+   {
+    "en": "It's crucial that young people...",
+    "uz": "Pul va tejash"
+   },
+   {
+    "en": "I learnt the hard way that...",
+    "uz": "Pul va tejash"
+   },
+   {
+    "en": "To be honest, I try to ignore...",
+    "uz": "Reklama"
+   },
+   {
+    "en": "They're everywhere these days.",
+    "uz": "Reklama"
+   },
+   {
+    "en": "Companies are getting smarter at...",
+    "uz": "Reklama"
+   },
+   {
+    "en": "Whether we like it or not, ...",
+    "uz": "Reklama"
+   },
+   {
+    "en": "There should be stricter rules on...",
+    "uz": "Reklama"
+   }
+  ],
+  "sample": "I'd like to say I'm good at saving, but honestly, I'm not. Most of my money goes on food, transport and, to be honest, clothes. At the moment I'm saving up for a new laptop, so I've started keeping a budget, and it really helps. Sometimes I splash out on things I don't need and then I'm tight on money at the end of the month, so I learnt the hard way to plan. I think it's crucial that young people learn financial literacy at school, because it helps them become financially independent and make ends meet as adults.\n\nTo be honest, I try to ignore adverts, but they're everywhere these days: on YouTube, Instagram and huge billboards in the streets. Companies are getting smarter at reaching their target audience, using catchy slogans and famous bloggers who endorse their products. Whether we like it or not, adverts definitely influence what we buy, sometimes without us noticing. Some of them are really persuasive, but others are quite misleading, especially ads for diet pills or fast loans. I think there should be stricter rules on advertising to children, because they're easy to manipulate.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Pul va tejash va Reklama.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 18,
+  "day": 18,
+  "title": "Jobs & Careers · Ambition & Success",
+  "uzTitle": "Kasb va martaba · Maqsad va muvaffaqiyat",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "What job would you like to do in the future? Why?",
+   "What is more important: salary or enjoying your job?",
+   "Describe a job you would never do. Why?",
+   "Describe a person who has an interesting job.",
+   "What jobs are popular among young people in Uzbekistan?",
+   "Is it better to work for a company or for yourself?",
+   "How should you prepare for a job interview?",
+   "Is it good to change jobs often? Explain.",
+   "What jobs will be popular in 20 years?",
+   "Describe your first job or a job you did to earn money.",
+   "Are you an ambitious person? Give examples.",
+   "What does success mean to you?",
+   "Describe a successful person you know.",
+   "Describe a goal you achieved. How did you do it?",
+   "Is luck important for success?",
+   "Describe a time you failed. What did you learn?",
+   "What is your biggest goal for the next five years?",
+   "Do parents push children too hard to be successful?",
+   "Is it more important to be rich or happy?",
+   "What advice would you give a student who wants to succeed?"
+  ],
+  "vocab": [
+   {
+    "en": "job satisfaction",
+    "uz": "ishdan qoniqish"
+   },
+   {
+    "en": "career ladder",
+    "uz": "martaba zinapoyasi"
+   },
+   {
+    "en": "well-paid",
+    "uz": "yaxshi maoshli"
+   },
+   {
+    "en": "job security",
+    "uz": "ish barqarorligi"
+   },
+   {
+    "en": "dead-end job",
+    "uz": "istiqbolsiz ish"
+   },
+   {
+    "en": "be passionate about",
+    "uz": "... ga ishtiyoqmand bo'lmoq"
+   },
+   {
+    "en": "climb the ladder",
+    "uz": "martabada ko'tarilmoq"
+   },
+   {
+    "en": "burnout",
+    "uz": "charchab kuyib qolish"
+   },
+   {
+    "en": "ambitious",
+    "uz": "maqsadga intiluvchan"
+   },
+   {
+    "en": "set goals",
+    "uz": "maqsad qo'ymoq"
+   },
+   {
+    "en": "determination",
+    "uz": "qat'iyat"
+   },
+   {
+    "en": "hard work pays off",
+    "uz": "mehnat samarasini beradi"
+   },
+   {
+    "en": "overcome obstacles",
+    "uz": "to'siqlarni yengmoq"
+   },
+   {
+    "en": "achieve",
+    "uz": "erishmoq"
+   },
+   {
+    "en": "setback",
+    "uz": "muvaffaqiyatsizlik, orqaga ketish"
+   },
+   {
+    "en": "self-made",
+    "uz": "o'z kuchi bilan erishgan"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "My dream job would be...",
+    "uz": "Kasb va martaba"
+   },
+   {
+    "en": "What attracts me to it is...",
+    "uz": "Kasb va martaba"
+   },
+   {
+    "en": "It's a tough question, but...",
+    "uz": "Kasb va martaba"
+   },
+   {
+    "en": "Money isn't everything.",
+    "uz": "Kasb va martaba"
+   },
+   {
+    "en": "In my opinion, it depends on...",
+    "uz": "Kasb va martaba"
+   },
+   {
+    "en": "I'd describe myself as fairly ambitious.",
+    "uz": "Maqsad va muvaffaqiyat"
+   },
+   {
+    "en": "For me, success means...",
+    "uz": "Maqsad va muvaffaqiyat"
+   },
+   {
+    "en": "It's not only about..., it's also about...",
+    "uz": "Maqsad va muvaffaqiyat"
+   },
+   {
+    "en": "Luck plays a part, but...",
+    "uz": "Maqsad va muvaffaqiyat"
+   },
+   {
+    "en": "I firmly believe that...",
+    "uz": "Maqsad va muvaffaqiyat"
+   }
+  ],
+  "sample": "My dream job would be working as a project manager in an international company. What attracts me to it is the chance to work with people from different countries and solve real problems. It's a tough question whether salary or satisfaction is more important, but I'd say job satisfaction, because money isn't everything. If you're stuck in a dead-end job that you hate, a high salary won't stop you burning out. As for changing jobs, in my opinion it depends: young people should try different things, but changing too often can hurt your job security.\n\nI'd describe myself as fairly ambitious. I always set goals, for example getting a high IELTS score this year. For me, success isn't only about money or status; it's also about being happy with what you do and having good relationships. Of course, luck plays a part, like being in the right place at the right time, but I firmly believe that hard work pays off. Most self-made people had to overcome obstacles and many setbacks before they achieved anything. So determination is far more important than luck in the long run.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Kasb va martaba va Maqsad va muvaffaqiyat.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 19,
+  "day": 19,
+  "title": "Art & Museums · History",
+  "uzTitle": "San'at va muzeylar · Tarix",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "Do you like art? What kind?",
+   "Describe a museum you have visited.",
+   "Describe a painting or piece of art you like.",
+   "Should museums be free for everyone?",
+   "Describe traditional Uzbek art. (miniatures, ceramics, embroidery)",
+   "Is art important at school? Why?",
+   "Can you draw or paint? Would you like to learn?",
+   "Do young people visit museums? Why or why not?",
+   "Describe an exhibition you would like to see.",
+   "Is street art (graffiti) art or vandalism? Give your opinion.",
+   "Do you like history? Why or why not?",
+   "Describe a historical place in Uzbekistan.",
+   "Describe a famous person from history you admire.",
+   "Why should we study history?",
+   "What period of history would you like to visit? Why?",
+   "Describe a historical event your grandparents told you about.",
+   "Is it better to learn history from books, films or trips?",
+   "Describe the history of your city or town.",
+   "Should old buildings be protected? Why?",
+   "What can we learn from the mistakes of the past?"
+  ],
+  "vocab": [
+   {
+    "en": "masterpiece",
+    "uz": "shoh asar"
+   },
+   {
+    "en": "exhibition",
+    "uz": "ko'rgazma"
+   },
+   {
+    "en": "appreciate",
+    "uz": "qadrlamoq"
+   },
+   {
+    "en": "abstract",
+    "uz": "mavhum"
+   },
+   {
+    "en": "cultural heritage",
+    "uz": "madaniy meros"
+   },
+   {
+    "en": "gallery",
+    "uz": "galereya"
+   },
+   {
+    "en": "artistic",
+    "uz": "san'atga oid, badiiy"
+   },
+   {
+    "en": "accessible",
+    "uz": "hammaga ochiq, oson"
+   },
+   {
+    "en": "ancient",
+    "uz": "qadimiy"
+   },
+   {
+    "en": "era",
+    "uz": "davr"
+   },
+   {
+    "en": "historical figure",
+    "uz": "tarixiy shaxs"
+   },
+   {
+    "en": "civilisation",
+    "uz": "sivilizatsiya"
+   },
+   {
+    "en": "learn from mistakes",
+    "uz": "xatolardan saboq olmoq"
+   },
+   {
+    "en": "fascinating",
+    "uz": "juda qiziqarli"
+   },
+   {
+    "en": "legacy",
+    "uz": "meros"
+   },
+   {
+    "en": "shape the future",
+    "uz": "kelajakni shakllantirmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I wouldn't say I'm an art expert, but...",
+    "uz": "San'at va muzeylar"
+   },
+   {
+    "en": "I really appreciate...",
+    "uz": "San'at va muzeylar"
+   },
+   {
+    "en": "The last exhibition I went to was...",
+    "uz": "San'at va muzeylar"
+   },
+   {
+    "en": "I'm in favour of...",
+    "uz": "San'at va muzeylar"
+   },
+   {
+    "en": "It would encourage more people to...",
+    "uz": "San'at va muzeylar"
+   },
+   {
+    "en": "I find history absolutely fascinating.",
+    "uz": "Tarix"
+   },
+   {
+    "en": "The period that interests me most is...",
+    "uz": "Tarix"
+   },
+   {
+    "en": "What's interesting is that...",
+    "uz": "Tarix"
+   },
+   {
+    "en": "Without history, we wouldn't...",
+    "uz": "Tarix"
+   },
+   {
+    "en": "History tends to repeat itself.",
+    "uz": "Tarix"
+   }
+  ],
+  "sample": "I wouldn't say I'm an art expert, but I really appreciate traditional art, like Uzbek miniatures and ceramics. Abstract art is a bit hard for me to understand. I don't visit museums very often, maybe twice a year. The last exhibition I went to was at the Museum of Applied Arts in Tashkent, and some of the embroidery there was a real masterpiece. As for whether museums should be free, I'm in favour of it, at least for students. Our cultural heritage should be accessible to everyone, and free entry would encourage more young people to visit.\n\nI find history absolutely fascinating, especially the history of my own country. The period that interests me most is the Timurid era, when Samarkand was one of the most important cities in the world. What's interesting is that scientists like Ulugh Beg made discoveries in astronomy that were centuries ahead of Europe. His legacy is still visible today. I think we should study history because it helps us understand who we are and learn from the mistakes of the past. History tends to repeat itself, so knowing it can help us shape the future.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: San'at va muzeylar va Tarix.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 20,
+  "day": 20,
+  "title": "Animals & Pets · Plants & Gardening",
+  "uzTitle": "Hayvonlar va uy hayvonlari · O'simliklar va bog'dorchilik",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "Do you have a pet? Describe it or the pet you would like.",
+   "Why do people keep pets?",
+   "Is a cat or a dog a better pet? Explain.",
+   "Describe an animal you saw in a zoo or in nature.",
+   "Should wild animals be kept in zoos?",
+   "Describe a pet you had as a child.",
+   "What can children learn from looking after a pet?",
+   "What animals are important in Uzbek villages?",
+   "Describe your favourite wild animal.",
+   "How can we protect animals in danger?",
+   "Do you have plants at home? Describe them.",
+   "Have you ever grown fruit or vegetables? Describe it.",
+   "Describe a garden you know.",
+   "Why do people enjoy gardening?",
+   "Describe the fruit trees in your region.",
+   "Is home-grown food better than food from the shop?",
+   "Should children learn gardening at school?",
+   "Describe flowers people give on special days.",
+   "Would you like a house with a garden? Why?",
+   "How do plants make our homes and cities better?"
+  ],
+  "vocab": [
+   {
+    "en": "companion",
+    "uz": "hamroh"
+   },
+   {
+    "en": "loyal",
+    "uz": "sodiq"
+   },
+   {
+    "en": "endangered species",
+    "uz": "yo'qolib ketish xavfidagi turlar"
+   },
+   {
+    "en": "in captivity",
+    "uz": "asirlikda (qafasda)"
+   },
+   {
+    "en": "natural habitat",
+    "uz": "tabiiy yashash muhiti"
+   },
+   {
+    "en": "look after",
+    "uz": "qaramoq"
+   },
+   {
+    "en": "animal welfare",
+    "uz": "hayvonlar farovonligi"
+   },
+   {
+    "en": "responsibility",
+    "uz": "mas'uliyat"
+   },
+   {
+    "en": "houseplant",
+    "uz": "xona o'simligi"
+   },
+   {
+    "en": "green fingers",
+    "uz": "bog'dorchilikka qobiliyat"
+   },
+   {
+    "en": "water the plants",
+    "uz": "gullarga suv quymoq"
+   },
+   {
+    "en": "harvest",
+    "uz": "hosil"
+   },
+   {
+    "en": "grow vegetables",
+    "uz": "sabzavot yetishtirmoq"
+   },
+   {
+    "en": "relaxing",
+    "uz": "dam beruvchi"
+   },
+   {
+    "en": "organic",
+    "uz": "organik, kimyoviy o'g'itsiz"
+   },
+   {
+    "en": "wither",
+    "uz": "so'lib qolmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I've got a... called...",
+    "uz": "Hayvonlar va uy hayvonlari"
+   },
+   {
+    "en": "Pets can be great company.",
+    "uz": "Hayvonlar va uy hayvonlari"
+   },
+   {
+    "en": "Owning a pet teaches...",
+    "uz": "Hayvonlar va uy hayvonlari"
+   },
+   {
+    "en": "I have mixed feelings about...",
+    "uz": "Hayvonlar va uy hayvonlari"
+   },
+   {
+    "en": "On the one hand... on the other hand...",
+    "uz": "Hayvonlar va uy hayvonlari"
+   },
+   {
+    "en": "We've got quite a few...",
+    "uz": "O'simliklar va bog'dorchilik"
+   },
+   {
+    "en": "I don't really have green fingers.",
+    "uz": "O'simliklar va bog'dorchilik"
+   },
+   {
+    "en": "My grandparents grow...",
+    "uz": "O'simliklar va bog'dorchilik"
+   },
+   {
+    "en": "There's something satisfying about...",
+    "uz": "O'simliklar va bog'dorchilik"
+   },
+   {
+    "en": "It's a way to connect with nature.",
+    "uz": "O'simliklar va bog'dorchilik"
+   }
+  ],
+  "sample": "Yes, I've got a cat called Barsik; he's three years old and very lazy. I think people keep pets because they're great companions, especially for older people who live alone, and dogs are incredibly loyal. Owning a pet also teaches children responsibility, because they have to look after another living creature. As for zoos, I have mixed feelings. On the one hand, keeping animals in captivity seems cruel, because they can't live in their natural habitat. On the other hand, modern zoos help protect endangered species, so if animal welfare is a priority, they can be useful.\n\nWe've got quite a few houseplants at home, but my mum looks after them, because I don't really have green fingers; every plant I try to grow eventually withers. My grandparents, however, have a big garden in the village where they grow tomatoes, cucumbers and fruit trees. When I was a child, I used to help them with the harvest. I think people enjoy gardening because it's relaxing and there's something satisfying about eating food you grew yourself. It's organic and it tastes much better. Also, it's a way to connect with nature.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Hayvonlar va uy hayvonlari va O'simliklar va bog'dorchilik.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 21,
+  "day": 21,
+  "title": "Time Management · Stress",
+  "uzTitle": "Vaqtni boshqarish · Stress",
+  "grammar": "Fikr bildirish: I think / On the one hand… on the other hand",
+  "questions": [
+   "Are you good at managing your time? Give examples.",
+   "How do you plan your day or week?",
+   "Describe a time you were late for something important.",
+   "What things waste your time? How can you stop them?",
+   "Do you make to-do lists? Do they help?",
+   "Describe a very busy day you had.",
+   "Is it better to do many things at once or one thing at a time?",
+   "How can students manage time before exams?",
+   "Describe a person who is always on time.",
+   "If you had 2 extra hours every day, what would you do?",
+   "What makes you feel stressed?",
+   "How do you deal with stress?",
+   "Describe a stressful situation and how you handled it.",
+   "Are students more stressed than workers? Explain.",
+   "Are people more stressed today than in the past?",
+   "How can sport help with stress?",
+   "Describe a place where you feel relaxed.",
+   "Who do you talk to when you have a problem?",
+   "How can parents help children who are stressed?",
+   "Give advice to a friend who is stressed before exams."
+  ],
+  "vocab": [
+   {
+    "en": "procrastinate",
+    "uz": "ishni ortga surmoq"
+   },
+   {
+    "en": "prioritise",
+    "uz": "ustuvorlikni belgilamoq"
+   },
+   {
+    "en": "to-do list",
+    "uz": "vazifalar ro'yxati"
+   },
+   {
+    "en": "be on time",
+    "uz": "o'z vaqtida bo'lmoq"
+   },
+   {
+    "en": "last minute",
+    "uz": "oxirgi daqiqada"
+   },
+   {
+    "en": "time-waster",
+    "uz": "vaqtni o'g'irlovchi narsa"
+   },
+   {
+    "en": "get things done",
+    "uz": "ishlarni bitirmoq"
+   },
+   {
+    "en": "organised",
+    "uz": "tartibli"
+   },
+   {
+    "en": "under pressure",
+    "uz": "bosim ostida"
+   },
+   {
+    "en": "overwhelmed",
+    "uz": "juda ezilgan, toliqqan"
+   },
+   {
+    "en": "cope with",
+    "uz": "yengib o'tmoq, bardosh bermoq"
+   },
+   {
+    "en": "anxiety",
+    "uz": "xavotir"
+   },
+   {
+    "en": "let off steam",
+    "uz": "bug'ini chiqarmoq"
+   },
+   {
+    "en": "take a break",
+    "uz": "tanaffus qilmoq"
+   },
+   {
+    "en": "burn out",
+    "uz": "kuyib qolmoq (charchoq)"
+   },
+   {
+    "en": "peace of mind",
+    "uz": "xotirjamlik"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm much better than I used to be.",
+    "uz": "Vaqtni boshqarish"
+   },
+   {
+    "en": "The trick is to...",
+    "uz": "Vaqtni boshqarish"
+   },
+   {
+    "en": "My biggest weakness is...",
+    "uz": "Vaqtni boshqarish"
+   },
+   {
+    "en": "I've found that...",
+    "uz": "Vaqtni boshqarish"
+   },
+   {
+    "en": "It's all about...",
+    "uz": "Vaqtni boshqarish"
+   },
+   {
+    "en": "The main thing that stresses me out is...",
+    "uz": "Stress"
+   },
+   {
+    "en": "When I feel overwhelmed, I...",
+    "uz": "Stress"
+   },
+   {
+    "en": "It really helps me to...",
+    "uz": "Stress"
+   },
+   {
+    "en": "I'd say yes, because...",
+    "uz": "Stress"
+   },
+   {
+    "en": "Everybody has their own way of...",
+    "uz": "Stress"
+   }
+  ],
+  "sample": "I'm much better at managing my time than I used to be. In the past I used to procrastinate all the time and do everything at the last minute, which was really stressful. Now I write a to-do list every evening and prioritise the most important tasks. I've found that the trick is to do the hardest thing first, in the morning, when my mind is fresh. My biggest weakness is still my phone; social media is a huge time-waster. I think people waste time because they aren't organised. In the end, it's all about discipline.\n\nThe main thing that stresses me out is exams; I feel under pressure because my parents expect high results. When I feel overwhelmed, I take a break and go for a walk or play football to let off steam. It really helps me to talk to a friend too, because sharing a problem makes it smaller. I'd say people today are definitely more stressed than in the past, because we're always online and there's constant pressure to be successful. Many young people burn out before they're thirty. Everybody has their own way of coping with stress, but peace of mind is priceless.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Vaqtni boshqarish va Stress.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 22,
+  "day": 22,
+  "title": "Celebrities · Role Models",
+  "uzTitle": "Mashhur insonlar · Ibrat namunalari",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "Do you follow any famous people? Who and why?",
+   "Describe a famous person from Uzbekistan.",
+   "Why are people interested in celebrities' lives?",
+   "Would you like to be famous? Why or why not?",
+   "Is it difficult to be a celebrity? Explain.",
+   "Do celebrities earn too much money?",
+   "Describe a famous person you would like to meet. What would you ask them?",
+   "Should celebrities be good role models for young people?",
+   "How do people become famous today compared to the past?",
+   "Describe a celebrity who helps other people.",
+   "Who is your role model? Why?",
+   "Describe a person in your family who inspires you.",
+   "Why do young people need role models?",
+   "Can ordinary people be role models? Give examples.",
+   "Describe a teacher or coach who was a good example for you.",
+   "What qualities should a role model have?",
+   "Are you a role model for someone? How?",
+   "Describe a person who changed your life.",
+   "Can a bad role model influence children? How?",
+   "Describe someone who succeeded after many problems."
+  ],
+  "vocab": [
+   {
+    "en": "fame",
+    "uz": "shuhrat"
+   },
+   {
+    "en": "in the spotlight",
+    "uz": "diqqat markazida"
+   },
+   {
+    "en": "paparazzi",
+    "uz": "paparatsi"
+   },
+   {
+    "en": "privacy",
+    "uz": "shaxsiy hayot daxlsizligi"
+   },
+   {
+    "en": "influence",
+    "uz": "ta'sir"
+   },
+   {
+    "en": "idolise",
+    "uz": "sig'inmoq, butlashtirmoq"
+   },
+   {
+    "en": "rise to fame",
+    "uz": "mashhur bo'lmoq"
+   },
+   {
+    "en": "public figure",
+    "uz": "jamoat arbobi"
+   },
+   {
+    "en": "role model",
+    "uz": "ibrat namunasi"
+   },
+   {
+    "en": "admire",
+    "uz": "qoyil qolmoq"
+   },
+   {
+    "en": "inspire",
+    "uz": "ilhomlantirmoq"
+   },
+   {
+    "en": "humble",
+    "uz": "kamtar"
+   },
+   {
+    "en": "resilient",
+    "uz": "chidamli, bardoshli"
+   },
+   {
+    "en": "set an example",
+    "uz": "o'rnak bo'lmoq"
+   },
+   {
+    "en": "down-to-earth",
+    "uz": "oddiy, kamtarin"
+   },
+   {
+    "en": "follow in someone's footsteps",
+    "uz": "kimningdir izidan bormoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I don't really follow celebrities, except...",
+    "uz": "Mashhur insonlar"
+   },
+   {
+    "en": "People are curious about...",
+    "uz": "Mashhur insonlar"
+   },
+   {
+    "en": "It must be hard to...",
+    "uz": "Mashhur insonlar"
+   },
+   {
+    "en": "Like it or not, they...",
+    "uz": "Mashhur insonlar"
+   },
+   {
+    "en": "With fame comes responsibility.",
+    "uz": "Mashhur insonlar"
+   },
+   {
+    "en": "The person I admire most is...",
+    "uz": "Ibrat namunalari"
+   },
+   {
+    "en": "What I admire about him is...",
+    "uz": "Ibrat namunalari"
+   },
+   {
+    "en": "She's living proof that...",
+    "uz": "Ibrat namunalari"
+   },
+   {
+    "en": "Young people need someone to...",
+    "uz": "Ibrat namunalari"
+   },
+   {
+    "en": "You don't have to be famous to...",
+    "uz": "Ibrat namunalari"
+   }
+  ],
+  "sample": "I don't really follow celebrities, except a few footballers and some educational bloggers. I think people are curious about famous people's lives because they look glamorous and exciting, and some fans even idolise them. However, it must be hard to be in the spotlight all the time; celebrities have almost no privacy, and paparazzi follow them everywhere. As for responsibility, like it or not, they have a huge influence on young people. So I believe that with fame comes responsibility, and public figures should be careful about what they say and do online.\n\nThe person I admire most is my grandfather. He grew up in a poor village, but he managed to become a doctor and helped hundreds of people. What I admire about him is that he's incredibly resilient, and yet humble and down-to-earth. He's living proof that hard work can change your life, and I'd love to follow in his footsteps in some way. I think young people need role models to show them what's possible and to set an example. And you don't have to be famous to inspire others; ordinary people like teachers or parents are often the best role models.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Mashhur insonlar va Ibrat namunalari.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 23,
+  "day": 23,
+  "title": "News & Media · Science",
+  "uzTitle": "Yangiliklar va OAV · Fan",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "How do you usually get the news?",
+   "Describe an important piece of news you heard recently.",
+   "Do you trust the news on Telegram and Instagram? Why?",
+   "Is fake news a big problem? Give examples.",
+   "Do young people read newspapers today?",
+   "Describe a good news story that made you happy.",
+   "Should children watch the news?",
+   "Is it important to know what happens in the world? Why?",
+   "Describe a TV or radio programme your parents like.",
+   "How will people get the news in 20 years?",
+   "Did you like science at school? Which subject?",
+   "Describe an important invention. How did it change life?",
+   "Describe a science experiment you did or saw.",
+   "Should governments spend money on space travel?",
+   "Describe a famous scientist you know about.",
+   "Would you like to be a scientist? Why?",
+   "How has medicine changed people's lives?",
+   "Should science be taught in a more practical way?",
+   "What invention would you like to see in the future?",
+   "Is science always good for people? Give your opinion."
+  ],
+  "vocab": [
+   {
+    "en": "headline",
+    "uz": "sarlavha"
+   },
+   {
+    "en": "reliable source",
+    "uz": "ishonchli manba"
+   },
+   {
+    "en": "biased",
+    "uz": "xolis bo'lmagan"
+   },
+   {
+    "en": "fake news",
+    "uz": "soxta yangilik"
+   },
+   {
+    "en": "stay informed",
+    "uz": "xabardor bo'lmoq"
+   },
+   {
+    "en": "fact-check",
+    "uz": "tekshirmoq"
+   },
+   {
+    "en": "breaking news",
+    "uz": "tezkor xabar"
+   },
+   {
+    "en": "mainstream media",
+    "uz": "asosiy ommaviy axborot vositalari"
+   },
+   {
+    "en": "breakthrough",
+    "uz": "katta kashfiyot"
+   },
+   {
+    "en": "research",
+    "uz": "tadqiqot"
+   },
+   {
+    "en": "experiment",
+    "uz": "tajriba"
+   },
+   {
+    "en": "groundbreaking",
+    "uz": "inqilobiy, yangi yo'l ochuvchi"
+   },
+   {
+    "en": "vaccine",
+    "uz": "vaksina"
+   },
+   {
+    "en": "funding",
+    "uz": "moliyalashtirish"
+   },
+   {
+    "en": "space exploration",
+    "uz": "kosmosni tadqiq qilish"
+   },
+   {
+    "en": "benefit humanity",
+    "uz": "insoniyatga foyda keltirmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "These days I mostly get my news from...",
+    "uz": "Yangiliklar va OAV"
+   },
+   {
+    "en": "I tend to be a bit sceptical.",
+    "uz": "Yangiliklar va OAV"
+   },
+   {
+    "en": "It's always worth checking...",
+    "uz": "Yangiliklar va OAV"
+   },
+   {
+    "en": "It's become a serious issue because...",
+    "uz": "Yangiliklar va OAV"
+   },
+   {
+    "en": "The problem is that...",
+    "uz": "Yangiliklar va OAV"
+   },
+   {
+    "en": "I was fascinated by...",
+    "uz": "Fan"
+   },
+   {
+    "en": "I'd say the most important discovery is...",
+    "uz": "Fan"
+   },
+   {
+    "en": "It completely changed...",
+    "uz": "Fan"
+   },
+   {
+    "en": "It's a controversial issue.",
+    "uz": "Fan"
+   },
+   {
+    "en": "Personally, I think it's worth it because...",
+    "uz": "Fan"
+   }
+  ],
+  "sample": "These days I mostly get my news from Telegram channels and news websites; I rarely watch TV. I try to stay informed, but I tend to be a bit sceptical, because many sources are biased or just want clicks with dramatic headlines. It's always worth checking whether the information comes from a reliable source. Fake news has become a serious issue, because it spreads so fast on social media, much faster than the truth. The problem is that most people don't fact-check anything; they just share it. I think schools should teach media literacy.\n\nAt school I was fascinated by chemistry, mainly because of the experiments. I'd say the most important scientific discovery is probably antibiotics, or vaccines, because they completely changed medicine and saved millions of lives. That was a real breakthrough. As for space exploration, it's a controversial issue. Some people say the funding should go to poverty and healthcare instead. Personally, I think it's worth it, because research in space has led to groundbreaking technology, like GPS and satellite communication, which benefit humanity in everyday life.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Yangiliklar va OAV va Fan.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 24,
+  "day": 24,
+  "title": "Tourism · Culture & Traditions",
+  "uzTitle": "Turizm · Madaniyat va an'analar",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "Is tourism important for Uzbekistan? Why?",
+   "Describe a place you would show a foreign tourist.",
+   "Plan a 3-day trip in Uzbekistan for a foreign friend.",
+   "What problems can tourism bring to a city?",
+   "Describe a tourist attraction you have visited.",
+   "Do you prefer guided tours or travelling on your own?",
+   "What souvenirs should tourists buy in Uzbekistan?",
+   "How can Uzbekistan attract more tourists?",
+   "Describe a time you met a tourist or a foreigner.",
+   "Would you like to work in tourism? Why?",
+   "Describe an Uzbek tradition you like.",
+   "What traditions does your family keep?",
+   "Describe traditional Uzbek hospitality.",
+   "Are young people losing interest in traditions?",
+   "Describe a tradition from another country.",
+   "Should old traditions change with time? Explain.",
+   "What traditional food or clothes are important in your culture?",
+   "Describe a traditional wedding or ceremony.",
+   "How can we keep our traditions alive?",
+   "What would you tell a foreigner about Uzbek culture?"
+  ],
+  "vocab": [
+   {
+    "en": "tourist attraction",
+    "uz": "sayyohlik obyekti"
+   },
+   {
+    "en": "boost the economy",
+    "uz": "iqtisodiyotni ko'tarmoq"
+   },
+   {
+    "en": "must-see",
+    "uz": "albatta ko'rish kerak bo'lgan"
+   },
+   {
+    "en": "mass tourism",
+    "uz": "ommaviy turizm"
+   },
+   {
+    "en": "souvenir",
+    "uz": "esdalik sovg'a"
+   },
+   {
+    "en": "authentic",
+    "uz": "asl, haqiqiy"
+   },
+   {
+    "en": "overcrowded",
+    "uz": "gavjum"
+   },
+   {
+    "en": "cultural exchange",
+    "uz": "madaniy almashinuv"
+   },
+   {
+    "en": "customs",
+    "uz": "urf-odatlar"
+   },
+   {
+    "en": "pass down",
+    "uz": "avloddan-avlodga o'tkazmoq"
+   },
+   {
+    "en": "identity",
+    "uz": "o'ziga xoslik"
+   },
+   {
+    "en": "globalisation",
+    "uz": "globallashuv"
+   },
+   {
+    "en": "westernised",
+    "uz": "g'arblashgan"
+   },
+   {
+    "en": "respect for elders",
+    "uz": "kattalarga hurmat"
+   },
+   {
+    "en": "deeply rooted",
+    "uz": "chuqur ildiz otgan"
+   },
+   {
+    "en": "modernise",
+    "uz": "zamonaviylashtirmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Tourism is booming in...",
+    "uz": "Turizm"
+   },
+   {
+    "en": "If someone visited my country, I'd tell them...",
+    "uz": "Turizm"
+   },
+   {
+    "en": "It's a must-see.",
+    "uz": "Turizm"
+   },
+   {
+    "en": "The other side of the coin is...",
+    "uz": "Turizm"
+   },
+   {
+    "en": "It needs to be managed carefully.",
+    "uz": "Turizm"
+   },
+   {
+    "en": "Our culture is deeply rooted in...",
+    "uz": "Madaniyat va an'analar"
+   },
+   {
+    "en": "One tradition I really value is...",
+    "uz": "Madaniyat va an'analar"
+   },
+   {
+    "en": "To some extent, yes.",
+    "uz": "Madaniyat va an'analar"
+   },
+   {
+    "en": "It's important to strike a balance between...",
+    "uz": "Madaniyat va an'analar"
+   },
+   {
+    "en": "We shouldn't lose sight of...",
+    "uz": "Madaniyat va an'analar"
+   }
+  ],
+  "sample": "Tourism is booming in Uzbekistan right now, and it really helps boost the economy and create jobs. If someone visited my country, I'd tell them that Samarkand and Bukhara are a must-see; the Registan square is breathtaking. Khiva is also amazing because it feels authentic, like a living museum. Tourism also encourages cultural exchange. But the other side of the coin is that mass tourism can damage historical sites and make some places overcrowded, while prices go up for local people. So I think it needs to be managed carefully.\n\nOur culture is deeply rooted in family values and hospitality. One tradition I really value is respect for elders; we always stand up when an older person enters the room. Many customs, like big weddings and cooking plov together, are passed down from generation to generation. Are young people losing interest? To some extent, yes. Globalisation means that young people are becoming more westernised in their clothes and music. I don't think that's entirely bad, but it's important to strike a balance between modernising and keeping our identity. We shouldn't lose sight of who we are.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Turizm va Madaniyat va an'analar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 25,
+  "day": 25,
+  "title": "Rules & Laws · Volunteering & Helping Others",
+  "uzTitle": "Qoidalar va qonunlar · Ko'ngillilik va yordam",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "What rules did you have at school? Were they fair?",
+   "What rules do you have at home?",
+   "Why do we need rules?",
+   "Describe a time you broke a rule. What happened?",
+   "Should parents be strict? Explain.",
+   "What traffic rules do people often break?",
+   "Are fines a good way to stop bad behaviour?",
+   "Describe a new rule you would make for your city.",
+   "Should there be rules for using phones in class?",
+   "Are rules for children and adults different? Why?",
+   "Have you ever helped someone you didn't know? Describe it.",
+   "Have you ever done volunteer work? Describe it or what you would like to do.",
+   "Why do people volunteer?",
+   "How do people help each other in Uzbekistan? (hashar, charity)",
+   "Should volunteering be compulsory for students?",
+   "Describe a charity or organisation that helps people.",
+   "How can young people help old people?",
+   "Describe a time someone helped you.",
+   "Is it better to give money or time? Explain.",
+   "What can you do this month to help your community?"
+  ],
+  "vocab": [
+   {
+    "en": "obey the rules",
+    "uz": "qoidalarga bo'ysunmoq"
+   },
+   {
+    "en": "break the rules",
+    "uz": "qoidani buzmoq"
+   },
+   {
+    "en": "strict",
+    "uz": "qattiq"
+   },
+   {
+    "en": "enforce",
+    "uz": "majburiy ijro etmoq"
+   },
+   {
+    "en": "fine",
+    "uz": "jarima"
+   },
+   {
+    "en": "discipline",
+    "uz": "intizom"
+   },
+   {
+    "en": "chaos",
+    "uz": "tartibsizlik"
+   },
+   {
+    "en": "deter",
+    "uz": "to'xtatib qolmoq (qo'rquv orqali)"
+   },
+   {
+    "en": "volunteer",
+    "uz": "ko'ngilli"
+   },
+   {
+    "en": "charity",
+    "uz": "xayriya"
+   },
+   {
+    "en": "give back to the community",
+    "uz": "jamiyatga qaytarmoq"
+   },
+   {
+    "en": "fundraise",
+    "uz": "mablag' yig'moq"
+   },
+   {
+    "en": "rewarding",
+    "uz": "qoniqarli"
+   },
+   {
+    "en": "those in need",
+    "uz": "muhtojlar"
+   },
+   {
+    "en": "compulsory",
+    "uz": "majburiy"
+   },
+   {
+    "en": "sense of purpose",
+    "uz": "maqsad hissi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Back at school, we had to...",
+    "uz": "Qoidalar va qonunlar"
+   },
+   {
+    "en": "Without rules, there would be...",
+    "uz": "Qoidalar va qonunlar"
+   },
+   {
+    "en": "Rules are only effective if...",
+    "uz": "Qoidalar va qonunlar"
+   },
+   {
+    "en": "Rather than punishing..., we should...",
+    "uz": "Qoidalar va qonunlar"
+   },
+   {
+    "en": "It's not so black and white.",
+    "uz": "Qoidalar va qonunlar"
+   },
+   {
+    "en": "Yes, last year I volunteered at...",
+    "uz": "Ko'ngillilik va yordam"
+   },
+   {
+    "en": "It was one of the most rewarding experiences.",
+    "uz": "Ko'ngillilik va yordam"
+   },
+   {
+    "en": "People do it for different reasons.",
+    "uz": "Ko'ngillilik va yordam"
+   },
+   {
+    "en": "I'm not sure it should be compulsory, because...",
+    "uz": "Ko'ngillilik va yordam"
+   },
+   {
+    "en": "Even a small effort...",
+    "uz": "Ko'ngillilik va yordam"
+   }
+  ],
+  "sample": "Back at school we had quite strict rules: we had to wear a uniform, and using phones in class was forbidden. Of course, I sometimes broke the rules, like everyone. But I definitely think rules are necessary, because without them there would be chaos. However, rules are only effective if they're enforced fairly. As for punishments, it's not so black and white. Fines for things like speeding do deter people, but for young people, I think rather than just punishing them, we should explain why the rule matters. Real discipline comes from understanding, not fear.\n\nYes, last year I volunteered at an orphanage with some classmates; we helped kids with homework and organised games. It was one of the most rewarding experiences of my life. People volunteer for different reasons: some want to give back to the community, some want to help those in need, and others want experience for their CV. I think it also gives people a sense of purpose. I'm not sure volunteering should be compulsory, because if people are forced, it loses its meaning. But schools should definitely encourage it, because even a small effort can change someone's life.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Qoidalar va qonunlar va Ko'ngillilik va yordam.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 26,
+  "day": 26,
+  "title": "Climate Change · Future Plans",
+  "uzTitle": "Iqlim o'zgarishi · Kelajak rejalari",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "What is climate change? Explain in simple words.",
+   "Is the weather in your region changing? Give examples.",
+   "What causes climate change?",
+   "What can people do every day to help the planet?",
+   "What should governments do about climate change?",
+   "Is water shortage a problem in Uzbekistan? Explain.",
+   "Should people use solar energy more? Why?",
+   "Are electric cars a good idea? Give your opinion.",
+   "How will climate change affect our children's future?",
+   "Are you worried about climate change? Why?",
+   "What are your plans for next year?",
+   "Where do you see yourself in 10 years?",
+   "Would you like to study or work abroad? Why?",
+   "Do you prefer to plan everything or be spontaneous?",
+   "Describe a skill you want to learn in the future.",
+   "What will your life be like when you are 50?",
+   "Describe a dream you want to come true.",
+   "How will English help you in the future?",
+   "What will your city look like in 20 years?",
+   "What advice would you give your future self?"
+  ],
+  "vocab": [
+   {
+    "en": "global warming",
+    "uz": "global isish"
+   },
+   {
+    "en": "greenhouse gases",
+    "uz": "issiqxona gazlari"
+   },
+   {
+    "en": "fossil fuels",
+    "uz": "qazilma yoqilg'i"
+   },
+   {
+    "en": "renewable energy",
+    "uz": "qayta tiklanuvchi energiya"
+   },
+   {
+    "en": "extreme weather",
+    "uz": "g'ayrioddiy ob-havo"
+   },
+   {
+    "en": "deforestation",
+    "uz": "o'rmonlarning kesilishi"
+   },
+   {
+    "en": "irreversible",
+    "uz": "qaytarib bo'lmaydigan"
+   },
+   {
+    "en": "take action",
+    "uz": "chora ko'rmoq"
+   },
+   {
+    "en": "in the near future",
+    "uz": "yaqin kelajakda"
+   },
+   {
+    "en": "long-term goal",
+    "uz": "uzoq muddatli maqsad"
+   },
+   {
+    "en": "settle down",
+    "uz": "o'rnashmoq, oila qurmoq"
+   },
+   {
+    "en": "study abroad",
+    "uz": "chet elda o'qimoq"
+   },
+   {
+    "en": "spontaneous",
+    "uz": "o'z-o'zidan, rejasiz"
+   },
+   {
+    "en": "step by step",
+    "uz": "bosqichma-bosqich"
+   },
+   {
+    "en": "aspire to",
+    "uz": "intilmoq"
+   },
+   {
+    "en": "things don't always go to plan",
+    "uz": "hamma narsa reja bo'yicha ketmaydi"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "I'm genuinely concerned about...",
+    "uz": "Iqlim o'zgarishi"
+   },
+   {
+    "en": "The main cause is...",
+    "uz": "Iqlim o'zgarishi"
+   },
+   {
+    "en": "We're already seeing the effects.",
+    "uz": "Iqlim o'zgarishi"
+   },
+   {
+    "en": "It requires global cooperation.",
+    "uz": "Iqlim o'zgarishi"
+   },
+   {
+    "en": "Time is running out.",
+    "uz": "Iqlim o'zgarishi"
+   },
+   {
+    "en": "In the near future, I'm hoping to...",
+    "uz": "Kelajak rejalari"
+   },
+   {
+    "en": "My long-term goal is to...",
+    "uz": "Kelajak rejalari"
+   },
+   {
+    "en": "If everything goes to plan, ...",
+    "uz": "Kelajak rejalari"
+   },
+   {
+    "en": "I'm a bit of a planner, but...",
+    "uz": "Kelajak rejalari"
+   },
+   {
+    "en": "I can see myself...",
+    "uz": "Kelajak rejalari"
+   }
+  ],
+  "sample": "Yes, I'm genuinely concerned about climate change. The main cause is greenhouse gases from burning fossil fuels, along with deforestation. We're already seeing the effects here in Central Asia: summers are hotter, glaciers in the mountains are melting and there's more extreme weather. Some of the damage might be irreversible. To stop it, countries need to switch to renewable energy, like solar power, which is perfect for a sunny country like ours. But it requires global cooperation, not just one country. Governments need to take action now, because time is running out.\n\nIn the near future, I'm hoping to get a band seven in IELTS so that I can study abroad, ideally in the UK or Germany. My long-term goal is to come back and start my own business here. If everything goes to plan, in ten years I can see myself running a small company and maybe settling down with a family. I'm a bit of a planner; I like to move step by step. But I've learnt that things don't always go to plan, so it's important to be flexible and sometimes spontaneous.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Iqlim o'zgarishi va Kelajak rejalari.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 27,
+  "day": 27,
+  "title": "Teamwork · Communication",
+  "uzTitle": "Jamoaviy ish · Muloqot",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "Do you prefer working alone or in a team? Why?",
+   "Describe a team project you did.",
+   "What makes a team successful?",
+   "Describe a problem in a team and how it was solved.",
+   "Are you a good team player? Give examples.",
+   "What makes a good leader?",
+   "Should children learn teamwork at school? How?",
+   "Describe a sports team or group you were part of.",
+   "What do you do when you disagree with your team?",
+   "Is teamwork more important today than in the past?",
+   "Do you prefer texting or calling? Why?",
+   "Describe a misunderstanding you had with someone.",
+   "Is face-to-face talking better than online? Explain.",
+   "How has technology changed the way we communicate?",
+   "Describe a person who is a good speaker.",
+   "How can you become a better listener?",
+   "How do you communicate with people who don't speak your language?",
+   "Is body language important? Give examples.",
+   "Describe a difficult conversation you had.",
+   "Do young and old people communicate differently?"
+  ],
+  "vocab": [
+   {
+    "en": "collaborate",
+    "uz": "hamkorlik qilmoq"
+   },
+   {
+    "en": "team player",
+    "uz": "jamoada ishlay oladigan odam"
+   },
+   {
+    "en": "share responsibilities",
+    "uz": "mas'uliyatni bo'lishmoq"
+   },
+   {
+    "en": "compromise",
+    "uz": "murosaga kelmoq"
+   },
+   {
+    "en": "conflict",
+    "uz": "kelishmovchilik"
+   },
+   {
+    "en": "leadership",
+    "uz": "yetakchilik"
+   },
+   {
+    "en": "contribute",
+    "uz": "hissa qo'shmoq"
+   },
+   {
+    "en": "two heads are better than one",
+    "uz": "bir bosh yaxshi, ikki bosh yanada yaxshi"
+   },
+   {
+    "en": "face-to-face",
+    "uz": "yuzma-yuz"
+   },
+   {
+    "en": "misunderstanding",
+    "uz": "tushunmovchilik"
+   },
+   {
+    "en": "body language",
+    "uz": "tana tili"
+   },
+   {
+    "en": "get your point across",
+    "uz": "fikringni yetkazmoq"
+   },
+   {
+    "en": "instant",
+    "uz": "darhol, tezkor"
+   },
+   {
+    "en": "tone of voice",
+    "uz": "ovoz ohangi"
+   },
+   {
+    "en": "socialise",
+    "uz": "muloqot qilmoq"
+   },
+   {
+    "en": "lose touch",
+    "uz": "aloqani yo'qotmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "It depends on the task.",
+    "uz": "Jamoaviy ish"
+   },
+   {
+    "en": "I'd consider myself a team player.",
+    "uz": "Jamoaviy ish"
+   },
+   {
+    "en": "The key to a successful team is...",
+    "uz": "Jamoaviy ish"
+   },
+   {
+    "en": "Things can go wrong when...",
+    "uz": "Jamoaviy ish"
+   },
+   {
+    "en": "It's a skill you need for life.",
+    "uz": "Jamoaviy ish"
+   },
+   {
+    "en": "I'm more of a texter than a caller.",
+    "uz": "Muloqot"
+   },
+   {
+    "en": "Technology has completely transformed...",
+    "uz": "Muloqot"
+   },
+   {
+    "en": "The problem with texting is...",
+    "uz": "Muloqot"
+   },
+   {
+    "en": "Nothing can replace...",
+    "uz": "Muloqot"
+   },
+   {
+    "en": "When it comes to important things, ...",
+    "uz": "Muloqot"
+   }
+  ],
+  "sample": "Honestly, it depends on the task. For creative projects I prefer working in a team, because two heads are better than one, but for studying I like to work alone. I'd consider myself a team player, though. In my opinion, the key to a successful team is good communication and strong leadership, plus everyone has to contribute and share responsibilities. Things can go wrong when people don't compromise and conflict starts. That's why it's really important for children to learn to collaborate at school; it's a skill you need for life.\n\nI'm more of a texter than a caller, mainly because it's quick and I can reply when I'm free. Technology has completely transformed the way we communicate; messaging is instant and we can talk to people anywhere in the world, so it's harder to lose touch. However, the problem with texting is that it causes misunderstandings, because you can't hear the tone of voice or see body language. That's why I think face-to-face conversations are still essential. When it comes to important things, nothing can replace talking to someone in person; it's the best way to get your point across.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Jamoaviy ish va Muloqot.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 28,
+  "day": 28,
+  "title": "Online Learning · Artificial Intelligence",
+  "uzTitle": "Onlayn ta'lim · Sun'iy intellekt",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "Have you ever studied online? Describe it.",
+   "What are the advantages of online lessons?",
+   "What are the disadvantages of online lessons?",
+   "Do you prefer online or classroom lessons? Why?",
+   "Describe a useful online course or app.",
+   "Will online learning replace schools?",
+   "How can students stay motivated when studying online?",
+   "Describe a YouTube channel that helps you learn.",
+   "Is online learning good for small children?",
+   "What do you need to study online well?",
+   "Do you use AI tools? What for?",
+   "How can AI help students and teachers?",
+   "Is AI dangerous? Give your opinion.",
+   "What jobs could AI do in the future?",
+   "Should students use AI for homework?",
+   "Describe how AI is used in everyday life.",
+   "Would you trust a robot doctor? Why?",
+   "How will AI change your job or studies?",
+   "What rules should there be for AI?",
+   "Imagine your life in 2050 with AI. Describe a normal day."
+  ],
+  "vocab": [
+   {
+    "en": "flexible",
+    "uz": "moslashuvchan"
+   },
+   {
+    "en": "self-discipline",
+    "uz": "o'z-o'zini nazorat"
+   },
+   {
+    "en": "at your own pace",
+    "uz": "o'z tezligingda"
+   },
+   {
+    "en": "interaction",
+    "uz": "o'zaro muloqot"
+   },
+   {
+    "en": "distraction",
+    "uz": "chalg'ish"
+   },
+   {
+    "en": "cost-effective",
+    "uz": "tejamkor"
+   },
+   {
+    "en": "remote",
+    "uz": "masofaviy"
+   },
+   {
+    "en": "replace",
+    "uz": "o'rnini egallamoq"
+   },
+   {
+    "en": "artificial intelligence",
+    "uz": "sun'iy intellekt"
+   },
+   {
+    "en": "automate",
+    "uz": "avtomatlashtirmoq"
+   },
+   {
+    "en": "efficiency",
+    "uz": "samaradorlik"
+   },
+   {
+    "en": "replace jobs",
+    "uz": "ish o'rinlarini egallamoq"
+   },
+   {
+    "en": "rely too heavily on",
+    "uz": "haddan tashqari tayanmoq"
+   },
+   {
+    "en": "ethical concerns",
+    "uz": "axloqiy xavotirlar"
+   },
+   {
+    "en": "game-changer",
+    "uz": "vaziyatni tubdan o'zgartiruvchi"
+   },
+   {
+    "en": "in the wrong hands",
+    "uz": "noto'g'ri qo'llarda"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "Yes, I've taken several online courses.",
+    "uz": "Onlayn ta'lim"
+   },
+   {
+    "en": "The biggest advantage is that...",
+    "uz": "Onlayn ta'lim"
+   },
+   {
+    "en": "The main drawback is...",
+    "uz": "Onlayn ta'lim"
+   },
+   {
+    "en": "I doubt it will ever completely...",
+    "uz": "Onlayn ta'lim"
+   },
+   {
+    "en": "A combination of both would be ideal.",
+    "uz": "Onlayn ta'lim"
+   },
+   {
+    "en": "I use AI quite a lot for...",
+    "uz": "Sun'iy intellekt"
+   },
+   {
+    "en": "It's already a game-changer in...",
+    "uz": "Sun'iy intellekt"
+   },
+   {
+    "en": "There are both opportunities and risks.",
+    "uz": "Sun'iy intellekt"
+   },
+   {
+    "en": "My main concern is that...",
+    "uz": "Sun'iy intellekt"
+   },
+   {
+    "en": "As long as we use it responsibly, ...",
+    "uz": "Sun'iy intellekt"
+   }
+  ],
+  "sample": "Yes, I've taken several online courses, including an English course on Coursera. The biggest advantage is that it's flexible and cost-effective; you can study at your own pace from anywhere, which is perfect for people who work. The main drawback, though, is the lack of interaction: you don't get the same energy as in a classroom, and at home there are a lot of distractions, so you need strong self-discipline. I doubt online learning will ever completely replace traditional schools, especially for children. In my view, a combination of both would be ideal.\n\nYes, I use AI quite a lot, mainly to explain difficult topics and to practise English. I think it's already a game-changer in education and medicine, because it can automate boring tasks and improve efficiency. However, there are both opportunities and risks. My main concern is that it will replace jobs, especially simple office jobs, and that students will rely too heavily on it instead of thinking for themselves. There are also ethical concerns, like fake videos, which could be dangerous in the wrong hands. But as long as we use it responsibly, I think the benefits outweigh the risks.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Onlayn ta'lim va Sun'iy intellekt.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 29,
+  "day": 29,
+  "title": "Architecture & Buildings · Generation Gap & Elderly People",
+  "uzTitle": "Me'morchilik va binolar · Avlodlar farqi va keksalar",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "Describe your favourite building in your city.",
+   "Do you prefer old or modern buildings? Why?",
+   "Describe a famous historical building in Uzbekistan.",
+   "Should old buildings be protected or replaced?",
+   "Describe the building where you study or work.",
+   "Would you like to live in a tall apartment building? Why?",
+   "Describe a modern building you have seen.",
+   "What makes a building beautiful?",
+   "How have buildings in your city changed?",
+   "Design your dream building. What is it and what does it look like?",
+   "Do you spend time with older people? Describe it.",
+   "How are you different from your parents?",
+   "What can young people learn from old people?",
+   "What can old people learn from young people?",
+   "Describe an old person you respect.",
+   "How do Uzbek families take care of elderly people?",
+   "Is it difficult for old people to use technology? How can we help?",
+   "Describe a disagreement between generations in your family.",
+   "What will you be like when you are old?",
+   "Should grandparents help raise grandchildren? Why?"
+  ],
+  "vocab": [
+   {
+    "en": "skyscraper",
+    "uz": "osmono'par bino"
+   },
+   {
+    "en": "landmark",
+    "uz": "ramziy joy, belgi"
+   },
+   {
+    "en": "historic",
+    "uz": "tarixiy"
+   },
+   {
+    "en": "architecture",
+    "uz": "me'morchilik"
+   },
+   {
+    "en": "restore",
+    "uz": "tiklamoq, restavratsiya qilmoq"
+   },
+   {
+    "en": "demolish",
+    "uz": "buzib tashlamoq"
+   },
+   {
+    "en": "eye-catching",
+    "uz": "ko'zni tortadigan"
+   },
+   {
+    "en": "blend in",
+    "uz": "moslashmoq, uyg'unlashmoq"
+   },
+   {
+    "en": "generation gap",
+    "uz": "avlodlar o'rtasidagi tafovut"
+   },
+   {
+    "en": "wisdom",
+    "uz": "donolik"
+   },
+   {
+    "en": "old-fashioned",
+    "uz": "eskicha"
+   },
+   {
+    "en": "open-minded",
+    "uz": "ochiq fikrli"
+   },
+   {
+    "en": "see eye to eye",
+    "uz": "fikri bir joydan chiqmoq"
+   },
+   {
+    "en": "look after",
+    "uz": "g'amxo'rlik qilmoq"
+   },
+   {
+    "en": "life experience",
+    "uz": "hayotiy tajriba"
+   },
+   {
+    "en": "retirement",
+    "uz": "nafaqa"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "The building that stands out for me is...",
+    "uz": "Me'morchilik va binolar"
+   },
+   {
+    "en": "I'm drawn to...",
+    "uz": "Me'morchilik va binolar"
+   },
+   {
+    "en": "It's a shame when...",
+    "uz": "Me'morchilik va binolar"
+   },
+   {
+    "en": "There's room for both.",
+    "uz": "Me'morchilik va binolar"
+   },
+   {
+    "en": "As long as new buildings...",
+    "uz": "Me'morchilik va binolar"
+   },
+   {
+    "en": "I'm lucky to live with...",
+    "uz": "Avlodlar farqi va keksalar"
+   },
+   {
+    "en": "There's definitely a gap when it comes to...",
+    "uz": "Avlodlar farqi va keksalar"
+   },
+   {
+    "en": "We don't always see eye to eye, but...",
+    "uz": "Avlodlar farqi va keksalar"
+   },
+   {
+    "en": "Young people can learn a lot from...",
+    "uz": "Avlodlar farqi va keksalar"
+   },
+   {
+    "en": "In our culture, it's expected that...",
+    "uz": "Avlodlar farqi va keksalar"
+   }
+  ],
+  "sample": "The building that stands out for me in Tashkent is the Kukeldash Madrasa, because of its beautiful historic architecture and blue tiles. Personally, I'm drawn to old buildings because they have character and a story. Modern skyscrapers like Tashkent City are eye-catching too, but they can look the same in every country. I think it's a shame when historic buildings are demolished to build shopping centres. Old landmarks should definitely be restored and preserved. That said, there's room for both, as long as new buildings blend in with the city's style.\n\nI'm lucky to live with my grandmother, so I spend a lot of time with older people. There's definitely a generation gap when it comes to technology and lifestyle; she thinks some of my habits are strange, and I find some of her views a bit old-fashioned. We don't always see eye to eye, but I respect her wisdom and life experience a lot. Young people can learn patience and values from the elderly. In our culture, it's expected that children look after their parents in old age, which I think is better than sending them to care homes.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Me'morchilik va binolar va Avlodlar farqi va keksalar.",
+  "minSeconds": 120
+ },
+ {
+  "topic": 30,
+  "day": 30,
+  "title": "Happiness · Change & Personal Growth",
+  "uzTitle": "Baxt · O'zgarish va shaxsiy o'sish",
+  "grammar": "Conditionals (If I…, I would…), Future (will)",
+  "questions": [
+   "What makes you happy? Give examples.",
+   "Describe the happiest day of your life.",
+   "Is money necessary for happiness?",
+   "Are people today happier than in the past?",
+   "Describe a person who is always happy. Why are they like that?",
+   "Can small things make us happy? Give examples.",
+   "What do you do when you feel sad?",
+   "Is it easier to be happy as a child or as an adult?",
+   "Describe a place that makes you happy.",
+   "What advice would you give someone to be happier?",
+   "Do you like changes in your life? Why?",
+   "Describe an important change in your life.",
+   "How have you changed in the last 5 years?",
+   "Describe a bad habit you stopped or want to stop.",
+   "Describe a time you did something outside your comfort zone.",
+   "Is it easy for people to change their habits?",
+   "Describe a new skill you learned this year.",
+   "How has learning English changed you?",
+   "What do you want to change in yourself next year?",
+   "Talk about your 30 days of speaking practice. What did you learn and how did you change?"
+  ],
+  "vocab": [
+   {
+    "en": "content",
+    "uz": "mamnun, qanoatli"
+   },
+   {
+    "en": "fulfilling",
+    "uz": "qoniqtiruvchi, mazmunli"
+   },
+   {
+    "en": "gratitude",
+    "uz": "minnatdorlik"
+   },
+   {
+    "en": "little things in life",
+    "uz": "hayotning kichik quvonchlari"
+   },
+   {
+    "en": "materialistic",
+    "uz": "moddiyatparast"
+   },
+   {
+    "en": "on cloud nine",
+    "uz": "juda baxtli"
+   },
+   {
+    "en": "well-off",
+    "uz": "badavlat"
+   },
+   {
+    "en": "mindset",
+    "uz": "fikrlash tarzi"
+   },
+   {
+    "en": "comfort zone",
+    "uz": "qulaylik zonasi"
+   },
+   {
+    "en": "adapt to",
+    "uz": "moslashmoq"
+   },
+   {
+    "en": "turning point",
+    "uz": "burilish nuqtasi"
+   },
+   {
+    "en": "step out of",
+    "uz": "chiqmoq (qulaylik zonasidan)"
+   },
+   {
+    "en": "grow as a person",
+    "uz": "shaxs sifatida o'smoq"
+   },
+   {
+    "en": "break a habit",
+    "uz": "odatni tashlamoq"
+   },
+   {
+    "en": "confidence",
+    "uz": "o'ziga ishonch"
+   },
+   {
+    "en": "embrace change",
+    "uz": "o'zgarishni qabul qilmoq"
+   }
+  ],
+  "phrases": [
+   {
+    "en": "For me, happiness is about...",
+    "uz": "Baxt"
+   },
+   {
+    "en": "It's often the little things that...",
+    "uz": "Baxt"
+   },
+   {
+    "en": "Money can't buy happiness, but...",
+    "uz": "Baxt"
+   },
+   {
+    "en": "In some ways yes, in other ways no.",
+    "uz": "Baxt"
+   },
+   {
+    "en": "It's largely a matter of...",
+    "uz": "Baxt"
+   },
+   {
+    "en": "I used to be afraid of change, but...",
+    "uz": "O'zgarish va shaxsiy o'sish"
+   },
+   {
+    "en": "The turning point for me was...",
+    "uz": "O'zgarish va shaxsiy o'sish"
+   },
+   {
+    "en": "Looking back, it was the best decision.",
+    "uz": "O'zgarish va shaxsiy o'sish"
+   },
+   {
+    "en": "It's easier said than done.",
+    "uz": "O'zgarish va shaxsiy o'sish"
+   },
+   {
+    "en": "It takes time and patience.",
+    "uz": "O'zgarish va shaxsiy o'sish"
+   }
+  ],
+  "sample": "For me, happiness is about spending time with people I love and doing something fulfilling. It's often the little things in life that make me happy, like a good conversation or a sunny morning. As for money, they say money can't buy happiness, but I think it does help; it's hard to be content if you can't pay your bills. Still, many well-off people are unhappy. Are we happier than in the past? In some ways yes, life is more comfortable, but people are more materialistic now. I think happiness is largely a matter of mindset and gratitude.\n\nI used to be afraid of change, but now I try to embrace it, because I believe that's how you grow as a person. The turning point for me was when I moved to Tashkent to study. At first it was really hard to adapt to a new city and live without my family, but I had to step out of my comfort zone, and it gave me a lot of confidence. Looking back, it was the best decision I've ever made. As for changing habits, it's easier said than done; breaking a bad habit takes time and patience.",
+  "task": "Har bir savolga kamida 2, ko'pi bilan 3 daqiqa gapiring: javob + sabab + o'z hayotingizdan misol + xulosa. Mavzular: Baxt va O'zgarish va shaxsiy o'sish.",
+  "minSeconds": 120
+ }
+]
