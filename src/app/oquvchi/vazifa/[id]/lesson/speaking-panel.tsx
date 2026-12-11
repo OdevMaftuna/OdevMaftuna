@@ -101,6 +101,19 @@ export function SpeakingPanel({
             </p>
           </Section>
 
+          {s.ideas?.length ? (
+            <Section title="Ideas" hint="Plan your talk: say something about each point (about 30–40 seconds each).">
+              <ol className="space-y-2">
+                {s.ideas.map((it, i) => (
+                  <li key={i} className="text-sm">
+                    <p className="text-xs font-semibold text-neutral-600">{it.uz}</p>
+                    <p lang="en" className="font-medium text-brand-800">{it.en}</p>
+                  </li>
+                ))}
+              </ol>
+            </Section>
+          ) : null}
+
           <Section title="Topic vocabulary">
             <VocabList vocab={s.vocab} />
           </Section>

@@ -46,6 +46,8 @@ export type SpeakingContent = {
   questions: string[];
   vocab: VocabItem[];
   phrases: VocabItem[];
+  /** Part 2 uchun javob rejasi (g'oyalar): en - g'oya, uz - qaysi nuqta. Ixtiyoriy. */
+  ideas?: VocabItem[];
   /** Namuna javob; **so'z** — mavzu lug'ati. */
   sample: string;
   /** lesson-audio bucketidagi yo'l (bo'lmasa brauzer ovozi). */

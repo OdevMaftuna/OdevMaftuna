@@ -96,6 +96,7 @@ const rows = topics.map((t, i) => ({
       questions: t.questions,
       vocab: t.vocab,
       phrases: t.phrases,
+      ...(t.ideas?.length ? { ideas: t.ideas } : {}),
       sample: t.sample,
       sampleAudio: null,
       sentenceWords: [0, 2, 4, 6].map((j) => t.vocab[j]).filter(Boolean),
