@@ -13,6 +13,7 @@ import { TeacherAlert } from "@/components/teacher-alert";
 const NAV = [
   { href: "/oqituvchi", label: "Bosh sahifa", exact: true },
   { href: "/oqituvchi/nazorat", label: "📅 Nazorat" },
+  { href: "/oqituvchi/logistika", label: "🚚 Logistika" },
   { href: "/oqituvchi/vazifalar", label: "Vazifalar" },
   { href: "/oqituvchi/guruhlar", label: "Guruhlar" },
   { href: "/oqituvchi/mashqlar", label: "Mashqlar" },
@@ -63,6 +64,7 @@ export default async function TeacherLayout({ children }: { children: ReactNode 
         center={{ href: "/oqituvchi/hisobot", label: "Hisobot", icon: "chart" }}
         more={[
           ...(support ? [SUPPORT_NAV] : []),
+          { href: "/oqituvchi/logistika", label: "🚚 Logistika" },
           { href: "/oqituvchi/guruhlar", label: "Guruhlar" },
           { href: "/oqituvchi/mashqlar", label: "Mashqlar" },
           { href: "/oqituvchi/writing", label: "Writing" },
