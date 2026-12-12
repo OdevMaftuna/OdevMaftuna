@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type ChangeEvent } from "react";
 import { Notice, btn } from "@/components/ui";
 import { SPEAKING_BUCKET } from "@/lib/config";
+import { logSpeakingProblem } from "@/app/actions/speaking-log";
 import { formatClock, toSpeakingMp3 } from "@/lib/lesson/record";
 import {
   SPEAKING_BYTES_PER_SECOND,
@@ -214,6 +215,11 @@ function Recorder({
   const [error, setError] = useState<string | null>(null);
   const [previews, setPreviews] = useState<Record<number, string>>({});
   const recorder = useRef<MediaRecorder | null>(null);
+  const fileInput = useRef<HTMLInputElement | null>(null);
+  const [fileSlot, setFileSlot] = useState<number | null>(null);
+  // Telegram / Instagram / Facebook ichidagi brauzerlar ko'pincha mikrofonga ruxsat bermaydi.
+  const [inApp] = useState(() => typeof navigator !== "undefined" && /Telegram|Instagram|FBAN|FBAV|FB_IAB|Line\/|wv\)/i.test(navigator.userAgent));
+  const report = (stage: string, message: string) => void logSpeakingProblem(assignmentId, stage, message);
   const stream = useRef<MediaStream | null>(null);
   const started = useRef(0);
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
@@ -262,7 +268,8 @@ function Recorder({
   const start = async (n: number) => {
     setError(null);
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
-      setError("This browser can’t record audio. Please use the latest Chrome or Safari.");
+      setError("This browser can’t record audio. Open the site in Chrome or Safari — or use “Upload a voice file” below.");
+      report("unsupported", `getUserMedia=${Boolean(navigator.mediaDevices?.getUserMedia)} MediaRecorder=${typeof MediaRecorder}`);
       return;
     }
     try {
@@ -290,9 +297,17 @@ function Recorder({
         setElapsed(sec);
         if (sec >= SPEAKING_MAX_SECONDS && recorder.current?.state === "recording") recorder.current.stop();
       }, 250);
-    } catch {
+    } catch (e) {
       stopTracks();
-      setError("Microphone access was blocked. Allow the microphone in your browser settings and try again.");
+      const name = e instanceof Error ? e.name : "";
+      setError(
+        name === "NotFoundError"
+          ? "No microphone was found on this device. Use “Upload a voice file” below."
+          : name === "NotReadableError"
+            ? "The microphone is busy (another app is using it). Close other apps and try again."
+            : "Microphone access was blocked. Allow the microphone for this site in your browser settings (or open the site in Chrome), then try again. You can also use “Upload a voice file” below.",
+      );
+      report("microphone", `${name}: ${e instanceof Error ? e.message : String(e)}`);
     }
   };
 
@@ -312,14 +327,14 @@ function Recorder({
     setActive(null);
   };
 
-  const finish = async (n: number, blob: Blob) => {
+  const finish = async (n: number, blob: Blob, source: "mic" | "file" = "mic") => {
     setPhase("processing");
     try {
       const { mp3, seconds, voiced } = await toSpeakingMp3(blob);
       if (seconds < s.minSeconds) {
         throw new Error(`The recording is ${seconds} seconds. Speak for at least ${s.minSeconds} seconds.`);
       }
-      if (voiced < 0.25) {
+      if (voiced < 0.15) {
         throw new Error("We could hardly hear you. Hold the phone closer and speak louder.");
       }
       setPhase("uploading");
@@ -334,11 +349,32 @@ function Recorder({
         return { ...p, [n]: URL.createObjectURL(mp3) };
       });
     } catch (e) {
-      setError(e instanceof Error ? e.message : "Couldn’t save the recording.");
+      const msg =
+        e instanceof Error && e.name === "EncodingError"
+          ? "This audio format can’t be read. Record again, or upload an MP3 / M4A voice file."
+          : e instanceof Error
+            ? e.message
+            : "Couldn’t save the recording.";
+      setError(msg);
+      report(source === "file" ? "file" : "process", `${e instanceof Error ? `${e.name}: ${e.message}` : String(e)} | type=${blob.type} size=${blob.size}`);
     } finally {
       setPhase("idle");
       setActive(null);
     }
+  };
+
+  const pickFile = (n: number) => {
+    setError(null);
+    setFileSlot(n);
+    fileInput.current?.click();
+  };
+  const onFile = (e: ChangeEvent<HTMLInputElement>) => {
+    const f = e.target.files?.[0];
+    e.target.value = "";
+    if (!f || fileSlot == null) return;
+    setActive(fileSlot);
+    setElapsed(0);
+    void finish(fileSlot, f, "file");
   };
 
   const busy = phase !== "idle";
@@ -385,14 +421,28 @@ function Recorder({
             )}
           </div>
         ) : nextSlot ? (
-          <button type="button" onClick={() => start(nextSlot)} className={`${btn.primary} h-14 w-full text-base`}>
-            ● Start recording {nextSlot}
-          </button>
+          <div className="space-y-2">
+            {inApp ? (
+              <Notice tone="error">
+                You opened the site inside Telegram/Instagram — the microphone often doesn’t work here. Tap ⋮ and choose “Open in Chrome” (or Safari).
+              </Notice>
+            ) : null}
+            <button type="button" onClick={() => start(nextSlot)} className={`${btn.primary} h-14 w-full text-base`}>
+              ● Start recording {nextSlot}
+            </button>
+            <button type="button" onClick={() => pickFile(nextSlot)} className={`${btn.secondary} w-full text-sm`}>
+              📁 Microphone not working? Upload a voice file for answer {nextSlot}
+            </button>
+            <p className="text-center text-[11px] text-neutral-500">
+              Record with your phone’s voice recorder app (at least {s.minSeconds / 60} min), then upload it here.
+            </p>
+          </div>
         ) : (
           <Notice tone="success">All {s.required} recordings are done. Now do the “Sentences” part.</Notice>
         )}
 
         {error ? <Notice tone="error">{error}</Notice> : null}
+        <input ref={fileInput} type="file" accept="audio/*,.mp3,.m4a,.aac,.ogg,.wav,.webm,.opus" className="hidden" onChange={onFile} />
 
         <ul className="grid grid-cols-4 gap-2 sm:grid-cols-5">
           {Array.from({ length: s.required }, (_, i) => i + 1).map((n) => {
