@@ -86,13 +86,17 @@ function GroupCard({ g, now }: { g: DailyGroup; now: number }) {
           <p className="text-[12px] font-black text-[#ffb35a]">⚠️ Past natija — shu o‘quvchilar bilan ishlang</p>
           <ul className="mt-1 space-y-1">
             {g.low.slice(0, 6).map((l, i) => (
-              <li key={i} className="flex items-center justify-between gap-2 text-[12px]">
-                <Link href={`/oqituvchi/chat/${l.studentId}`} className="min-w-0 truncate text-white hover:text-[#ffb35a]">
+              <li key={i} className="flex items-start justify-between gap-2 border-t border-white/[0.06] pt-1 text-[12px] first:border-0 first:pt-0">
+                <Link href={`/oqituvchi/chat/${l.studentId}`} title={`${l.name} · ${l.what}${l.why ? ` · ${l.why}` : ""}`} className="min-w-0 text-white hover:text-[#ffb35a]">
                   <b>{l.name}</b> <span className="text-white/50">· {l.what}</span>
+                  {l.why ? <span className="block text-[11px] text-[#ffb35a]/90">Sabab: {l.why}</span> : null}
                 </Link>
-                <b className="shrink-0 rounded px-1.5 text-[11px]" style={{ background: l.pct < 40 ? "#D03B3B" : "#FAB219", color: l.pct < 40 ? "#fff" : "#1d1608" }}>
-                  {l.pct}%
-                </b>
+                <span className="shrink-0 text-right">
+                  <b className="block rounded px-1.5 text-[11px]" style={{ background: l.pct < 40 ? "#D03B3B" : "#FAB219", color: l.pct < 40 ? "#fff" : "#1d1608" }}>
+                    {l.pct}%
+                  </b>
+                  {l.score ? <span className="mt-0.5 block whitespace-nowrap text-[10px] text-white/60">{l.score}</span> : null}
+                </span>
               </li>
             ))}
           </ul>

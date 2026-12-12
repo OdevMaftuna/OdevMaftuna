@@ -6,7 +6,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
  * KUNLIK NAZORAT TARIXI (asosiy va support o'qituvchi uchun).
  * Tanlangan davr (bugun / kecha / 7 kun / 30 kun) bo'yicha har bir guruhning har kungi vazifasi:
  * kim vaqtida topshirdi, kim kech topshirdi, kim umuman topshirmadi, bahosi qancha.
- * Kun — vazifa muddati (due_at, guruh siljishi bilan) tushgan Toshkent sanasi.
+ * Kun — vazifa berilgan (publish_at, guruh siljishi bilan) Toshkent sanasi.
  */
 
 const TZ = "Asia/Tashkent";
@@ -151,7 +151,9 @@ export async function loadDailyHistory(range: HistoryRange, now = Date.now()): P
       .filter((a) => a.course_id === g.course_id)
       .map((a) => shiftDates(a, shift))
       .filter((a) => Date.parse(a.publish_at) <= now)
-      .map((a) => ({ ...a, date: tashkentDate(Date.parse(a.due_at)) }))
+      // Kun — vazifa BERILGAN (ochilgan) Toshkent sanasi: "12-dekabr vazifasi" o'qituvchi tushunadigan ma'noda.
+      // (Avval muddat kuni olinardi: ertalab yopiladigan kechagi vazifa "bugun" ko'rinib, bosh sahifa bilan chalkashardi.)
+      .map((a) => ({ ...a, date: tashkentDate(Date.parse(a.publish_at)) }))
       .filter((a) => a.date >= from && a.date <= to)
       .sort((x, y) => Date.parse(x.due_at) - Date.parse(y.due_at));
 

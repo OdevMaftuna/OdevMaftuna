@@ -65,6 +65,11 @@ function GroupTable({ g }: { g: HistoryGroup }) {
                     <th key={d.assignmentId} title={d.title} className="min-w-[58px] px-1 py-1.5 text-center align-top font-bold">
                       <span className="block whitespace-nowrap">{l.top}</span>
                       <span className="block text-[10px] font-normal text-neutral-500">{l.sub}</span>
+                      {d.title.match(/(\d+)-kun/) ? (
+                        <span className="block text-[10px] font-normal text-[#7ddc5a]/80">{d.title.match(/(\d+)-kun/)![1]}-kun{d.open ? " · ochiq" : ""}</span>
+                      ) : d.open ? (
+                        <span className="block text-[10px] font-normal text-[#7ddc5a]/80">ochiq</span>
+                      ) : null}
                       <span className="mt-0.5 block text-[11px] tabular-nums" style={{ color: d.open ? "#a3a3a3" : tone(dp) }}>
                         {d.done + d.late}/{d.total}
                       </span>

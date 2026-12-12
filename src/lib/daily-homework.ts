@@ -11,8 +11,47 @@ import { createAdminClient } from "@/lib/supabase/admin";
 export type DailyPerson = { memberId: string; studentId: string | null; name: string; phone: string | null };
 
 /** Past natija: oxirgi 3 kunda uy vazifa yoki unit testdan LOW_PCT dan kam. */
-export type LowScore = { memberId: string; studentId: string; name: string; what: string; pct: number; at: string };
+export type LowScore = {
+  memberId: string;
+  studentId: string;
+  name: string;
+  what: string;
+  pct: number;
+  at: string;
+  /** Necha balldan nechchi: "40 / 100 ball". */
+  score?: string;
+  /** Nega past: eng zaif bo'limlar, masalan "Listening (Part 3): 1/15 · jami 13/30 to'g'ri". */
+  why?: string | null;
+};
 export const LOW_PCT = 60;
+
+/**
+ * AI xulosasidan ("Reading (Part 1): 3/5 · Listening (Part 3): 0/5 · … To'g'ri javoblar: 13/30.") sababni chiqaradi:
+ * bir xil bo'limlar qo'shiladi, 60% dan past bo'limlar ko'rsatiladi, oxirida jami to'g'ri javoblar.
+ */
+export function lowReason(feedback: unknown): string | null {
+  let fb = feedback as { summary?: string } | null;
+  if (typeof feedback === "string") {
+    try {
+      fb = JSON.parse(feedback);
+    } catch {
+      return null;
+    }
+  }
+  const summary = fb?.summary;
+  if (!summary) return null;
+  const parts = new Map<string, { a: number; b: number }>();
+  for (const m of summary.matchAll(/([A-Za-z][^:·.]*?(?:\([^)]*\))?):\s*(\d+)\s*\/\s*(\d+)/g)) {
+    const name = m[1].trim();
+    if (/to.g.ri javoblar/i.test(name)) continue;
+    const p = parts.get(name) ?? { a: 0, b: 0 };
+    parts.set(name, { a: p.a + Number(m[2]), b: p.b + Number(m[3]) });
+  }
+  const weak = [...parts.entries()].filter(([, v]) => v.b && v.a / v.b < LOW_PCT / 100).map(([k, v]) => `${k}: ${v.a}/${v.b}`);
+  const total = summary.match(/to.g.ri javoblar:\s*(\d+\s*\/\s*\d+)/i)?.[1]?.replace(/\s+/g, "");
+  const out = [weak.length ? `Zaif: ${weak.join(", ")}` : "", total ? `jami ${total} to‘g‘ri` : ""].filter(Boolean).join(" · ");
+  return out || summary.slice(0, 140);
+}
 
 export type DailyGroup = {
   groupId: string;
@@ -63,23 +102,27 @@ export async function loadDailyHomework(now = Date.now()): Promise<DailyGroup[]>
   const linkedIds = [...new Set(((members ?? []) as { student_id: string | null }[]).map((m) => m.student_id).filter((x): x is string => Boolean(x)))];
   const [{ data: recentSubs }, { data: recentTests }] = linkedIds.length
     ? await Promise.all([
-        admin.from("submissions").select("student_id, submitted_at, ai_score, teacher_score, assignments(title, max_score)").in("student_id", linkedIds).gte("submitted_at", since),
+        admin.from("submissions").select("student_id, submitted_at, ai_score, teacher_score, ai_feedback, teacher_comment, assignments(title, max_score)").in("student_id", linkedIds).gte("submitted_at", since),
         admin.from("test_attempts").select("student_id, submitted_at, score, max_score, paid_tests(title, course)").in("student_id", linkedIds).gte("submitted_at", since),
       ])
     : [{ data: [] as never[] }, { data: [] as never[] }];
-  const lowByStudent = new Map<string, { what: string; pct: number; at: string }[]>();
-  const pushLow = (sid: string, what: string, pct: number, at: string) => {
+  const lowByStudent = new Map<string, { what: string; pct: number; at: string; score: string; why: string | null }[]>();
+  const fmt = (n: number) => String(Math.round(n * 10) / 10);
+  const pushLow = (sid: string, what: string, got: number, max: number, at: string, why: string | null) => {
+    const pct = (got / (max || 100)) * 100;
     if (pct >= LOW_PCT) return;
-    lowByStudent.set(sid, [...(lowByStudent.get(sid) ?? []), { what, pct: Math.round(pct), at }]);
+    const score = `${fmt(got)} / ${fmt(max || 100)} ball`;
+    lowByStudent.set(sid, [...(lowByStudent.get(sid) ?? []), { what, pct: Math.round(pct), at, score, why }]);
   };
-  for (const r of (recentSubs ?? []) as unknown as { student_id: string; submitted_at: string; ai_score: number | null; teacher_score: number | null; assignments: { title: string; max_score: number } | null }[]) {
+  for (const r of (recentSubs ?? []) as unknown as { student_id: string; submitted_at: string; ai_score: number | null; teacher_score: number | null; ai_feedback: unknown; teacher_comment: string | null; assignments: { title: string; max_score: number } | null }[]) {
     const v = r.teacher_score ?? r.ai_score;
     if (v == null || !r.assignments) continue;
-    pushLow(r.student_id, `Uy vazifa: ${r.assignments.title}`, (Number(v) / (r.assignments.max_score || 100)) * 100, r.submitted_at);
+    const why = r.teacher_score != null && r.teacher_comment ? `O‘qituvchi: ${r.teacher_comment.slice(0, 140)}` : lowReason(r.ai_feedback);
+    pushLow(r.student_id, `Uy vazifa: ${r.assignments.title}`, Number(v), r.assignments.max_score || 100, r.submitted_at, why);
   }
   for (const r of (recentTests ?? []) as unknown as { student_id: string; submitted_at: string; score: number | null; max_score: number; paid_tests: { title: string; course: string } | null }[]) {
     if (r.score == null) continue;
-    pushLow(r.student_id, `Test: ${r.paid_tests?.course ?? ""} ${r.paid_tests?.title ?? ""}`.trim(), (Number(r.score) / (r.max_score || 100)) * 100, r.submitted_at);
+    pushLow(r.student_id, `Test: ${r.paid_tests?.course ?? ""} ${r.paid_tests?.title ?? ""}`.trim(), Number(r.score), r.max_score || 100, r.submitted_at, null);
   }
   const done = new Set(((subs ?? []) as { assignment_id: string; student_id: string }[]).map((s) => `${s.assignment_id}:${s.student_id}`));
   const tName = new Map(((teachers ?? []) as { id: string; full_name: string }[]).map((t) => [t.id, t.full_name]));
