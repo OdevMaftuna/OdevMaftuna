@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Suspense } from "react";
 import { AuthShell } from "@/components/auth-shell";
 import { FormError } from "@/components/form";
+import { InstallApp } from "@/components/install-app";
 import { LoginForm } from "./login-form";
 
 export const metadata: Metadata = { title: "Log in" };
@@ -54,6 +55,9 @@ export default function LoginPage({
       >
         Create an account — choose your course ✨
       </Link>
+      <div className="mt-5">
+        <InstallApp />
+      </div>
     </AuthShell>
   );
 }
