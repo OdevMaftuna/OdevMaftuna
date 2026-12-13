@@ -23,7 +23,7 @@ export function RegisterSW() {
  *  - "ios-other": iPhone'dagi Chrome/Firefox — faqat Safari o'rnata oladi.
  *  - "other": Android Chrome, Samsung, kompyuter — tizim tugmasi kelmasa, brauzer menyusi orqali.
  */
-type Env = "inapp-android" | "inapp-ios" | "ios-safari" | "ios-other" | "other";
+type Env = "inapp-android" | "inapp-ios" | "ios-safari" | "ios-other" | "android" | "other";
 
 function detectEnv(): Env {
   const ua = navigator.userAgent;
@@ -32,6 +32,9 @@ function detectEnv(): Env {
   const inApp = /Telegram|Instagram|FBAN|FBAV|FB_IAB|Line\/|wv\)/i.test(ua) || w.TelegramWebview !== undefined || w.TelegramWebviewProxy !== undefined;
   if (inApp) return isIos ? "inapp-ios" : "inapp-android";
   if (isIos) return /crios|fxios|edgios|opios/i.test(ua) ? "ios-other" : "ios-safari";
+  // Android: ko'p ilovalar (video yuklovchilar va h.k.) ichki brauzerini oddiy Chrome deb tanishtiradi —
+  // shuning uchun o'rnatish oynasi kelmasa, doim "Chrome'da ochish" taklif qilinadi.
+  if (/android/i.test(ua)) return "android";
   return "other";
 }
 
@@ -120,13 +123,40 @@ export function InstallApp() {
   } else if (env === "inapp-android") {
     body = (
       <>
-        <p className="relative mt-3 text-[13px] text-white/75">Sayt Telegram ichida ochilgan — bu yerda o‘rnatib bo‘lmaydi. Chrome’da oching:</p>
+        <p className="relative mt-3 text-[13px] text-white/75">Sayt boshqa ilova (Telegram va h.k.) ichida ochilgan — bu yerda o‘rnatib bo‘lmaydi. Chrome’da oching:</p>
         <button type="button" onClick={openInChrome} className={BTN}>
           Chrome’da ochish
         </button>
         <button type="button" onClick={copyLink} className={BTN2}>
           {copied ? "✅ Havola nusxalandi" : "Havolani nusxalash"}
         </button>
+      </>
+    );
+  } else if (env === "android") {
+    body = (
+      <>
+        <p className="relative mt-3 text-[13px] text-white/75">
+          O‘rnatish uchun sayt <b>Chrome</b> brauzerida ochilgan bo‘lishi kerak. Boshqa ilova ichida ochilgan bo‘lsa — tugmani bosing:
+        </p>
+        <button type="button" onClick={openInChrome} className={BTN}>
+          Chrome’da ochish
+        </button>
+        <button type="button" onClick={() => setHowto(!howto)} className={BTN2}>
+          {howto ? "Yopish" : "Chrome’da turibman — qanday o‘rnataman?"}
+        </button>
+        {howto ? (
+          <ol className={STEPS}>
+            <li>
+              1. Chrome’ning yuqori o‘ng burchagidagi <b>⋮</b> menyusini bosing
+            </li>
+            <li>
+              2. <b>“Установить приложение” / “Ilovani o‘rnatish”</b> yoki <b>“Добавить на главный экран”</b> ni tanlang
+            </li>
+            <li>
+              3. <b>Установить / O‘rnatish</b> ni bosing — NSP belgisi bosh ekranda paydo bo‘ladi ✅
+            </li>
+          </ol>
+        ) : null}
       </>
     );
   } else if (env === "inapp-ios") {
