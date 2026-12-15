@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { SPEAKING_DETAIL_JSON_SCHEMA, speakingDetailSchema } from "./speaking-feedback";
 
 /** Gemini qaytaradigan va ai_feedback ustunida saqlanadigan javob shakli. */
 
@@ -53,6 +54,8 @@ export const feedbackSchema = z.object({
       }),
     )
     .optional(),
+  /** Batafsil speaking tahlili. Shakli buzilsa, tashlab yuboriladi — umumiy baho baribir qoladi. */
+  speaking: speakingDetailSchema.optional().catch(undefined),
 });
 
 export type Feedback = z.infer<typeof feedbackSchema>;
@@ -138,4 +141,13 @@ export const AUDIO_FEEDBACK_JSON_SCHEMA = {
     ...FEEDBACK_JSON_SCHEMA.properties,
   },
   required: ["recordings", ...FEEDBACK_JSON_SCHEMA.required],
+} as const;
+
+const { recordings, score, summary, strengths, suggestions } = AUDIO_FEEDBACK_JSON_SCHEMA.properties;
+
+/** Batafsil speaking: mistakes o'rniga mezonlar, talaffuz va yaxshiroq gaplar. */
+export const SPEAKING_FEEDBACK_JSON_SCHEMA = {
+  type: "object",
+  properties: { recordings, speaking: SPEAKING_DETAIL_JSON_SCHEMA, score, summary, strengths, suggestions },
+  required: ["recordings", "speaking", "score", "summary", "strengths", "suggestions"],
 } as const;

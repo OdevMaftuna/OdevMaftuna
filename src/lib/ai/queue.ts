@@ -5,6 +5,7 @@ import { lessonRawScore, speakingTaskForAi, writtenTaskForAi, writtenText } from
 import type { Lesson, LessonAnswers, LessonResult } from "@/lib/lesson/types";
 import type { Assignment } from "@/lib/types";
 import type { Feedback } from "./feedback";
+import { courseLevel, speakingDetailScore } from "./speaking-feedback";
 import {
   InvalidOutputError,
   ModelBusyError,
@@ -55,6 +56,8 @@ const PER_CALL_TIMEOUT_MS = 25_000;
 const AUDIO_CALL_TIMEOUT_MS = 40_000;
 /** Speaking: AI nechta tasodifiy ovozni tinglaydi. */
 const SPEAKING_CLIPS = 2;
+/** Batafsil speaking tahlili shuncha marta ulgurmasa, qisqa (oddiy) tahlilga o'tiladi. */
+const DETAIL_TRIES = 3;
 
 const MIME_BY_EXT: Record<string, string> = {
   jpg: "image/jpeg",
@@ -237,44 +240,60 @@ async function processLesson(
   // 2) Speaking: tasodifiy ovozlarni AI tinglaydi, keyin hammasi o'chiriladi.
   const sp = result.speaking;
   if (lesson.speaking && sp && !sp.ai) {
-    const task = speakingTaskForAi(lesson, Math.min(SPEAKING_CLIPS, sp.recordings.length));
+    const { data: course } = await admin.from("courses").select("name").eq("id", a.course_id).maybeSingle();
+    const level = courseLevel(course?.name as string | undefined);
+    const task = speakingTaskForAi(lesson, Math.min(SPEAKING_CLIPS, sp.recordings.length), level);
     let ai: NonNullable<NonNullable<LessonResult["speaking"]>["ai"]>;
     if (sp.recordings.length === 0 || !job.student_id) {
       ai = { score: 0, max: task.maxScore, checked: [], feedback: null };
     } else {
       const chosen = pickRandom(sp.recordings, SPEAKING_CLIPS).sort((x, y) => x.n - y.n);
       const audios: GeminiImage[] = [];
+      const loaded: number[] = [];
       for (const r of chosen) {
         const { data, error } = await admin.storage
           .from(SPEAKING_BUCKET)
           .download(`${speakingFolder(job)}/${r.n}.mp3`);
         if (error || !data) continue;
         audios.push({ data: Buffer.from(await data.arrayBuffer()).toString("base64"), mimeType: "audio/mpeg" });
+        loaded.push(r.n);
       }
       if (audios.length === 0) {
         ai = { score: 0, max: task.maxScore, checked: [], feedback: null };
       } else {
-        const feedback = await callModel(
-          {
-            title: `${a.title} — Speaking`,
-            instructions: task.instructions,
-            rubric: task.rubric,
-            maxScore: task.maxScore,
-            text: null,
-            images: [],
-            audios,
-            language,
-          },
-          deadline,
-          AUDIO_CALL_TIMEOUT_MS,
-        );
+        const request: GradeInput = {
+          title: `${a.title} — Speaking`,
+          instructions: task.instructions,
+          rubric: task.rubric,
+          maxScore: task.maxScore,
+          text: null,
+          images: [],
+          audios,
+          language,
+        };
+        const tries = sp.tries ?? 0;
+        let feedback: Feedback | null = null;
+        if (tries < DETAIL_TRIES) {
+          // Urinish oldindan yoziladi: funksiya vaqti tugab qolsa ham navbat abadiy aylanmaydi.
+          result = { ...result, speaking: { ...sp, tries: tries + 1 } };
+          await saveProgress(admin, job, result);
+          try {
+            const detailed = await callModel({ ...request, speakingLevel: level }, deadline, AUDIO_CALL_TIMEOUT_MS);
+            if (detailed.speaking) feedback = detailed;
+          } catch (error) {
+            if (error instanceof Deferred) throw error;
+            // Batafsil javob buzilgan bo'lsa — oddiy tahlil bilan davom etamiz.
+          }
+        }
+        feedback ??= await callModel(request, deadline, AUDIO_CALL_TIMEOUT_MS);
+        const baseScore = feedback.speaking ? speakingDetailScore(feedback.speaking, task.maxScore) : feedback.score;
         // Haqiqiylik kod bilan tekshiriladi: bitta ovoz, inglizcha, o'zi haqida gapirgan yozuvlargina hisoblanadi.
         const checks = feedback.recordings ?? [];
         const valid = audios.filter((_, i) => {
           const c = checks[i];
           return c ? c.speakers <= 1 && c.english && c.own_answer : true;
         }).length;
-        let score = round1(Math.min(task.maxScore, Math.max(0, feedback.score)) * (valid / audios.length));
+        let score = round1(Math.min(task.maxScore, Math.max(0, baseScore)) * (valid / audios.length));
         let summary = feedback.summary;
         if (valid < audios.length) {
           const note =
@@ -287,7 +306,7 @@ async function processLesson(
         ai = {
           score,
           max: task.maxScore,
-          checked: chosen.map((r) => r.n),
+          checked: loaded,
           feedback: { ...feedback, score, summary },
         };
       }

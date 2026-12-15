@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { MultilevelResult } from "./multilevel";
 import { FeedbackView, parseFeedback } from "@/components/feedback-view";
+import { SpeakingFeedbackView } from "./speaking-feedback";
 import { formatScore } from "@/lib/format";
 import {
   isSpeakingOnly,
@@ -270,7 +271,7 @@ function SpeakingResultView({ s, a, res, verdicts }: { s: NonNullable<Lesson["sp
         {res.deleted ? <p className="mt-1 text-xs text-neutral-500">Recordings were deleted after checking (score and comments are kept).</p> : null}
         {fb ? (
           <div className="mt-4 border-t border-neutral-200 pt-4">
-            <FeedbackView feedback={fb} />
+            {fb.speaking ? <SpeakingFeedbackView feedback={fb} d={fb.speaking} checked={res.ai?.checked ?? []} /> : <FeedbackView feedback={fb} />}
           </div>
         ) : null}
       </section>

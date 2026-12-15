@@ -239,6 +239,8 @@ export type LessonResult = {
     recordings: Recording[];
     /** AI tasodifiy tanlangan ovozlarni tinglagandan keyin. */
     ai?: { score: number; max: number; checked: number[]; feedback: SpeakingFeedback | null };
+    /** Batafsil tahlilga urinishlar soni (model ulgurmasa, 3-urinishdan oddiy tahlilga o'tiladi). */
+    tries?: number;
     /** Ovozlar o'chirildi (ball va izoh qoladi). */
     deleted?: boolean;
   };

@@ -1,6 +1,7 @@
 import "server-only";
 import { getGeminiEnv } from "@/lib/env.server";
-import { AUDIO_FEEDBACK_JSON_SCHEMA, FEEDBACK_JSON_SCHEMA, ITEMS_FEEDBACK_JSON_SCHEMA, feedbackSchema, type Feedback } from "./feedback";
+import { AUDIO_FEEDBACK_JSON_SCHEMA, FEEDBACK_JSON_SCHEMA, ITEMS_FEEDBACK_JSON_SCHEMA, SPEAKING_FEEDBACK_JSON_SCHEMA, feedbackSchema, type Feedback } from "./feedback";
+import { speakingDetailRules } from "./speaking-feedback";
 
 /**
  * Gemini chaqiruvi (Interactions API). FAQAT serverda ishlaydi —
@@ -25,6 +26,8 @@ export type GradeInput = {
   language: "uz" | "en";
   /** Matndagi #1, #2… javoblarga alohida hukm (items) qaytarilsin. */
   itemized?: boolean;
+  /** Speaking: batafsil tahlil (talaffuz, mezonlar, yaxshiroq gaplar) — o'quvchi kursi darajasi, masalan "B1". */
+  speakingLevel?: string;
 };
 
 /** 429: kvota/tezlik cheklovi. Kutib, qayta urinish kerak. */
@@ -49,7 +52,9 @@ function systemInstruction(input: GradeInput): string {
     `- "score" is a number from 0 to ${input.maxScore} (the maximum score). Follow the rubric. If the rubric is empty, judge task completion, accuracy and clarity.`,
     "- If photos are attached, they are photos of the student's handwritten or printed work: read them carefully and check what is written. If part of a photo is unreadable, say so in the summary and do not invent text.",
     "- If audio recordings are attached, they are the student's spoken answers: listen to them fully and judge only what you actually hear. If a recording is silent, unclear or not speech, say so honestly.",
-    '- "mistakes": list only real mistakes, the most important first, at most 15. "original" is the exact fragment the student wrote, "correction" is the corrected English, "type" is one of grammar, vocabulary, spelling, punctuation, other.',
+    input.speakingLevel
+      ? speakingDetailRules(input.speakingLevel, language)
+      : '- "mistakes": list only real mistakes, the most important first, at most 15. "original" is the exact fragment the student wrote, "correction" is the corrected English, "type" is one of grammar, vocabulary, spelling, punctuation, other.',
     '- "strengths": 1-3 specific things the student did well. "suggestions": 1-3 concrete next steps.',
     "- If the answer is empty, off-topic, or not the student's own attempt at the task, give a low score and explain kindly.",
     "",
@@ -169,7 +174,7 @@ function fetchGemini(
       response_format: {
         type: "text",
         mime_type: "application/json",
-        schema: input.audios?.length ? AUDIO_FEEDBACK_JSON_SCHEMA : input.itemized ? ITEMS_FEEDBACK_JSON_SCHEMA : FEEDBACK_JSON_SCHEMA,
+        schema: input.audios?.length && input.speakingLevel ? SPEAKING_FEEDBACK_JSON_SCHEMA : input.audios?.length ? AUDIO_FEEDBACK_JSON_SCHEMA : input.itemized ? ITEMS_FEEDBACK_JSON_SCHEMA : FEEDBACK_JSON_SCHEMA,
       },
     }),
     signal: AbortSignal.timeout(timeoutMs),
@@ -194,6 +199,10 @@ async function parseResponse(response: Response): Promise<Feedback> {
     json = JSON.parse(extractText(body));
   } catch {
     throw new InvalidOutputError("Gemini javobi JSON emas");
+  }
+  // Batafsil speaking javobida "mistakes" yo'q (o'rnida speaking.sentences va speaking.pronunciation).
+  if (json && typeof json === "object" && "speaking" in json && !("mistakes" in json)) {
+    json = { ...json, mistakes: [] };
   }
   const parsed = feedbackSchema.safeParse(json);
   if (!parsed.success) {

@@ -289,23 +289,23 @@ export function writtenTaskForAi(lesson: Lesson): { instructions: string; rubric
 }
 
 /** AI uchun speaking tekshiruvi ko'rsatmasi. */
-export function speakingTaskForAi(lesson: Lesson, clips: number): { instructions: string; rubric: string; maxScore: number } {
+export function speakingTaskForAi(lesson: Lesson, clips: number, level = "A1"): { instructions: string; rubric: string; maxScore: number } {
   const s = lesson.speaking!;
   const max = lessonWeights(lesson).speakingAi;
   return {
     maxScore: max,
     instructions: [
-      `Beginner (A1) speaking homework. Topic: "${s.title}". Grammar focus: ${s.grammar}.`,
+      `English speaking homework for a ${level} (CEFR) learner. Topic: "${s.title}". Grammar focus: ${s.grammar}.`,
       `Questions the student answers: ${s.questions.map((q, i) => `${i + 1}) ${q}`).join(" ")}`,
       `Topic words: ${s.vocab.map((v) => v.en).join(", ")}.`,
       `Each recording must be at least ${s.minSeconds} seconds of the student's own English speech on the topic.`,
       `${clips} randomly chosen recording(s) are attached. Listen to all of them.`,
-      'In "mistakes", "original" is what the student SAID (write it down as you heard it) and "correction" is the corrected English.',
+      'In "mistakes" or "sentences", "original" is what the student SAID (write it down as you heard it) and "correction" is the corrected English.',
     ].join("\n"),
     rubric: [
-      `Total ${max} points for the attached recordings together: relevance — the student answers the questions about THEMSELVES (3), fluency and enough real speech (3), grammar and topic vocabulary at A1 level (2), pronunciation and clarity (2).`,
+      `Total ${max} points for the attached recordings together: relevance — the student answers the questions about THEMSELVES (3), fluency and enough real speech (3), grammar and topic vocabulary at ${level} level (2), pronunciation and clarity (2).`,
       "Be strict about authenticity first: each recording must be ONE learner speaking in their own voice about themselves. Give 0 for a recording that is silence, noise or music; a conversation between two or more people; a video, film, song, synthetic/text-to-speech voice or any recording of someone else; not English; or clearly off-topic. Say so plainly in the summary.",
-      "Only after that, judge the language kindly — this is a beginner.",
+      "Only after that, judge the language fairly for the " + level + " level: kind in tone, honest in the score.",
     ].join(" "),
   };
 }
