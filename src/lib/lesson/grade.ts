@@ -58,7 +58,7 @@ function extrasSchema(lesson: Lesson) {
           mc: z.array(z.number().int().min(0).max(3).nullable()).length(l.mc.length),
           gaps: z.array(str(80)).length(l.gaps.length),
         })
-      : z.undefined(),
+      : z.undefined().optional(),
     speaking: s
       ? z.object({
           sentences: z.array(str(500)).length(s.sentenceWords.length),
@@ -67,7 +67,7 @@ function extrasSchema(lesson: Lesson) {
             .array(z.object({ n: z.number().int(), seconds: z.number(), bytes: z.number() }))
             .max(100),
         })
-      : z.undefined(),
+      : z.undefined().optional(),
   };
 }
 
