@@ -5,6 +5,7 @@ import { hasCourseAccess } from "@/lib/course-access";
 import { z } from "zod";
 import { requireStudent } from "@/lib/auth";
 import { KIND_PATH, loadMyAttempts, loadTopic } from "@/lib/practice/data";
+import { unitLabel } from "@/lib/practice/types";
 import { PracticeView } from "./practice-view";
 import { StudyGuide } from "@/components/study-guide";
 
@@ -30,7 +31,7 @@ export default async function PracticePage({ params }: { params: Promise<{ id: s
       </Link>
       <header>
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">
-          Unit {topic.unit === 0 ? "I" : topic.unit} · {topic.code}
+          {unitLabel(topic.unit)} · {topic.code}
         </p>
         <h1 lang="en" className="mt-1 text-xl font-semibold tracking-tight">{topic.title}</h1>
         {topic.title_uz ? <p className="mt-0.5 text-sm text-neutral-600">{topic.title_uz}</p> : null}

@@ -7,6 +7,7 @@ import { card } from "@/components/ui";
 import { requireTeacher } from "@/lib/auth";
 import { formatDateTime } from "@/lib/datetime";
 import { loadTopic } from "@/lib/practice/data";
+import { unitLabel } from "@/lib/practice/types";
 import { isGrammar, type PracticeKey } from "@/lib/practice/types";
 import { createClient } from "@/lib/supabase/server";
 
@@ -48,7 +49,7 @@ export default async function TeacherTopicPage({ params }: { params: Promise<{ i
       </Link>
       <header>
         <p className="text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">
-          {topic.courses?.name} · Unit {topic.unit === 0 ? "I" : topic.unit} · {topic.code}
+          {topic.courses?.name} · {unitLabel(topic.unit)} · {topic.code}
         </p>
         <h1 lang="en" className="mt-1 text-xl font-semibold tracking-tight">{topic.title}</h1>
         <p className="text-sm text-neutral-600">{topic.title_uz}</p>

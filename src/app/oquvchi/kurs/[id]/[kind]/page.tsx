@@ -8,6 +8,7 @@ import { loadCourses } from "@/lib/courses";
 import { COURSE_ACCESS_PRICE, hasCourseAccess } from "@/lib/course-access";
 import { formatSom } from "@/lib/paid-tests";
 import { groupByUnit, loadMyProgress, loadTopics, type TopicProgress } from "@/lib/practice/data";
+import { unitLabel } from "@/lib/practice/types";
 import { StudyGuide } from "@/components/study-guide";
 
 export const metadata: Metadata = { title: "Practice" };
@@ -69,7 +70,7 @@ export default async function TopicListPage({ params }: { params: Promise<{ id: 
       ) : (
         groupByUnit(topics).map((g) => (
           <div key={g.unit}>
-            <h2 className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">Unit {g.unit === 0 ? "I" : g.unit}</h2>
+            <h2 className="mb-2 text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">{unitLabel(g.unit)}</h2>
             <ul className={`${card} divide-y divide-neutral-200`}>
               {g.items.map((t) => {
                 const p = progress.get(t.id);

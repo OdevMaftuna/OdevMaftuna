@@ -159,7 +159,6 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
           />
         ) : null}
         {speakingOnly ? null : (
-        <>
         <SectionCard
           href={`/oquvchi/kurs/${id}/lugat`}
           icon="📚"
@@ -168,6 +167,9 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
           meta={v.total ? (lock ? `${v.total} units · 🔒 preview` : `${v.total} units · ${v.done} done`) : "Coming soon"}
           disabled={!v.total}
         />
+        )}
+        {/* Speaking kurslarida ham mavzu (masalan, noto'g'ri fe'llar) bo'lsa ko'rinadi. */}
+        {speakingOnly && !g.total ? null : (
         <SectionCard
           href={`/oquvchi/kurs/${id}/mavzular`}
           icon="🧩"
@@ -176,7 +178,6 @@ export default async function CoursePage({ params }: { params: Promise<{ id: str
           meta={g.total ? (lock ? `${g.total} topics · 🔒 preview` : `${g.total} topics · ${g.done} done`) : "Coming soon"}
           disabled={!g.total}
         />
-        </>
         )}
         {course.name === WRITING_COURSE ? (
           <SectionCard

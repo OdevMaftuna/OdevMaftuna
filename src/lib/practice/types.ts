@@ -4,6 +4,13 @@
  *  - vocab:   so'zlar ro'yxati + 100 mashq
  */
 
+/** Kitob unitiga bog'lanmagan mavzular (noto'g'ri fe'llar) uchun maxsus "unit" raqami — ro'yxat oxirida turadi. */
+export const IRREGULAR_UNIT = 99;
+
+/** Unit sarlavhasi: 0 — kirish (I), 99 — noto'g'ri fe'llar. */
+export const unitLabel = (unit: number): string =>
+  unit === IRREGULAR_UNIT ? "Irregular verbs" : `Unit ${unit === 0 ? "I" : unit}`;
+
 /** Bitta mavzu bo'yicha batafsil qo'llanma (qo'llanilishi, tuzilishi, signal so'zlar). */
 export type GuideTopic = {
   name: string;

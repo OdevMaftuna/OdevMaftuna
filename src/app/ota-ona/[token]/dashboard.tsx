@@ -357,7 +357,7 @@ export function UnitsBoard({ data }: { data: GroupUnits }) {
           {data.units.map((u) => (
             <div key={u.unit} className="contents">
               <span className={`text-[10.5px] font-black tabular-nums ${u.unit === data.currentUnit ? "text-[#7ddc5a]" : "text-neutral-400"}`}>
-                {u.unit === 0 ? "Kirish" : `U${u.unit}`}
+                {u.unit === 0 ? "Kirish" : u.unit === 99 ? "Fe’llar" : `U${u.unit}`}
               </span>
               <div className="flex flex-wrap gap-0.5">
                 {KIND_ORDER.flatMap((k) =>

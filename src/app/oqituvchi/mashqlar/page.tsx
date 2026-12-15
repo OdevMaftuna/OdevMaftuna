@@ -5,6 +5,7 @@ import { PageHeader, card } from "@/components/ui";
 import { requireTeacher } from "@/lib/auth";
 import { loadCourses, pickCourse } from "@/lib/courses";
 import { groupByUnit, loadTopics } from "@/lib/practice/data";
+import { unitLabel } from "@/lib/practice/types";
 import { createClient } from "@/lib/supabase/server";
 
 export const metadata: Metadata = { title: "Mashqlar" };
@@ -42,7 +43,7 @@ export default async function TeacherPracticePage({ searchParams }: { searchPara
         <h2 className="text-sm font-semibold text-neutral-500">{title}</h2>
         {groupByUnit(rows).map((g) => (
           <div key={g.unit}>
-            <p className="mb-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">Unit {g.unit === 0 ? "I" : g.unit}</p>
+            <p className="mb-1.5 text-xs font-semibold uppercase tracking-[0.14em] text-sun-400">{unitLabel(g.unit)}</p>
             <ul className={`${card} divide-y divide-neutral-200`}>
               {g.items.map((t) => {
                 const s = stats.get(t.id);
