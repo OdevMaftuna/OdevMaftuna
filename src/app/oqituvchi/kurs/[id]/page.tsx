@@ -89,6 +89,15 @@ export default async function TeacherCoursePage({ params }: { params: Promise<{ 
             text="Har bir mavzu: topic card, iboralar va namuna javob. O‘quvchi 20 ta ovozli javob yozadi. “Ko‘rish” bilan mavzuni ko‘rasiz."
             meta={assignments ? `${assignments} ta mavzu · ${open ?? 0} tasi ochilgan` : "Hali mavzu yo‘q"}
           />
+          {g ? (
+            <SectionCard
+              href={`/oqituvchi/kurs/${id}/mavzular`}
+              icon="🧩"
+              title="Mavzu bo‘yicha (grammatika)"
+              text="Qoida va mashqlar. Natijalar va kalit."
+              meta={g ? `${g} ta mavzu` : "Hali yo‘q"}
+            />
+          ) : null}
         </div>
       ) : (
       <div className="space-y-3">
