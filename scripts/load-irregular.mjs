@@ -3,7 +3,7 @@
  *
  *   node --env-file=.env.local scripts/load-irregular.mjs
  *
- * Yashirin bo'lmagan HAR BIR kursga alohida qo'shiladi. Qayta ishga tushirsa yangilaydi (o'quvchi javoblari o'chmaydi).
+ * HAR BIR kursga (yashirin Kids ham) alohida qo'shiladi. Qayta ishga tushirsa yangilaydi (o'quvchi javoblari o'chmaydi).
  */
 import fs from "node:fs";
 import { createClient } from "@supabase/supabase-js";
@@ -16,7 +16,7 @@ const fail = (m, e) => {
   process.exit(1);
 };
 const topics = JSON.parse(fs.readFileSync("materiallar/irregular/topics.json", "utf8"));
-const { data: courses, error } = await admin.from("courses").select("id, name").eq("is_hidden", false).order("sort_order");
+const { data: courses, error } = await admin.from("courses").select("id, name").order("sort_order");
 if (error) fail("kurslar", error);
 
 for (const c of courses) {
